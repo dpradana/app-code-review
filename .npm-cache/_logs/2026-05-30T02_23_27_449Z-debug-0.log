@@ -1,0 +1,2607 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@9.6.7
+2 info using node@v18.16.0
+3 timing npm:load:whichnode Completed in 1ms
+4 timing config:load:defaults Completed in 0ms
+5 timing config:load:file:/usr/local/lib/node_modules/npm/npmrc Completed in 1ms
+6 timing config:load:builtin Completed in 1ms
+7 timing config:load:cli Completed in 1ms
+8 timing config:load:env Completed in 0ms
+9 timing config:load:file:/Users/LP1433/Work/External/app-code-review/.npmrc Completed in 0ms
+10 timing config:load:project Completed in 1ms
+11 timing config:load:file:/Users/LP1433/.npmrc Completed in 0ms
+12 timing config:load:user Completed in 0ms
+13 timing config:load:file:/usr/local/etc/npmrc Completed in 0ms
+14 timing config:load:global Completed in 0ms
+15 timing config:load:setEnvs Completed in 1ms
+16 timing config:load Completed in 4ms
+17 timing npm:load:configload Completed in 4ms
+18 timing npm:load:mkdirpcache Completed in 0ms
+19 timing npm:load:mkdirplogs Completed in 0ms
+20 verbose title npm install
+21 verbose argv "install"
+22 timing npm:load:setTitle Completed in 8ms
+23 timing config:load:flatten Completed in 1ms
+24 timing npm:load:display Completed in 2ms
+25 verbose logfile logs-max:10 dir:/Users/LP1433/Work/External/app-code-review/.npm-cache/_logs/2026-05-30T02_23_27_449Z-
+26 verbose logfile /Users/LP1433/Work/External/app-code-review/.npm-cache/_logs/2026-05-30T02_23_27_449Z-debug-0.log
+27 timing npm:load:logFile Completed in 7ms
+28 timing npm:load:timers Completed in 0ms
+29 timing npm:load:configScope Completed in 0ms
+30 timing npm:load Completed in 22ms
+31 timing arborist:ctor Completed in 0ms
+32 timing idealTree:init Completed in 108ms
+33 timing idealTree:userRequests Completed in 0ms
+34 silly idealTree buildDeps
+35 silly fetch manifest next@13.5.6
+36 silly logfile done cleaning log files
+37 timing arborist:ctor Completed in 0ms
+38 http fetch GET 200 https://registry.npmjs.org/next 75ms (cache hit)
+39 silly fetch manifest @opentelemetry/api@^1.1.0
+40 http fetch GET 200 https://registry.npmjs.org/@opentelemetry%2fapi 5ms (cache hit)
+41 silly fetch manifest react@18.2.0
+42 http fetch GET 200 https://registry.npmjs.org/react 5ms (cache hit)
+43 silly fetch manifest react-dom@18.2.0
+44 http fetch GET 200 https://registry.npmjs.org/react-dom 6ms (cache hit)
+45 silly fetch manifest sass@^1.3.0
+46 http fetch GET 200 https://registry.npmjs.org/sass 4ms (cache hit)
+47 silly fetch manifest tailwindcss@3.4.1
+48 http fetch GET 200 https://registry.npmjs.org/tailwindcss 7ms (cache hit)
+49 silly fetch manifest postcss@8.4.35
+50 http fetch GET 200 https://registry.npmjs.org/postcss 6ms (cache hit)
+51 silly fetch manifest autoprefixer@10.4.18
+52 http fetch GET 200 https://registry.npmjs.org/autoprefixer 309ms (cache miss)
+53 silly fetch manifest @types/node@20.11.20
+54 http fetch GET 200 https://registry.npmjs.org/@types%2fnode 5ms (cache hit)
+55 silly fetch manifest @types/react@18.2.58
+56 http fetch GET 200 https://registry.npmjs.org/@types%2freact 5ms (cache hit)
+57 silly fetch manifest @types/react-dom@18.2.19
+58 http fetch GET 200 https://registry.npmjs.org/@types%2freact-dom 2ms (cache hit)
+59 silly fetch manifest eslint@8.56.0
+60 http fetch GET 200 https://registry.npmjs.org/eslint 3ms (cache hit)
+61 silly fetch manifest eslint-config-next@13.5.6
+62 http fetch GET 200 https://registry.npmjs.org/eslint-config-next 6ms (cache hit)
+63 silly fetch manifest typescript@5.3.3
+64 http fetch GET 200 https://registry.npmjs.org/typescript 13ms (cache hit)
+65 silly placeDep ROOT @types/node@20.11.20 REPLACE for: app-code-review@0.1.0 want: 20.11.20
+66 silly fetch manifest undici-types@~5.26.4
+67 silly placeDep ROOT @types/react@18.2.58 REPLACE for: app-code-review@0.1.0 want: 18.2.58
+68 silly fetch manifest @types/scheduler@*
+69 silly fetch manifest @types/prop-types@*
+70 silly placeDep ROOT @types/react-dom@18.2.19 REPLACE for: app-code-review@0.1.0 want: 18.2.19
+71 silly placeDep ROOT autoprefixer@10.4.18 OK for: app-code-review@0.1.0 want: 10.4.18
+72 silly fetch manifest fraction.js@^4.3.7
+73 silly fetch manifest normalize-range@^0.1.2
+74 silly fetch manifest postcss-value-parser@^4.2.0
+75 silly placeDep ROOT eslint@8.56.0 REPLACE for: app-code-review@0.1.0 want: 8.56.0
+76 silly fetch manifest ajv@^6.12.4
+77 silly fetch manifest espree@^9.6.1
+78 silly fetch manifest ignore@^5.2.0
+79 silly fetch manifest globals@^13.19.0
+80 silly fetch manifest js-yaml@^4.1.0
+81 silly fetch manifest doctrine@^3.0.0
+82 silly fetch manifest graphemer@^1.4.0
+83 silly fetch manifest @eslint/js@8.56.0
+84 silly fetch manifest strip-ansi@^6.0.1
+85 silly fetch manifest text-table@^0.2.0
+86 silly fetch manifest eslint-scope@^7.2.2
+87 silly fetch manifest is-path-inside@^3.0.3
+88 silly fetch manifest fast-deep-equal@^3.1.3
+89 silly fetch manifest @eslint/eslintrc@^2.1.4
+90 silly fetch manifest file-entry-cache@^6.0.1
+91 silly fetch manifest eslint-visitor-keys@^3.4.3
+92 silly fetch manifest @ungap/structured-clone@^1.2.0
+93 silly fetch manifest @humanwhocodes/config-array@^0.11.13
+94 silly placeDep ROOT eslint-config-next@13.5.6 REPLACE for: app-code-review@0.1.0 want: 13.5.6
+95 silly fetch manifest @rushstack/eslint-patch@^1.3.3
+96 silly fetch manifest @next/eslint-plugin-next@13.5.6
+97 silly fetch manifest @typescript-eslint/parser@^5.4.2 || ^6.0.0
+98 silly fetch manifest eslint-plugin-react-hooks@^4.5.0 || 5.0.0-canary-7118f5dd7-20230705
+99 silly placeDep ROOT next@13.5.6 REPLACE for: app-code-review@0.1.0 want: 13.5.6
+100 silly placeDep ROOT react@18.2.0 OK for: next@13.5.6 want: ^18.2.0
+101 silly placeDep ROOT react-dom@18.2.0 OK for: next@13.5.6 want: ^18.2.0
+102 silly fetch manifest busboy@1.6.0
+103 silly fetch manifest @next/env@13.5.6
+104 silly fetch manifest watchpack@2.4.0
+105 silly fetch manifest styled-jsx@5.1.1
+106 silly fetch manifest @swc/helpers@0.5.2
+107 silly fetch manifest @next/swc-darwin-x64@13.5.6
+108 silly fetch manifest @next/swc-darwin-arm64@13.5.6
+109 silly fetch manifest @next/swc-linux-x64-gnu@13.5.6
+110 silly fetch manifest @next/swc-linux-x64-musl@13.5.6
+111 silly fetch manifest @next/swc-win32-x64-msvc@13.5.6
+112 silly fetch manifest @next/swc-linux-arm64-gnu@13.5.6
+113 silly fetch manifest @next/swc-win32-ia32-msvc@13.5.6
+114 silly fetch manifest @next/swc-linux-arm64-musl@13.5.6
+115 silly fetch manifest @next/swc-win32-arm64-msvc@13.5.6
+116 silly fetch manifest scheduler@^0.23.0
+117 silly placeDep ROOT postcss@8.4.35 REPLACE for: app-code-review@0.1.0 want: 8.4.35
+118 silly placeDep ROOT tailwindcss@3.4.1 REPLACE for: app-code-review@0.1.0 want: 3.4.1
+119 silly fetch manifest arg@^5.0.2
+120 silly fetch manifest dlv@^1.1.3
+121 silly fetch manifest jiti@^1.19.1
+122 silly fetch manifest resolve@^1.22.2
+123 silly fetch manifest sucrase@^3.32.0
+124 silly fetch manifest chokidar@^3.5.3
+125 silly fetch manifest fast-glob@^3.3.0
+126 silly fetch manifest lilconfig@^2.1.0
+127 silly fetch manifest didyoumean@^1.2.2
+128 silly fetch manifest micromatch@^4.0.5
+129 silly fetch manifest postcss-js@^4.0.1
+130 silly fetch manifest object-hash@^3.0.0
+131 silly fetch manifest normalize-path@^3.0.0
+132 silly fetch manifest postcss-import@^15.1.0
+133 silly fetch manifest postcss-nested@^6.0.1
+134 silly fetch manifest postcss-load-config@^4.0.1
+135 silly fetch manifest postcss-selector-parser@^6.0.11
+136 silly placeDep ROOT typescript@5.3.3 REPLACE for: app-code-review@0.1.0 want: 5.3.3
+137 http fetch GET 200 https://registry.npmjs.org/espree 71ms (cache hit)
+138 http fetch GET 200 https://registry.npmjs.org/ignore 71ms (cache hit)
+139 http fetch GET 200 https://registry.npmjs.org/ajv 74ms (cache hit)
+140 http fetch GET 200 https://registry.npmjs.org/file-entry-cache 74ms (cache hit)
+141 http fetch GET 200 https://registry.npmjs.org/globals 78ms (cache hit)
+142 http fetch GET 200 https://registry.npmjs.org/fast-deep-equal 76ms (cache hit)
+143 http fetch GET 200 https://registry.npmjs.org/@eslint%2feslintrc 78ms (cache hit)
+144 http fetch GET 200 https://registry.npmjs.org/eslint-scope 80ms (cache hit)
+145 http fetch GET 200 https://registry.npmjs.org/@next%2feslint-plugin-next 77ms (cache hit)
+146 http fetch GET 200 https://registry.npmjs.org/eslint-visitor-keys 102ms (cache hit)
+147 http fetch GET 200 https://registry.npmjs.org/undici-types 115ms (cache hit)
+148 http fetch GET 200 https://registry.npmjs.org/@next%2fenv 98ms (cache hit)
+149 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-linux-x64-musl 115ms (cache hit)
+150 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-darwin-x64 124ms (cache hit)
+151 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-win32-x64-msvc 132ms (cache hit)
+152 http fetch GET 200 https://registry.npmjs.org/doctrine 151ms (cache hit)
+153 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-linux-arm64-gnu 141ms (cache hit)
+154 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-linux-x64-gnu 149ms (cache hit)
+155 http fetch GET 200 https://registry.npmjs.org/@typescript-eslint%2fparser 174ms (cache hit)
+156 http fetch GET 200 https://registry.npmjs.org/js-yaml 234ms (cache hit)
+157 http fetch GET 200 https://registry.npmjs.org/eslint-plugin-react-hooks 229ms (cache hit)
+158 http fetch GET 200 https://registry.npmjs.org/@eslint%2fjs 256ms (cache hit)
+159 http fetch GET 200 https://registry.npmjs.org/scheduler 245ms (cache hit)
+160 http fetch GET 200 https://registry.npmjs.org/jiti 252ms (cache hit)
+161 http fetch GET 200 https://registry.npmjs.org/styled-jsx 260ms (cache hit)
+162 http fetch GET 200 https://registry.npmjs.org/resolve 255ms (cache hit)
+163 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-darwin-arm64 264ms (cache hit)
+164 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-linux-arm64-musl 270ms (cache hit)
+165 http fetch GET 200 https://registry.npmjs.org/fast-glob 278ms (cache hit)
+166 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-win32-arm64-msvc 285ms (cache hit)
+167 http fetch GET 200 https://registry.npmjs.org/@swc%2fhelpers 294ms (cache hit)
+168 http fetch GET 200 https://registry.npmjs.org/micromatch 286ms (cache hit)
+169 http fetch GET 200 https://registry.npmjs.org/fraction.js 318ms (cache miss)
+170 http fetch GET 200 https://registry.npmjs.org/text-table 346ms (cache miss)
+171 http fetch GET 200 https://registry.npmjs.org/normalize-range 355ms (cache miss)
+172 http fetch GET 200 https://registry.npmjs.org/arg 331ms (cache miss)
+173 http fetch GET 200 https://registry.npmjs.org/is-path-inside 350ms (cache miss)
+174 http fetch GET 200 https://registry.npmjs.org/graphemer 351ms (cache miss)
+175 http fetch GET 200 https://registry.npmjs.org/strip-ansi 352ms (cache miss)
+176 http fetch GET 200 https://registry.npmjs.org/postcss-value-parser 362ms (cache miss)
+177 http fetch GET 200 https://registry.npmjs.org/@types%2fscheduler 363ms (cache miss)
+178 http fetch GET 200 https://registry.npmjs.org/@types%2fprop-types 372ms (cache miss)
+179 http fetch GET 200 https://registry.npmjs.org/@rushstack%2feslint-patch 357ms (cache miss)
+180 http fetch GET 200 https://registry.npmjs.org/@ungap%2fstructured-clone 362ms (cache miss)
+181 http fetch GET 200 https://registry.npmjs.org/@humanwhocodes%2fconfig-array 373ms (cache miss)
+182 http fetch GET 200 https://registry.npmjs.org/busboy 366ms (cache miss)
+183 http fetch GET 200 https://registry.npmjs.org/watchpack 370ms (cache miss)
+184 http fetch GET 200 https://registry.npmjs.org/dlv 373ms (cache miss)
+185 http fetch GET 200 https://registry.npmjs.org/didyoumean 386ms (cache miss)
+186 http fetch GET 200 https://registry.npmjs.org/normalize-path 383ms (cache miss)
+187 http fetch GET 200 https://registry.npmjs.org/postcss-js 386ms (cache miss)
+188 http fetch GET 200 https://registry.npmjs.org/lilconfig 388ms (cache miss)
+189 http fetch GET 200 https://registry.npmjs.org/chokidar 390ms (cache miss)
+190 http fetch GET 200 https://registry.npmjs.org/object-hash 392ms (cache miss)
+191 http fetch GET 200 https://registry.npmjs.org/sucrase 397ms (cache miss)
+192 http fetch GET 200 https://registry.npmjs.org/postcss-load-config 395ms (cache miss)
+193 http fetch GET 200 https://registry.npmjs.org/postcss-import 396ms (cache miss)
+194 http fetch GET 200 https://registry.npmjs.org/postcss-selector-parser 425ms (cache miss)
+195 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-win32-ia32-msvc 521ms (cache miss)
+196 http fetch GET 200 https://registry.npmjs.org/postcss-nested 572ms (cache miss)
+197 timing idealTree:#root Completed in 1341ms
+198 silly fetch manifest tailwindcss@4.3.0
+199 silly placeDep node_modules/@tailwindcss/node tailwindcss@4.3.0 OK for: @tailwindcss/node@4.3.0 want: 4.3.0
+200 timing idealTree:node_modules/@tailwindcss/node Completed in 1ms
+201 silly fetch manifest postcss@^8.5.10
+202 silly placeDep node_modules/@tailwindcss/postcss postcss@8.5.15 OK for: @tailwindcss/postcss@4.3.0 want: ^8.5.10
+203 silly placeDep node_modules/@tailwindcss/postcss tailwindcss@4.3.0 OK for: @tailwindcss/postcss@4.3.0 want: 4.3.0
+204 timing idealTree:node_modules/@tailwindcss/postcss Completed in 2ms
+205 silly placeDep ROOT undici-types@5.26.5 OK for: @types/node@20.11.20 want: ~5.26.4
+206 timing idealTree:node_modules/@types/node Completed in 1ms
+207 silly placeDep ROOT @types/prop-types@15.7.15 OK for: @types/react@18.2.58 want: *
+208 silly placeDep ROOT @types/scheduler@0.26.0 OK for: @types/react@18.2.58 want: *
+209 timing idealTree:node_modules/@types/react Completed in 2ms
+210 timing idealTree:node_modules/@types/prop-types Completed in 0ms
+211 timing idealTree:node_modules/@types/react-dom Completed in 0ms
+212 timing idealTree:node_modules/@types/scheduler Completed in 0ms
+213 silly placeDep ROOT fraction.js@4.3.7 OK for: autoprefixer@10.4.18 want: ^4.3.7
+214 silly placeDep ROOT normalize-range@0.1.2 OK for: autoprefixer@10.4.18 want: ^0.1.2
+215 silly placeDep ROOT postcss-value-parser@4.2.0 OK for: autoprefixer@10.4.18 want: ^4.2.0
+216 timing idealTree:node_modules/autoprefixer Completed in 2ms
+217 silly placeDep ROOT @eslint/eslintrc@2.1.4 OK for: eslint@8.56.0 want: ^2.1.4
+218 silly fetch manifest espree@^9.6.0
+219 silly fetch manifest import-fresh@^3.2.1
+220 silly fetch manifest strip-json-comments@^3.1.1
+221 silly placeDep ROOT @eslint/js@8.56.0 OK for: eslint@8.56.0 want: 8.56.0
+222 silly placeDep ROOT @humanwhocodes/config-array@0.11.14 OK for: eslint@8.56.0 want: ^0.11.13
+223 silly fetch manifest @humanwhocodes/object-schema@^2.0.2
+224 silly placeDep ROOT @ungap/structured-clone@1.3.1 OK for: eslint@8.56.0 want: ^1.2.0
+225 silly placeDep ROOT ajv@6.15.0 OK for: eslint@8.56.0 want: ^6.12.4
+226 silly fetch manifest uri-js@^4.2.2
+227 silly fetch manifest fast-deep-equal@^3.1.1
+228 silly fetch manifest json-schema-traverse@^0.4.1
+229 silly fetch manifest fast-json-stable-stringify@^2.0.0
+230 silly placeDep node_modules/eslint doctrine@3.0.0 OK for: eslint@8.56.0 want: ^3.0.0
+231 silly placeDep ROOT eslint-scope@7.2.2 OK for: eslint@8.56.0 want: ^7.2.2
+232 silly fetch manifest esrecurse@^4.3.0
+233 silly placeDep ROOT eslint-visitor-keys@3.4.3 OK for: eslint@8.56.0 want: ^3.4.3
+234 silly placeDep ROOT espree@9.6.1 OK for: eslint@8.56.0 want: ^9.6.1
+235 silly fetch manifest acorn@^8.9.0
+236 silly fetch manifest acorn-jsx@^5.3.2
+237 silly placeDep ROOT fast-deep-equal@3.1.3 OK for: eslint@8.56.0 want: ^3.1.3
+238 silly placeDep ROOT file-entry-cache@6.0.1 OK for: eslint@8.56.0 want: ^6.0.1
+239 silly fetch manifest flat-cache@^3.0.4
+240 silly placeDep ROOT globals@13.24.0 OK for: eslint@8.56.0 want: ^13.19.0
+241 silly fetch manifest type-fest@^0.20.2
+242 silly placeDep ROOT graphemer@1.4.0 OK for: eslint@8.56.0 want: ^1.4.0
+243 silly placeDep ROOT ignore@5.3.2 OK for: eslint@8.56.0 want: ^5.2.0
+244 silly placeDep ROOT is-path-inside@3.0.3 OK for: eslint@8.56.0 want: ^3.0.3
+245 silly placeDep ROOT js-yaml@4.1.1 OK for: eslint@8.56.0 want: ^4.1.0
+246 silly fetch manifest argparse@^2.0.1
+247 silly placeDep ROOT strip-ansi@6.0.1 OK for: eslint@8.56.0 want: ^6.0.1
+248 silly fetch manifest ansi-regex@^5.0.1
+249 silly placeDep ROOT text-table@0.2.0 OK for: eslint@8.56.0 want: ^0.2.0
+250 http fetch GET 200 https://registry.npmjs.org/import-fresh 20ms (cache hit)
+251 http fetch GET 200 https://registry.npmjs.org/esrecurse 16ms (cache hit)
+252 http fetch GET 200 https://registry.npmjs.org/uri-js 19ms (cache hit)
+253 http fetch GET 200 https://registry.npmjs.org/json-schema-traverse 20ms (cache hit)
+254 http fetch GET 200 https://registry.npmjs.org/fast-json-stable-stringify 18ms (cache hit)
+255 http fetch GET 200 https://registry.npmjs.org/strip-json-comments 22ms (cache hit)
+256 http fetch GET 200 https://registry.npmjs.org/acorn-jsx 16ms (cache hit)
+257 http fetch GET 200 https://registry.npmjs.org/acorn 17ms (cache hit)
+258 http fetch GET 200 https://registry.npmjs.org/flat-cache 17ms (cache hit)
+259 http fetch GET 200 https://registry.npmjs.org/argparse 15ms (cache hit)
+260 http fetch GET 200 https://registry.npmjs.org/type-fest 68ms (cache miss)
+261 http fetch GET 200 https://registry.npmjs.org/ansi-regex 73ms (cache miss)
+262 http fetch GET 200 https://registry.npmjs.org/@humanwhocodes%2fobject-schema 98ms (cache miss)
+263 timing idealTree:node_modules/eslint Completed in 104ms
+264 silly placeDep ROOT import-fresh@3.3.1 OK for: @eslint/eslintrc@2.1.4 want: ^3.2.1
+265 silly fetch manifest resolve-from@^4.0.0
+266 silly fetch manifest parent-module@^1.0.0
+267 silly placeDep ROOT strip-json-comments@3.1.1 OK for: @eslint/eslintrc@2.1.4 want: ^3.1.1
+268 http fetch GET 200 https://registry.npmjs.org/resolve-from 4ms (cache hit)
+269 http fetch GET 200 https://registry.npmjs.org/parent-module 3ms (cache hit)
+270 timing idealTree:node_modules/@eslint/eslintrc Completed in 5ms
+271 timing idealTree:node_modules/@eslint/js Completed in 0ms
+272 silly placeDep ROOT @humanwhocodes/object-schema@2.0.3 OK for: @humanwhocodes/config-array@0.11.14 want: ^2.0.2
+273 timing idealTree:node_modules/@humanwhocodes/config-array Completed in 1ms
+274 timing idealTree:node_modules/@humanwhocodes/object-schema Completed in 0ms
+275 timing idealTree:node_modules/@ungap/structured-clone Completed in 0ms
+276 silly placeDep ROOT fast-json-stable-stringify@2.1.0 OK for: ajv@6.15.0 want: ^2.0.0
+277 silly placeDep ROOT json-schema-traverse@0.4.1 OK for: ajv@6.15.0 want: ^0.4.1
+278 silly placeDep ROOT uri-js@4.4.1 OK for: ajv@6.15.0 want: ^4.2.2
+279 silly fetch manifest punycode@^2.1.0
+280 http fetch GET 200 https://registry.npmjs.org/punycode 3ms (cache hit)
+281 timing idealTree:node_modules/ajv Completed in 6ms
+282 silly fetch manifest eslint@^7.23.0 || ^8.0.0
+283 silly placeDep ROOT @next/eslint-plugin-next@13.5.6 OK for: eslint-config-next@13.5.6 want: 13.5.6
+284 silly fetch manifest glob@7.1.7
+285 silly placeDep ROOT @rushstack/eslint-patch@1.16.1 OK for: eslint-config-next@13.5.6 want: ^1.3.3
+286 silly placeDep ROOT @typescript-eslint/parser@6.21.0 OK for: eslint-config-next@13.5.6 want: ^5.4.2 || ^6.0.0
+287 silly fetch manifest @typescript-eslint/types@6.21.0
+288 silly fetch manifest @typescript-eslint/visitor-keys@6.21.0
+289 silly fetch manifest @typescript-eslint/scope-manager@6.21.0
+290 silly fetch manifest @typescript-eslint/typescript-estree@6.21.0
+291 silly placeDep ROOT eslint-plugin-react-hooks@5.0.0-canary-7118f5dd7-20230705 OK for: eslint-config-next@13.5.6 want: ^4.5.0 || 5.0.0-canary-7118f5dd7-20230705
+292 http fetch GET 200 https://registry.npmjs.org/@typescript-eslint%2fvisitor-keys 15ms (cache hit)
+293 http fetch GET 200 https://registry.npmjs.org/@typescript-eslint%2fscope-manager 52ms (cache hit)
+294 http fetch GET 200 https://registry.npmjs.org/@typescript-eslint%2ftypes 85ms (cache hit)
+295 http fetch GET 200 https://registry.npmjs.org/@typescript-eslint%2ftypescript-estree 113ms (cache hit)
+296 http fetch GET 200 https://registry.npmjs.org/glob 161ms (cache miss)
+297 timing idealTree:node_modules/eslint-config-next Completed in 165ms
+298 silly placeDep ROOT glob@7.1.7 OK for: @next/eslint-plugin-next@13.5.6 want: 7.1.7
+299 silly fetch manifest once@^1.3.0
+300 silly fetch manifest inflight@^1.0.4
+301 silly fetch manifest inherits@2
+302 silly fetch manifest fs.realpath@^1.0.0
+303 silly fetch manifest path-is-absolute@^1.0.0
+304 http fetch GET 200 https://registry.npmjs.org/inherits 47ms (cache miss)
+305 http fetch GET 200 https://registry.npmjs.org/fs.realpath 47ms (cache miss)
+306 http fetch GET 200 https://registry.npmjs.org/path-is-absolute 53ms (cache miss)
+307 http fetch GET 200 https://registry.npmjs.org/inflight 54ms (cache miss)
+308 http fetch GET 200 https://registry.npmjs.org/once 58ms (cache miss)
+309 timing idealTree:node_modules/@next/eslint-plugin-next Completed in 59ms
+310 timing idealTree:node_modules/@rushstack/eslint-patch Completed in 0ms
+311 silly placeDep ROOT @typescript-eslint/scope-manager@6.21.0 OK for: @typescript-eslint/parser@6.21.0 want: 6.21.0
+312 silly placeDep ROOT @typescript-eslint/types@6.21.0 OK for: @typescript-eslint/parser@6.21.0 want: 6.21.0
+313 silly placeDep ROOT @typescript-eslint/typescript-estree@6.21.0 OK for: @typescript-eslint/parser@6.21.0 want: 6.21.0
+314 silly fetch manifest globby@^11.1.0
+315 silly fetch manifest semver@^7.5.4
+316 silly fetch manifest minimatch@9.0.3
+317 silly fetch manifest ts-api-utils@^1.0.1
+318 silly placeDep ROOT @typescript-eslint/visitor-keys@6.21.0 OK for: @typescript-eslint/parser@6.21.0 want: 6.21.0
+319 http fetch GET 200 https://registry.npmjs.org/ts-api-utils 4ms (cache hit)
+320 http fetch GET 200 https://registry.npmjs.org/minimatch 5ms (cache hit)
+321 http fetch GET 200 https://registry.npmjs.org/semver 7ms (cache hit)
+322 http fetch GET 200 https://registry.npmjs.org/globby 59ms (cache miss)
+323 timing idealTree:node_modules/@typescript-eslint/parser Completed in 63ms
+324 timing idealTree:node_modules/@typescript-eslint/scope-manager Completed in 0ms
+325 timing idealTree:node_modules/@typescript-eslint/types Completed in 0ms
+326 silly fetch manifest typescript@>=4.2.0
+327 silly placeDep ROOT globby@11.1.0 OK for: @typescript-eslint/typescript-estree@6.21.0 want: ^11.1.0
+328 silly fetch manifest slash@^3.0.0
+329 silly fetch manifest merge2@^1.4.1
+330 silly fetch manifest dir-glob@^3.0.1
+331 silly fetch manifest fast-glob@^3.2.9
+332 silly fetch manifest array-union@^2.1.0
+333 silly placeDep node_modules/@typescript-eslint/typescript-estree minimatch@9.0.3 OK for: @typescript-eslint/typescript-estree@6.21.0 want: 9.0.3
+334 silly fetch manifest brace-expansion@^2.0.1
+335 silly placeDep node_modules/@typescript-eslint/typescript-estree semver@7.8.1 OK for: @typescript-eslint/typescript-estree@6.21.0 want: ^7.5.4
+336 silly placeDep ROOT ts-api-utils@1.4.3 OK for: @typescript-eslint/typescript-estree@6.21.0 want: ^1.0.1
+337 http fetch GET 200 https://registry.npmjs.org/brace-expansion 6ms (cache hit)
+338 http fetch GET 200 https://registry.npmjs.org/merge2 8ms (cache hit)
+339 http fetch GET 200 https://registry.npmjs.org/dir-glob 53ms (cache miss)
+340 http fetch GET 200 https://registry.npmjs.org/array-union 57ms (cache miss)
+341 http fetch GET 200 https://registry.npmjs.org/slash 66ms (cache miss)
+342 timing idealTree:node_modules/@typescript-eslint/typescript-estree Completed in 68ms
+343 timing idealTree:node_modules/@typescript-eslint/visitor-keys Completed in 1ms
+344 timing idealTree:node_modules/eslint-plugin-react-hooks Completed in 0ms
+345 silly placeDep ROOT esrecurse@4.3.0 OK for: eslint-scope@7.2.2 want: ^4.3.0
+346 timing idealTree:node_modules/eslint-scope Completed in 0ms
+347 timing idealTree:node_modules/eslint-visitor-keys Completed in 0ms
+348 silly placeDep ROOT acorn@8.16.0 OK for: espree@9.6.1 want: ^8.9.0
+349 silly placeDep ROOT acorn-jsx@5.3.2 OK for: espree@9.6.1 want: ^5.3.2
+350 timing idealTree:node_modules/espree Completed in 1ms
+351 timing idealTree:node_modules/acorn Completed in 1ms
+352 timing idealTree:node_modules/acorn-jsx Completed in 0ms
+353 timing idealTree:node_modules/esrecurse Completed in 0ms
+354 timing idealTree:node_modules/fast-deep-equal Completed in 0ms
+355 timing idealTree:node_modules/fast-json-stable-stringify Completed in 0ms
+356 silly placeDep ROOT flat-cache@3.2.0 OK for: file-entry-cache@6.0.1 want: ^3.0.4
+357 silly fetch manifest keyv@^4.5.3
+358 silly fetch manifest rimraf@^3.0.2
+359 silly fetch manifest flatted@^3.2.9
+360 http fetch GET 200 https://registry.npmjs.org/keyv 3ms (cache hit)
+361 http fetch GET 200 https://registry.npmjs.org/flatted 4ms (cache hit)
+362 http fetch GET 200 https://registry.npmjs.org/rimraf 63ms (cache miss)
+363 timing idealTree:node_modules/file-entry-cache Completed in 65ms
+364 silly placeDep ROOT flatted@3.4.2 OK for: flat-cache@3.2.0 want: ^3.2.9
+365 silly placeDep ROOT keyv@4.5.4 OK for: flat-cache@3.2.0 want: ^4.5.3
+366 silly fetch manifest json-buffer@3.0.1
+367 silly placeDep ROOT rimraf@3.0.2 OK for: flat-cache@3.2.0 want: ^3.0.2
+368 http fetch GET 200 https://registry.npmjs.org/json-buffer 4ms (cache hit)
+369 timing idealTree:node_modules/flat-cache Completed in 6ms
+370 timing idealTree:node_modules/flatted Completed in 0ms
+371 timing idealTree:node_modules/fraction.js Completed in 0ms
+372 silly placeDep ROOT fs.realpath@1.0.0 OK for: glob@7.1.7 want: ^1.0.0
+373 silly placeDep ROOT inflight@1.0.6 OK for: glob@7.1.7 want: ^1.0.4
+374 silly fetch manifest wrappy@1
+375 silly placeDep ROOT inherits@2.0.4 OK for: glob@7.1.7 want: 2
+376 silly placeDep ROOT once@1.4.0 OK for: glob@7.1.7 want: ^1.3.0
+377 silly placeDep ROOT path-is-absolute@1.0.1 OK for: glob@7.1.7 want: ^1.0.0
+378 http fetch GET 200 https://registry.npmjs.org/wrappy 63ms (cache miss)
+379 timing idealTree:node_modules/glob Completed in 65ms
+380 timing idealTree:node_modules/fs.realpath Completed in 0ms
+381 silly placeDep ROOT type-fest@0.20.2 OK for: globals@13.24.0 want: ^0.20.2
+382 timing idealTree:node_modules/globals Completed in 1ms
+383 silly placeDep ROOT array-union@2.1.0 OK for: globby@11.1.0 want: ^2.1.0
+384 silly placeDep ROOT dir-glob@3.0.1 OK for: globby@11.1.0 want: ^3.0.1
+385 silly fetch manifest path-type@^4.0.0
+386 silly placeDep ROOT fast-glob@3.3.3 OK for: globby@11.1.0 want: ^3.2.9
+387 silly fetch manifest glob-parent@^5.1.2
+388 silly fetch manifest merge2@^1.3.0
+389 silly fetch manifest micromatch@^4.0.8
+390 silly placeDep ROOT merge2@1.4.1 OK for: globby@11.1.0 want: ^1.4.1
+391 silly placeDep ROOT slash@3.0.0 OK for: globby@11.1.0 want: ^3.0.0
+392 http fetch GET 200 https://registry.npmjs.org/glob-parent 4ms (cache hit)
+393 http fetch GET 200 https://registry.npmjs.org/path-type 59ms (cache miss)
+394 timing idealTree:node_modules/globby Completed in 60ms
+395 timing idealTree:node_modules/array-union Completed in 0ms
+396 silly placeDep ROOT path-type@4.0.0 OK for: dir-glob@3.0.1 want: ^4.0.0
+397 timing idealTree:node_modules/dir-glob Completed in 0ms
+398 silly placeDep node_modules/fast-glob glob-parent@5.1.2 OK for: fast-glob@3.3.3 want: ^5.1.2
+399 silly placeDep ROOT micromatch@4.0.8 OK for: fast-glob@3.3.3 want: ^4.0.8
+400 silly fetch manifest braces@^3.0.3
+401 silly fetch manifest picomatch@^2.3.1
+402 http fetch GET 200 https://registry.npmjs.org/braces 3ms (cache hit)
+403 http fetch GET 200 https://registry.npmjs.org/picomatch 3ms (cache hit)
+404 timing idealTree:node_modules/fast-glob Completed in 5ms
+405 timing idealTree:node_modules/graphemer Completed in 0ms
+406 timing idealTree:node_modules/ignore Completed in 0ms
+407 silly placeDep ROOT parent-module@1.0.1 OK for: import-fresh@3.3.1 want: ^1.0.0
+408 silly fetch manifest callsites@^3.0.0
+409 silly placeDep ROOT resolve-from@4.0.0 OK for: import-fresh@3.3.1 want: ^4.0.0
+410 http fetch GET 200 https://registry.npmjs.org/callsites 3ms (cache hit)
+411 timing idealTree:node_modules/import-fresh Completed in 4ms
+412 silly placeDep ROOT wrappy@1.0.2 OK for: inflight@1.0.6 want: 1
+413 timing idealTree:node_modules/inflight Completed in 0ms
+414 timing idealTree:node_modules/inherits Completed in 0ms
+415 timing idealTree:node_modules/is-path-inside Completed in 0ms
+416 silly placeDep ROOT argparse@2.0.1 OK for: js-yaml@4.1.1 want: ^2.0.1
+417 timing idealTree:node_modules/js-yaml Completed in 1ms
+418 timing idealTree:node_modules/argparse Completed in 0ms
+419 timing idealTree:node_modules/json-schema-traverse Completed in 0ms
+420 silly placeDep ROOT json-buffer@3.0.1 OK for: keyv@4.5.4 want: 3.0.1
+421 timing idealTree:node_modules/keyv Completed in 0ms
+422 timing idealTree:node_modules/json-buffer Completed in 0ms
+423 timing idealTree:node_modules/merge2 Completed in 0ms
+424 silly placeDep ROOT braces@3.0.3 OK for: micromatch@4.0.8 want: ^3.0.3
+425 silly fetch manifest fill-range@^7.1.1
+426 silly placeDep ROOT picomatch@2.3.2 OK for: micromatch@4.0.8 want: ^2.3.1
+427 http fetch GET 200 https://registry.npmjs.org/fill-range 3ms (cache hit)
+428 timing idealTree:node_modules/micromatch Completed in 3ms
+429 silly placeDep ROOT fill-range@7.1.1 OK for: braces@3.0.3 want: ^7.1.1
+430 silly fetch manifest to-regex-range@^5.0.1
+431 http fetch GET 200 https://registry.npmjs.org/to-regex-range 4ms (cache hit)
+432 timing idealTree:node_modules/braces Completed in 5ms
+433 silly placeDep ROOT to-regex-range@5.0.1 OK for: fill-range@7.1.1 want: ^5.0.1
+434 silly fetch manifest is-number@^7.0.0
+435 http fetch GET 200 https://registry.npmjs.org/is-number 2ms (cache hit)
+436 timing idealTree:node_modules/fill-range Completed in 3ms
+437 silly fetch manifest react@^18.2.0
+438 silly placeDep ROOT @next/env@13.5.6 OK for: next@13.5.6 want: 13.5.6
+439 silly placeDep ROOT @next/swc-darwin-arm64@13.5.6 OK for: next@13.5.6 want: 13.5.6
+440 silly placeDep ROOT @next/swc-darwin-x64@13.5.6 OK for: next@13.5.6 want: 13.5.6
+441 silly placeDep ROOT @next/swc-linux-arm64-gnu@13.5.6 OK for: next@13.5.6 want: 13.5.6
+442 silly placeDep ROOT @next/swc-linux-arm64-musl@13.5.6 OK for: next@13.5.6 want: 13.5.6
+443 silly placeDep ROOT @next/swc-linux-x64-gnu@13.5.6 OK for: next@13.5.6 want: 13.5.6
+444 silly placeDep ROOT @next/swc-linux-x64-musl@13.5.6 OK for: next@13.5.6 want: 13.5.6
+445 silly placeDep ROOT @next/swc-win32-arm64-msvc@13.5.6 OK for: next@13.5.6 want: 13.5.6
+446 silly placeDep ROOT @next/swc-win32-ia32-msvc@13.5.6 OK for: next@13.5.6 want: 13.5.6
+447 silly placeDep ROOT @next/swc-win32-x64-msvc@13.5.6 OK for: next@13.5.6 want: 13.5.6
+448 silly placeDep ROOT @swc/helpers@0.5.2 OK for: next@13.5.6 want: 0.5.2
+449 silly placeDep ROOT busboy@1.6.0 OK for: next@13.5.6 want: 1.6.0
+450 silly fetch manifest streamsearch@^1.1.0
+451 silly placeDep ROOT styled-jsx@5.1.1 OK for: next@13.5.6 want: 5.1.1
+452 silly fetch manifest client-only@0.0.1
+453 silly placeDep ROOT watchpack@2.4.0 OK for: next@13.5.6 want: 2.4.0
+454 silly fetch manifest glob-to-regexp@^0.4.1
+455 http fetch GET 200 https://registry.npmjs.org/client-only 6ms (cache hit)
+456 http fetch GET 200 https://registry.npmjs.org/glob-to-regexp 61ms (cache miss)
+457 http fetch GET 200 https://registry.npmjs.org/streamsearch 63ms (cache miss)
+458 timing idealTree:node_modules/next Completed in 73ms
+459 timing idealTree:node_modules/@next/env Completed in 0ms
+460 timing idealTree:node_modules/@next/swc-darwin-arm64 Completed in 0ms
+461 timing idealTree:node_modules/@next/swc-darwin-x64 Completed in 0ms
+462 timing idealTree:node_modules/@next/swc-linux-arm64-gnu Completed in 0ms
+463 timing idealTree:node_modules/@next/swc-linux-arm64-musl Completed in 0ms
+464 timing idealTree:node_modules/@next/swc-linux-x64-gnu Completed in 0ms
+465 timing idealTree:node_modules/@next/swc-linux-x64-musl Completed in 0ms
+466 timing idealTree:node_modules/@next/swc-win32-arm64-msvc Completed in 0ms
+467 timing idealTree:node_modules/@next/swc-win32-ia32-msvc Completed in 0ms
+468 timing idealTree:node_modules/@next/swc-win32-x64-msvc Completed in 0ms
+469 timing idealTree:node_modules/@swc/helpers Completed in 0ms
+470 silly placeDep ROOT streamsearch@1.1.0 OK for: busboy@1.6.0 want: ^1.1.0
+471 timing idealTree:node_modules/busboy Completed in 1ms
+472 timing idealTree:node_modules/normalize-range Completed in 0ms
+473 timing idealTree:node_modules/once Completed in 0ms
+474 silly placeDep ROOT callsites@3.1.0 OK for: parent-module@1.0.1 want: ^3.0.0
+475 timing idealTree:node_modules/parent-module Completed in 0ms
+476 timing idealTree:node_modules/callsites Completed in 0ms
+477 timing idealTree:node_modules/path-is-absolute Completed in 0ms
+478 timing idealTree:node_modules/path-type Completed in 0ms
+479 timing idealTree:node_modules/picomatch Completed in 0ms
+480 timing idealTree:node_modules/postcss Completed in 0ms
+481 timing idealTree:node_modules/postcss-value-parser Completed in 0ms
+482 timing idealTree:node_modules/react Completed in 0ms
+483 silly placeDep ROOT scheduler@0.23.2 OK for: react-dom@18.2.0 want: ^0.23.0
+484 timing idealTree:node_modules/react-dom Completed in 0ms
+485 timing idealTree:node_modules/resolve-from Completed in 0ms
+486 timing idealTree:node_modules/rimraf Completed in 0ms
+487 timing idealTree:node_modules/scheduler Completed in 0ms
+488 timing idealTree:node_modules/slash Completed in 0ms
+489 timing idealTree:node_modules/streamsearch Completed in 0ms
+490 silly placeDep ROOT ansi-regex@5.0.1 OK for: strip-ansi@6.0.1 want: ^5.0.1
+491 timing idealTree:node_modules/strip-ansi Completed in 0ms
+492 timing idealTree:node_modules/ansi-regex Completed in 0ms
+493 timing idealTree:node_modules/strip-json-comments Completed in 0ms
+494 silly placeDep ROOT client-only@0.0.1 OK for: styled-jsx@5.1.1 want: 0.0.1
+495 timing idealTree:node_modules/styled-jsx Completed in 0ms
+496 timing idealTree:node_modules/client-only Completed in 0ms
+497 silly fetch manifest postcss@^8.4.23
+498 silly fetch manifest ts-node@>=9.0.0
+499 http fetch GET 200 https://registry.npmjs.org/ts-node 62ms (cache miss)
+500 silly fetch manifest @swc/core@>=1.2.50
+501 http fetch GET 200 https://registry.npmjs.org/@swc%2fcore 200ms (cache miss)
+502 silly fetch manifest @swc/helpers@>=0.5.17
+503 silly fetch manifest @swc/wasm@>=1.2.50
+504 http fetch GET 200 https://registry.npmjs.org/@swc%2fwasm 124ms (cache miss)
+505 silly fetch manifest @types/node@*
+506 silly fetch manifest typescript@>=2.7
+507 silly placeDep ROOT arg@5.0.2 OK for: tailwindcss@3.4.1 want: ^5.0.2
+508 silly placeDep ROOT chokidar@3.6.0 OK for: tailwindcss@3.4.1 want: ^3.5.3
+509 silly fetch manifest anymatch@~3.1.2
+510 silly fetch manifest readdirp@~3.6.0
+511 silly fetch manifest glob-parent@~5.1.2
+512 silly fetch manifest is-binary-path@~2.1.0
+513 silly fetch manifest normalize-path@~3.0.0
+514 silly fetch manifest fsevents@~2.3.2
+515 silly placeDep ROOT didyoumean@1.2.2 OK for: tailwindcss@3.4.1 want: ^1.2.2
+516 silly placeDep ROOT dlv@1.1.3 OK for: tailwindcss@3.4.1 want: ^1.1.3
+517 silly placeDep node_modules/tailwindcss jiti@1.21.7 OK for: tailwindcss@3.4.1 want: ^1.19.1
+518 silly placeDep ROOT lilconfig@2.1.0 OK for: tailwindcss@3.4.1 want: ^2.1.0
+519 silly placeDep ROOT normalize-path@3.0.0 OK for: tailwindcss@3.4.1 want: ^3.0.0
+520 silly placeDep ROOT object-hash@3.0.0 OK for: tailwindcss@3.4.1 want: ^3.0.0
+521 silly placeDep ROOT postcss-import@15.1.0 OK for: tailwindcss@3.4.1 want: ^15.1.0
+522 silly fetch manifest resolve@^1.1.7
+523 silly fetch manifest read-cache@^1.0.0
+524 silly placeDep ROOT postcss-js@4.1.0 OK for: tailwindcss@3.4.1 want: ^4.0.1
+525 silly fetch manifest camelcase-css@^2.0.1
+526 silly placeDep node_modules/tailwindcss postcss-load-config@4.0.2 OK for: tailwindcss@3.4.1 want: ^4.0.1
+527 silly fetch manifest yaml@^2.3.4
+528 silly fetch manifest lilconfig@^3.0.0
+529 silly placeDep ROOT postcss-nested@6.2.0 OK for: tailwindcss@3.4.1 want: ^6.0.1
+530 silly fetch manifest postcss-selector-parser@^6.1.1
+531 silly placeDep ROOT postcss-selector-parser@6.1.2 OK for: tailwindcss@3.4.1 want: ^6.0.11
+532 silly fetch manifest cssesc@^3.0.0
+533 silly fetch manifest util-deprecate@^1.0.2
+534 silly placeDep node_modules/tailwindcss resolve@1.22.12 OK for: tailwindcss@3.4.1 want: ^1.22.2
+535 silly placeDep ROOT sucrase@3.35.1 OK for: tailwindcss@3.4.1 want: ^3.32.0
+536 silly fetch manifest commander@^4.0.0
+537 silly fetch manifest lines-and-columns@^1.1.6
+538 silly fetch manifest mz@^2.7.0
+539 silly fetch manifest pirates@^4.0.1
+540 silly fetch manifest ts-interface-checker@^0.1.9
+541 http fetch GET 200 https://registry.npmjs.org/read-cache 68ms (cache miss)
+542 http fetch GET 200 https://registry.npmjs.org/camelcase-css 68ms (cache miss)
+543 http fetch GET 200 https://registry.npmjs.org/util-deprecate 65ms (cache miss)
+544 http fetch GET 200 https://registry.npmjs.org/is-binary-path 75ms (cache miss)
+545 http fetch GET 200 https://registry.npmjs.org/anymatch 77ms (cache miss)
+546 http fetch GET 200 https://registry.npmjs.org/lines-and-columns 65ms (cache miss)
+547 http fetch GET 200 https://registry.npmjs.org/readdirp 77ms (cache miss)
+548 http fetch GET 200 https://registry.npmjs.org/mz 66ms (cache miss)
+549 http fetch GET 200 https://registry.npmjs.org/cssesc 68ms (cache miss)
+550 http fetch GET 200 https://registry.npmjs.org/fsevents 78ms (cache miss)
+551 http fetch GET 200 https://registry.npmjs.org/ts-interface-checker 67ms (cache miss)
+552 http fetch GET 200 https://registry.npmjs.org/pirates 70ms (cache miss)
+553 http fetch GET 200 https://registry.npmjs.org/commander 73ms (cache miss)
+554 http fetch GET 200 https://registry.npmjs.org/yaml 77ms (cache miss)
+555 timing idealTree:node_modules/tailwindcss Completed in 491ms
+556 timing idealTree:node_modules/arg Completed in 0ms
+557 silly placeDep ROOT anymatch@3.1.3 OK for: chokidar@3.6.0 want: ~3.1.2
+558 silly placeDep ROOT fsevents@2.3.3 OK for: chokidar@3.6.0 want: ~2.3.2
+559 silly placeDep node_modules/chokidar glob-parent@5.1.2 OK for: chokidar@3.6.0 want: ~5.1.2
+560 silly placeDep ROOT is-binary-path@2.1.0 OK for: chokidar@3.6.0 want: ~2.1.0
+561 silly fetch manifest binary-extensions@^2.0.0
+562 silly placeDep ROOT readdirp@3.6.0 OK for: chokidar@3.6.0 want: ~3.6.0
+563 http fetch GET 200 https://registry.npmjs.org/binary-extensions 58ms (cache miss)
+564 timing idealTree:node_modules/chokidar Completed in 62ms
+565 timing idealTree:node_modules/anymatch Completed in 0ms
+566 timing idealTree:node_modules/didyoumean Completed in 0ms
+567 timing idealTree:node_modules/dlv Completed in 0ms
+568 timing idealTree:node_modules/fsevents Completed in 0ms
+569 silly placeDep ROOT binary-extensions@2.3.0 OK for: is-binary-path@2.1.0 want: ^2.0.0
+570 timing idealTree:node_modules/is-binary-path Completed in 0ms
+571 timing idealTree:node_modules/binary-extensions Completed in 0ms
+572 timing idealTree:node_modules/lilconfig Completed in 0ms
+573 timing idealTree:node_modules/normalize-path Completed in 1ms
+574 timing idealTree:node_modules/object-hash Completed in 0ms
+575 silly placeDep ROOT read-cache@1.0.0 OK for: postcss-import@15.1.0 want: ^1.0.0
+576 silly fetch manifest pify@^2.3.0
+577 silly placeDep node_modules/postcss-import resolve@1.22.12 OK for: postcss-import@15.1.0 want: ^1.1.7
+578 http fetch GET 200 https://registry.npmjs.org/pify 57ms (cache miss)
+579 timing idealTree:node_modules/postcss-import Completed in 57ms
+580 silly placeDep ROOT camelcase-css@2.0.1 OK for: postcss-js@4.1.0 want: ^2.0.1
+581 timing idealTree:node_modules/postcss-js Completed in 1ms
+582 timing idealTree:node_modules/camelcase-css Completed in 0ms
+583 timing idealTree:node_modules/postcss-nested Completed in 0ms
+584 silly placeDep ROOT cssesc@3.0.0 OK for: postcss-selector-parser@6.1.2 want: ^3.0.0
+585 silly placeDep ROOT util-deprecate@1.0.2 OK for: postcss-selector-parser@6.1.2 want: ^1.0.2
+586 timing idealTree:node_modules/postcss-selector-parser Completed in 1ms
+587 timing idealTree:node_modules/cssesc Completed in 0ms
+588 silly placeDep ROOT pify@2.3.0 OK for: read-cache@1.0.0 want: ^2.3.0
+589 timing idealTree:node_modules/read-cache Completed in 0ms
+590 timing idealTree:node_modules/pify Completed in 0ms
+591 timing idealTree:node_modules/readdirp Completed in 0ms
+592 silly placeDep ROOT commander@4.1.1 OK for: sucrase@3.35.1 want: ^4.0.0
+593 silly placeDep ROOT lines-and-columns@1.2.4 OK for: sucrase@3.35.1 want: ^1.1.6
+594 silly placeDep ROOT mz@2.7.0 OK for: sucrase@3.35.1 want: ^2.7.0
+595 silly fetch manifest any-promise@^1.0.0
+596 silly fetch manifest thenify-all@^1.0.0
+597 silly placeDep ROOT pirates@4.0.7 OK for: sucrase@3.35.1 want: ^4.0.1
+598 silly placeDep ROOT ts-interface-checker@0.1.13 OK for: sucrase@3.35.1 want: ^0.1.9
+599 http fetch GET 200 https://registry.npmjs.org/any-promise 55ms (cache miss)
+600 http fetch GET 200 https://registry.npmjs.org/thenify-all 55ms (cache miss)
+601 timing idealTree:node_modules/sucrase Completed in 57ms
+602 timing idealTree:node_modules/commander Completed in 0ms
+603 timing idealTree:node_modules/lines-and-columns Completed in 0ms
+604 silly placeDep ROOT any-promise@1.3.0 OK for: mz@2.7.0 want: ^1.0.0
+605 silly placeDep ROOT thenify-all@1.6.0 OK for: mz@2.7.0 want: ^1.0.0
+606 silly fetch manifest thenify@>= 3.1.0 < 4
+607 http fetch GET 200 https://registry.npmjs.org/thenify 48ms (cache miss)
+608 timing idealTree:node_modules/mz Completed in 50ms
+609 timing idealTree:node_modules/any-promise Completed in 0ms
+610 timing idealTree:node_modules/pirates Completed in 0ms
+611 timing idealTree:node_modules/text-table Completed in 0ms
+612 silly placeDep ROOT thenify@3.3.1 OK for: thenify-all@1.6.0 want: >= 3.1.0 < 4
+613 timing idealTree:node_modules/thenify-all Completed in 1ms
+614 timing idealTree:node_modules/thenify Completed in 0ms
+615 silly placeDep ROOT is-number@7.0.0 OK for: to-regex-range@5.0.1 want: ^7.0.0
+616 timing idealTree:node_modules/to-regex-range Completed in 1ms
+617 timing idealTree:node_modules/is-number Completed in 0ms
+618 timing idealTree:node_modules/ts-api-utils Completed in 0ms
+619 timing idealTree:node_modules/ts-interface-checker Completed in 0ms
+620 timing idealTree:node_modules/type-fest Completed in 0ms
+621 timing idealTree:node_modules/typescript Completed in 0ms
+622 timing idealTree:node_modules/undici-types Completed in 0ms
+623 silly placeDep ROOT punycode@2.3.1 OK for: uri-js@4.4.1 want: ^2.1.0
+624 timing idealTree:node_modules/uri-js Completed in 0ms
+625 timing idealTree:node_modules/punycode Completed in 0ms
+626 timing idealTree:node_modules/util-deprecate Completed in 0ms
+627 silly placeDep ROOT glob-to-regexp@0.4.1 OK for: watchpack@2.4.0 want: ^0.4.1
+628 timing idealTree:node_modules/watchpack Completed in 1ms
+629 timing idealTree:node_modules/glob-to-regexp Completed in 0ms
+630 timing idealTree:node_modules/wrappy Completed in 0ms
+631 timing idealTree:node_modules/@tailwindcss/node/node_modules/tailwindcss Completed in 0ms
+632 timing idealTree:node_modules/@tailwindcss/postcss/node_modules/postcss Completed in 0ms
+633 timing idealTree:node_modules/@tailwindcss/postcss/node_modules/tailwindcss Completed in 0ms
+634 silly placeDep node_modules/@typescript-eslint/typescript-estree brace-expansion@2.1.1 OK for: minimatch@9.0.3 want: ^2.0.1
+635 timing idealTree:node_modules/@typescript-eslint/typescript-estree/node_modules/minimatch Completed in 0ms
+636 timing idealTree:node_modules/@typescript-eslint/typescript-estree/node_modules/brace-expansion Completed in 0ms
+637 timing idealTree:node_modules/@typescript-eslint/typescript-estree/node_modules/semver Completed in 0ms
+638 timing idealTree:node_modules/chokidar/node_modules/glob-parent Completed in 0ms
+639 timing idealTree:node_modules/eslint/node_modules/doctrine Completed in 0ms
+640 timing idealTree:node_modules/fast-glob/node_modules/glob-parent Completed in 0ms
+641 timing idealTree:node_modules/postcss-import/node_modules/resolve Completed in 0ms
+642 timing idealTree:node_modules/tailwindcss/node_modules/jiti Completed in 0ms
+643 silly placeDep node_modules/tailwindcss/node_modules/postcss-load-config lilconfig@3.1.3 OK for: postcss-load-config@4.0.2 want: ^3.0.0
+644 silly placeDep ROOT yaml@2.9.0 OK for: postcss-load-config@4.0.2 want: ^2.3.4
+645 timing idealTree:node_modules/tailwindcss/node_modules/postcss-load-config Completed in 1ms
+646 timing idealTree:node_modules/yaml Completed in 0ms
+647 timing idealTree:node_modules/tailwindcss/node_modules/resolve Completed in 0ms
+648 timing idealTree:node_modules/tailwindcss/node_modules/postcss-load-config/node_modules/lilconfig Completed in 0ms
+649 timing idealTree:buildDeps Completed in 2843ms
+650 timing idealTree:fixDepFlags Completed in 2ms
+651 warn EBADENGINE Unsupported engine {
+651 warn EBADENGINE   package: '@google/genai@2.7.0',
+651 warn EBADENGINE   required: { node: '>=20.0.0' },
+651 warn EBADENGINE   current: { node: 'v18.16.0', npm: '9.6.7' }
+651 warn EBADENGINE }
+652 timing idealTree Completed in 2956ms
+653 timing reify:loadTrees Completed in 2956ms
+654 timing reify:diffTrees Completed in 5ms
+655 silly reify mark retired [
+655 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/code-frame'
+655 silly reify ]
+656 silly reify mark retired [
+656 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/compat-data'
+656 silly reify ]
+657 silly reify mark retired [
+657 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/core'
+657 silly reify ]
+658 silly reify mark retired [
+658 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/generator'
+658 silly reify ]
+659 silly reify mark retired [
+659 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/helper-compilation-targets'
+659 silly reify ]
+660 silly reify mark retired [
+660 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/helper-globals'
+660 silly reify ]
+661 silly reify mark retired [
+661 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/helper-module-imports'
+661 silly reify ]
+662 silly reify mark retired [
+662 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/helper-module-transforms'
+662 silly reify ]
+663 silly reify mark retired [
+663 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/helper-string-parser'
+663 silly reify ]
+664 silly reify mark retired [
+664 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/helper-validator-identifier'
+664 silly reify ]
+665 silly reify mark retired [
+665 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/helper-validator-option'
+665 silly reify ]
+666 silly reify mark retired [
+666 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/helpers'
+666 silly reify ]
+667 silly reify mark retired [
+667 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/parser',
+667 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/.bin/parser'
+667 silly reify ]
+668 silly reify mark retired [
+668 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/template'
+668 silly reify ]
+669 silly reify mark retired [
+669 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/traverse'
+669 silly reify ]
+670 silly reify mark retired [
+670 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/types'
+670 silly reify ]
+671 silly reify mark retired [
+671 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@eslint-community/eslint-utils/node_modules/eslint-visitor-keys'
+671 silly reify ]
+672 silly reify mark retired [
+672 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@eslint/config-array'
+672 silly reify ]
+673 silly reify mark retired [
+673 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@eslint/config-helpers'
+673 silly reify ]
+674 silly reify mark retired [
+674 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@eslint/core'
+674 silly reify ]
+675 silly reify mark retired [
+675 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@eslint/eslintrc'
+675 silly reify ]
+676 silly reify mark retired [
+676 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@eslint/js'
+676 silly reify ]
+677 silly reify mark retired [
+677 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@eslint/object-schema'
+677 silly reify ]
+678 silly reify mark retired [
+678 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@eslint/plugin-kit'
+678 silly reify ]
+679 silly reify mark retired [
+679 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@humanfs/core'
+679 silly reify ]
+680 silly reify mark retired [
+680 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@humanfs/node'
+680 silly reify ]
+681 silly reify mark retired [
+681 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@humanfs/types'
+681 silly reify ]
+682 silly reify mark retired [
+682 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@humanwhocodes/retry'
+682 silly reify ]
+683 silly reify mark retired [
+683 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@img/sharp-libvips-darwin-arm64'
+683 silly reify ]
+684 silly reify mark retired [
+684 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@jridgewell/remapping'
+684 silly reify ]
+685 silly reify mark retired [
+685 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@next/env'
+685 silly reify ]
+686 silly reify mark retired [
+686 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@next/eslint-plugin-next'
+686 silly reify ]
+687 silly reify mark retired [
+687 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@next/swc-darwin-arm64'
+687 silly reify ]
+688 silly reify mark retired [
+688 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@swc/helpers'
+688 silly reify ]
+689 silly reify mark retired [
+689 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@tailwindcss/node'
+689 silly reify ]
+690 silly reify mark retired [
+690 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@tailwindcss/oxide'
+690 silly reify ]
+691 silly reify mark retired [
+691 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@tailwindcss/postcss'
+691 silly reify ]
+692 silly reify mark retired [
+692 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@types/estree'
+692 silly reify ]
+693 silly reify mark retired [
+693 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@types/json-schema'
+693 silly reify ]
+694 silly reify mark retired [
+694 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@types/node'
+694 silly reify ]
+695 silly reify mark retired [
+695 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@types/react'
+695 silly reify ]
+696 silly reify mark retired [
+696 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@types/react-dom'
+696 silly reify ]
+697 silly reify mark retired [
+697 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@typescript-eslint/eslint-plugin'
+697 silly reify ]
+698 silly reify mark retired [
+698 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@typescript-eslint/parser'
+698 silly reify ]
+699 silly reify mark retired [
+699 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@typescript-eslint/project-service'
+699 silly reify ]
+700 silly reify mark retired [
+700 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@typescript-eslint/scope-manager'
+700 silly reify ]
+701 silly reify mark retired [
+701 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@typescript-eslint/tsconfig-utils'
+701 silly reify ]
+702 silly reify mark retired [
+702 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@typescript-eslint/type-utils'
+702 silly reify ]
+703 silly reify mark retired [
+703 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@typescript-eslint/types'
+703 silly reify ]
+704 silly reify mark retired [
+704 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@typescript-eslint/typescript-estree'
+704 silly reify ]
+705 silly reify mark retired [
+705 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@typescript-eslint/utils'
+705 silly reify ]
+706 silly reify mark retired [
+706 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@typescript-eslint/visitor-keys'
+706 silly reify ]
+707 silly reify mark retired [
+707 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/convert-source-map'
+707 silly reify ]
+708 silly reify mark retired [
+708 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/detect-libc'
+708 silly reify ]
+709 silly reify mark retired [
+709 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/enhanced-resolve'
+709 silly reify ]
+710 silly reify mark retired [
+710 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/eslint',
+710 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/.bin/eslint'
+710 silly reify ]
+711 silly reify mark retired [
+711 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/eslint-config-next'
+711 silly reify ]
+712 silly reify mark retired [
+712 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/eslint-plugin-react-hooks'
+712 silly reify ]
+713 silly reify mark retired [
+713 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/eslint-scope'
+713 silly reify ]
+714 silly reify mark retired [
+714 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/eslint-visitor-keys'
+714 silly reify ]
+715 silly reify mark retired [ '/Users/LP1433/Work/External/app-code-review/node_modules/espree' ]
+716 silly reify mark retired [
+716 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/fast-glob'
+716 silly reify ]
+717 silly reify mark retired [
+717 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/file-entry-cache'
+717 silly reify ]
+718 silly reify mark retired [
+718 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/flat-cache'
+718 silly reify ]
+719 silly reify mark retired [ '/Users/LP1433/Work/External/app-code-review/node_modules/gensync' ]
+720 silly reify mark retired [ '/Users/LP1433/Work/External/app-code-review/node_modules/globals' ]
+721 silly reify mark retired [
+721 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/hermes-estree'
+721 silly reify ]
+722 silly reify mark retired [
+722 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/hermes-parser'
+722 silly reify ]
+723 silly reify mark retired [
+723 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/jiti',
+723 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/.bin/jiti'
+723 silly reify ]
+724 silly reify mark retired [
+724 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/jsesc',
+724 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/.bin/jsesc'
+724 silly reify ]
+725 silly reify mark retired [
+725 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/json5',
+725 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/.bin/json5'
+725 silly reify ]
+726 silly reify mark retired [
+726 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/lightningcss'
+726 silly reify ]
+727 silly reify mark retired [
+727 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/lightningcss-darwin-arm64'
+727 silly reify ]
+728 silly reify mark retired [
+728 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/lru-cache'
+728 silly reify ]
+729 silly reify mark retired [
+729 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/magic-string'
+729 silly reify ]
+730 silly reify mark retired [
+730 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/next',
+730 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/.bin/next'
+730 silly reify ]
+731 silly reify mark retired [ '/Users/LP1433/Work/External/app-code-review/node_modules/postcss' ]
+732 silly reify mark retired [ '/Users/LP1433/Work/External/app-code-review/node_modules/react' ]
+733 silly reify mark retired [
+733 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/react-dom'
+733 silly reify ]
+734 silly reify mark retired [
+734 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/scheduler'
+734 silly reify ]
+735 silly reify mark retired [
+735 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/styled-jsx'
+735 silly reify ]
+736 silly reify mark retired [
+736 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/tailwindcss'
+736 silly reify ]
+737 silly reify mark retired [ '/Users/LP1433/Work/External/app-code-review/node_modules/tapable' ]
+738 silly reify mark retired [
+738 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/ts-api-utils'
+738 silly reify ]
+739 silly reify mark retired [
+739 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/typescript',
+739 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/.bin/tsc',
+739 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/.bin/tsserver'
+739 silly reify ]
+740 silly reify mark retired [
+740 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/typescript-eslint'
+740 silly reify ]
+741 silly reify mark retired [
+741 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/undici-types'
+741 silly reify ]
+742 silly reify mark retired [ '/Users/LP1433/Work/External/app-code-review/node_modules/yallist' ]
+743 silly reify mark retired [ '/Users/LP1433/Work/External/app-code-review/node_modules/zod' ]
+744 silly reify mark retired [
+744 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/zod-validation-error'
+744 silly reify ]
+745 silly reify moves {
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/code-frame': '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/.code-frame-8NNql3cR',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/compat-data': '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/.compat-data-8U7yPIWM',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/core': '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/.core-0TrITgY0',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/generator': '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/.generator-Lu7yu0qM',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/helper-compilation-targets': '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/.helper-compilation-targets-S1BLQz2U',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/helper-globals': '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/.helper-globals-RRHGsX0U',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/helper-module-imports': '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/.helper-module-imports-Y183J5hz',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/helper-module-transforms': '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/.helper-module-transforms-JZL3DDPQ',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/helper-string-parser': '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/.helper-string-parser-1hohGYbR',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/helper-validator-identifier': '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/.helper-validator-identifier-CZP4xwKO',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/helper-validator-option': '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/.helper-validator-option-zYtWwspi',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/helpers': '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/.helpers-mYNCP4R8',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/parser': '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/.parser-2fmrAIbH',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/.bin/parser': '/Users/LP1433/Work/External/app-code-review/node_modules/.bin/.parser-QfHSeoQZ',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/template': '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/.template-YGuknCKT',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/traverse': '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/.traverse-uO3rvu3M',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/types': '/Users/LP1433/Work/External/app-code-review/node_modules/@babel/.types-skvpGXGq',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@eslint-community/eslint-utils/node_modules/eslint-visitor-keys': '/Users/LP1433/Work/External/app-code-review/node_modules/@eslint-community/eslint-utils/node_modules/.eslint-visitor-keys-fwZ0MSYP',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@eslint/config-array': '/Users/LP1433/Work/External/app-code-review/node_modules/@eslint/.config-array-sTfD52ol',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@eslint/config-helpers': '/Users/LP1433/Work/External/app-code-review/node_modules/@eslint/.config-helpers-oPUcYHOF',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@eslint/core': '/Users/LP1433/Work/External/app-code-review/node_modules/@eslint/.core-sOGwpy1I',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@eslint/eslintrc': '/Users/LP1433/Work/External/app-code-review/node_modules/@eslint/.eslintrc-pHLVc5t6',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@eslint/js': '/Users/LP1433/Work/External/app-code-review/node_modules/@eslint/.js-IdRoSODy',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@eslint/object-schema': '/Users/LP1433/Work/External/app-code-review/node_modules/@eslint/.object-schema-09dZ9IuA',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@eslint/plugin-kit': '/Users/LP1433/Work/External/app-code-review/node_modules/@eslint/.plugin-kit-wN2r6cEC',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@humanfs/core': '/Users/LP1433/Work/External/app-code-review/node_modules/@humanfs/.core-359GAR7U',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@humanfs/node': '/Users/LP1433/Work/External/app-code-review/node_modules/@humanfs/.node-Sk09nXaY',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@humanfs/types': '/Users/LP1433/Work/External/app-code-review/node_modules/@humanfs/.types-1AqV8E6h',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@humanwhocodes/retry': '/Users/LP1433/Work/External/app-code-review/node_modules/@humanwhocodes/.retry-8oTZQmvd',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@img/sharp-libvips-darwin-arm64': '/Users/LP1433/Work/External/app-code-review/node_modules/@img/.sharp-libvips-darwin-arm64-1aFNQ7vF',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@jridgewell/remapping': '/Users/LP1433/Work/External/app-code-review/node_modules/@jridgewell/.remapping-NniouxxN',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@next/env': '/Users/LP1433/Work/External/app-code-review/node_modules/@next/.env-7O2Tp614',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@next/eslint-plugin-next': '/Users/LP1433/Work/External/app-code-review/node_modules/@next/.eslint-plugin-next-5rkza1TO',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@next/swc-darwin-arm64': '/Users/LP1433/Work/External/app-code-review/node_modules/@next/.swc-darwin-arm64-VVioKj8y',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@swc/helpers': '/Users/LP1433/Work/External/app-code-review/node_modules/@swc/.helpers-8pfRRuiH',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@tailwindcss/node': '/Users/LP1433/Work/External/app-code-review/node_modules/@tailwindcss/.node-dx0WD2Qd',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@tailwindcss/oxide': '/Users/LP1433/Work/External/app-code-review/node_modules/@tailwindcss/.oxide-oM7f74i9',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@tailwindcss/postcss': '/Users/LP1433/Work/External/app-code-review/node_modules/@tailwindcss/.postcss-cw2gk51W',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@types/estree': '/Users/LP1433/Work/External/app-code-review/node_modules/@types/.estree-Wm8dvrz9',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@types/json-schema': '/Users/LP1433/Work/External/app-code-review/node_modules/@types/.json-schema-DiukKB0n',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@types/node': '/Users/LP1433/Work/External/app-code-review/node_modules/@types/.node-XPPtQ8tq',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@types/react': '/Users/LP1433/Work/External/app-code-review/node_modules/@types/.react-xtKaD6jT',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@types/react-dom': '/Users/LP1433/Work/External/app-code-review/node_modules/@types/.react-dom-cYJZuoKP',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@typescript-eslint/eslint-plugin': '/Users/LP1433/Work/External/app-code-review/node_modules/@typescript-eslint/.eslint-plugin-E3JA9M4n',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@typescript-eslint/parser': '/Users/LP1433/Work/External/app-code-review/node_modules/@typescript-eslint/.parser-i4hSIech',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@typescript-eslint/project-service': '/Users/LP1433/Work/External/app-code-review/node_modules/@typescript-eslint/.project-service-IzyLmGoX',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@typescript-eslint/scope-manager': '/Users/LP1433/Work/External/app-code-review/node_modules/@typescript-eslint/.scope-manager-KCgJcLVu',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@typescript-eslint/tsconfig-utils': '/Users/LP1433/Work/External/app-code-review/node_modules/@typescript-eslint/.tsconfig-utils-4hzLpsKR',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@typescript-eslint/type-utils': '/Users/LP1433/Work/External/app-code-review/node_modules/@typescript-eslint/.type-utils-DzsglW69',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@typescript-eslint/types': '/Users/LP1433/Work/External/app-code-review/node_modules/@typescript-eslint/.types-KtgGYmzp',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@typescript-eslint/typescript-estree': '/Users/LP1433/Work/External/app-code-review/node_modules/@typescript-eslint/.typescript-estree-m46eQ9TJ',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@typescript-eslint/utils': '/Users/LP1433/Work/External/app-code-review/node_modules/@typescript-eslint/.utils-S3jqi8PL',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@typescript-eslint/visitor-keys': '/Users/LP1433/Work/External/app-code-review/node_modules/@typescript-eslint/.visitor-keys-ac8063iC',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/convert-source-map': '/Users/LP1433/Work/External/app-code-review/node_modules/.convert-source-map-BGy2NdM6',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/detect-libc': '/Users/LP1433/Work/External/app-code-review/node_modules/.detect-libc-nyGAVrkv',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/enhanced-resolve': '/Users/LP1433/Work/External/app-code-review/node_modules/.enhanced-resolve-862qXySa',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/eslint': '/Users/LP1433/Work/External/app-code-review/node_modules/.eslint-oifwpy4g',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/.bin/eslint': '/Users/LP1433/Work/External/app-code-review/node_modules/.bin/.eslint-RvNDhGsK',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/eslint-config-next': '/Users/LP1433/Work/External/app-code-review/node_modules/.eslint-config-next-XRYymn85',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/eslint-plugin-react-hooks': '/Users/LP1433/Work/External/app-code-review/node_modules/.eslint-plugin-react-hooks-9zyOvr9Y',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/eslint-scope': '/Users/LP1433/Work/External/app-code-review/node_modules/.eslint-scope-OwiX5E1Z',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/eslint-visitor-keys': '/Users/LP1433/Work/External/app-code-review/node_modules/.eslint-visitor-keys-dTZeZS30',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/espree': '/Users/LP1433/Work/External/app-code-review/node_modules/.espree-KZSYzfgT',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/fast-glob': '/Users/LP1433/Work/External/app-code-review/node_modules/.fast-glob-sihTSdQo',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/file-entry-cache': '/Users/LP1433/Work/External/app-code-review/node_modules/.file-entry-cache-iDTHbsyr',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/flat-cache': '/Users/LP1433/Work/External/app-code-review/node_modules/.flat-cache-Jea07FHK',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/gensync': '/Users/LP1433/Work/External/app-code-review/node_modules/.gensync-GmEKg12P',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/globals': '/Users/LP1433/Work/External/app-code-review/node_modules/.globals-h9AZkwQE',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/hermes-estree': '/Users/LP1433/Work/External/app-code-review/node_modules/.hermes-estree-DYl6LXbM',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/hermes-parser': '/Users/LP1433/Work/External/app-code-review/node_modules/.hermes-parser-0v0G47FU',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/jiti': '/Users/LP1433/Work/External/app-code-review/node_modules/.jiti-sEqCxM3m',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/.bin/jiti': '/Users/LP1433/Work/External/app-code-review/node_modules/.bin/.jiti-Y07iV68d',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/jsesc': '/Users/LP1433/Work/External/app-code-review/node_modules/.jsesc-JaOW66pZ',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/.bin/jsesc': '/Users/LP1433/Work/External/app-code-review/node_modules/.bin/.jsesc-bmOCuu1B',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/json5': '/Users/LP1433/Work/External/app-code-review/node_modules/.json5-TvSYrBOg',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/.bin/json5': '/Users/LP1433/Work/External/app-code-review/node_modules/.bin/.json5-gRjvjBci',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/lightningcss': '/Users/LP1433/Work/External/app-code-review/node_modules/.lightningcss-RSy7guhb',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/lightningcss-darwin-arm64': '/Users/LP1433/Work/External/app-code-review/node_modules/.lightningcss-darwin-arm64-LKI2I1yU',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/lru-cache': '/Users/LP1433/Work/External/app-code-review/node_modules/.lru-cache-HzmsYEPT',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/magic-string': '/Users/LP1433/Work/External/app-code-review/node_modules/.magic-string-BHzBkOh3',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/next': '/Users/LP1433/Work/External/app-code-review/node_modules/.next-7AZ0ziBD',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/.bin/next': '/Users/LP1433/Work/External/app-code-review/node_modules/.bin/.next-M9XoNcOb',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/postcss': '/Users/LP1433/Work/External/app-code-review/node_modules/.postcss-f9ULNe14',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/react': '/Users/LP1433/Work/External/app-code-review/node_modules/.react-EO80If2j',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/react-dom': '/Users/LP1433/Work/External/app-code-review/node_modules/.react-dom-O7xTx2hz',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/scheduler': '/Users/LP1433/Work/External/app-code-review/node_modules/.scheduler-eUZIUSWq',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/styled-jsx': '/Users/LP1433/Work/External/app-code-review/node_modules/.styled-jsx-5vVjW4qG',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/tailwindcss': '/Users/LP1433/Work/External/app-code-review/node_modules/.tailwindcss-lDMyubx8',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/tapable': '/Users/LP1433/Work/External/app-code-review/node_modules/.tapable-ZZTu2eKn',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/ts-api-utils': '/Users/LP1433/Work/External/app-code-review/node_modules/.ts-api-utils-D5AeAW3n',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/typescript': '/Users/LP1433/Work/External/app-code-review/node_modules/.typescript-MRL1Bwwr',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/.bin/tsc': '/Users/LP1433/Work/External/app-code-review/node_modules/.bin/.tsc-f0n7onP0',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/.bin/tsserver': '/Users/LP1433/Work/External/app-code-review/node_modules/.bin/.tsserver-846I4tJy',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/typescript-eslint': '/Users/LP1433/Work/External/app-code-review/node_modules/.typescript-eslint-IqhF3nti',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/undici-types': '/Users/LP1433/Work/External/app-code-review/node_modules/.undici-types-avHMQSl0',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/yallist': '/Users/LP1433/Work/External/app-code-review/node_modules/.yallist-QA0WJMPY',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/zod': '/Users/LP1433/Work/External/app-code-review/node_modules/.zod-FrrRxRpD',
+745 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/zod-validation-error': '/Users/LP1433/Work/External/app-code-review/node_modules/.zod-validation-error-htDWf3gx'
+745 silly reify }
+746 timing reify:retireShallow Completed in 14ms
+747 timing reify:createSparse Completed in 8ms
+748 timing reify:loadBundles Completed in 0ms
+749 silly audit bulk request {
+749 silly audit   '@alloc/quick-lru': [ '5.2.0' ],
+749 silly audit   '@emnapi/core': [ '1.10.0' ],
+749 silly audit   '@emnapi/runtime': [ '1.10.0' ],
+749 silly audit   '@emnapi/wasi-threads': [ '1.2.1' ],
+749 silly audit   '@eslint-community/eslint-utils': [ '4.9.1' ],
+749 silly audit   'eslint-visitor-keys': [ '3.4.3' ],
+749 silly audit   '@eslint-community/regexpp': [ '4.12.2' ],
+749 silly audit   '@google/genai': [ '2.7.0' ],
+749 silly audit   '@humanwhocodes/module-importer': [ '1.0.1' ],
+749 silly audit   '@jridgewell/gen-mapping': [ '0.3.13' ],
+749 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+749 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ],
+749 silly audit   '@jridgewell/trace-mapping': [ '0.3.31' ],
+749 silly audit   '@napi-rs/wasm-runtime': [ '1.1.4' ],
+749 silly audit   '@nodelib/fs.scandir': [ '2.1.5' ],
+749 silly audit   '@nodelib/fs.stat': [ '2.0.5' ],
+749 silly audit   '@nodelib/fs.walk': [ '1.2.8' ],
+749 silly audit   '@nolyfill/is-core-module': [ '1.0.39' ],
+749 silly audit   '@protobufjs/aspromise': [ '1.1.2' ],
+749 silly audit   '@protobufjs/base64': [ '1.1.2' ],
+749 silly audit   '@protobufjs/codegen': [ '2.0.5' ],
+749 silly audit   '@protobufjs/eventemitter': [ '1.1.1' ],
+749 silly audit   '@protobufjs/fetch': [ '1.1.1' ],
+749 silly audit   '@protobufjs/float': [ '1.0.2' ],
+749 silly audit   '@protobufjs/inquire': [ '1.1.2' ],
+749 silly audit   '@protobufjs/path': [ '1.1.2' ],
+749 silly audit   '@protobufjs/pool': [ '1.1.0' ],
+749 silly audit   '@protobufjs/utf8': [ '1.1.1' ],
+749 silly audit   '@rtsao/scc': [ '1.1.0' ],
+749 silly audit   '@tybys/wasm-util': [ '0.10.2' ],
+749 silly audit   '@types/json5': [ '0.0.29' ],
+749 silly audit   '@types/retry': [ '0.12.0' ],
+749 silly audit   'balanced-match': [ '1.0.2' ],
+749 silly audit   'brace-expansion': [ '1.1.15', '2.1.1' ],
+749 silly audit   minimatch: [ '3.1.5', '9.0.3' ],
+749 silly audit   semver: [ '7.8.1', '6.3.1' ],
+749 silly audit   '@unrs/resolver-binding-android-arm-eabi': [ '1.12.2' ],
+749 silly audit   '@unrs/resolver-binding-android-arm64': [ '1.12.2' ],
+749 silly audit   '@unrs/resolver-binding-darwin-arm64': [ '1.12.2' ],
+749 silly audit   '@unrs/resolver-binding-darwin-x64': [ '1.12.2' ],
+749 silly audit   '@unrs/resolver-binding-freebsd-x64': [ '1.12.2' ],
+749 silly audit   '@unrs/resolver-binding-linux-arm-gnueabihf': [ '1.12.2' ],
+749 silly audit   '@unrs/resolver-binding-linux-arm-musleabihf': [ '1.12.2' ],
+749 silly audit   '@unrs/resolver-binding-linux-arm64-gnu': [ '1.12.2' ],
+749 silly audit   '@unrs/resolver-binding-linux-arm64-musl': [ '1.12.2' ],
+749 silly audit   '@unrs/resolver-binding-linux-loong64-gnu': [ '1.12.2' ],
+749 silly audit   '@unrs/resolver-binding-linux-loong64-musl': [ '1.12.2' ],
+749 silly audit   '@unrs/resolver-binding-linux-ppc64-gnu': [ '1.12.2' ],
+749 silly audit   '@unrs/resolver-binding-linux-riscv64-gnu': [ '1.12.2' ],
+749 silly audit   '@unrs/resolver-binding-linux-riscv64-musl': [ '1.12.2' ],
+749 silly audit   '@unrs/resolver-binding-linux-s390x-gnu': [ '1.12.2' ],
+749 silly audit   '@unrs/resolver-binding-linux-x64-gnu': [ '1.12.2' ],
+749 silly audit   '@unrs/resolver-binding-linux-x64-musl': [ '1.12.2' ],
+749 silly audit   '@unrs/resolver-binding-openharmony-arm64': [ '1.12.2' ],
+749 silly audit   '@unrs/resolver-binding-wasm32-wasi': [ '1.12.2' ],
+749 silly audit   '@unrs/resolver-binding-win32-arm64-msvc': [ '1.12.2' ],
+749 silly audit   '@unrs/resolver-binding-win32-ia32-msvc': [ '1.12.2' ],
+749 silly audit   '@unrs/resolver-binding-win32-x64-msvc': [ '1.12.2' ],
+749 silly audit   'agent-base': [ '7.1.4' ],
+749 silly audit   'ansi-styles': [ '4.3.0' ],
+749 silly audit   'aria-query': [ '5.3.2' ],
+749 silly audit   'array-buffer-byte-length': [ '1.0.2' ],
+749 silly audit   'array-includes': [ '3.1.9' ],
+749 silly audit   'array.prototype.findlast': [ '1.2.5' ],
+749 silly audit   'array.prototype.findlastindex': [ '1.2.6' ],
+749 silly audit   'array.prototype.flat': [ '1.3.3' ],
+749 silly audit   'array.prototype.flatmap': [ '1.3.3' ],
+749 silly audit   'array.prototype.tosorted': [ '1.1.4' ],
+749 silly audit   'arraybuffer.prototype.slice': [ '1.0.4' ],
+749 silly audit   'ast-types-flow': [ '0.0.8' ],
+749 silly audit   'async-function': [ '1.0.0' ],
+749 silly audit   'available-typed-arrays': [ '1.0.7' ],
+749 silly audit   'axe-core': [ '4.11.4' ],
+749 silly audit   'axobject-query': [ '4.1.0' ],
+749 silly audit   'base64-js': [ '1.5.1' ],
+749 silly audit   'baseline-browser-mapping': [ '2.10.32' ],
+749 silly audit   'bignumber.js': [ '9.3.1' ],
+749 silly audit   browserslist: [ '4.28.2' ],
+749 silly audit   'buffer-equal-constant-time': [ '1.0.1' ],
+749 silly audit   'call-bind': [ '1.0.9' ],
+749 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+749 silly audit   'call-bound': [ '1.0.4' ],
+749 silly audit   'caniuse-lite': [ '1.0.30001793' ],
+749 silly audit   chalk: [ '4.1.2' ],
+749 silly audit   'color-convert': [ '2.0.1' ],
+749 silly audit   'color-name': [ '1.1.4' ],
+749 silly audit   'concat-map': [ '0.0.1' ],
+749 silly audit   'cross-spawn': [ '7.0.6' ],
+749 silly audit   csstype: [ '3.2.3' ],
+749 silly audit   'damerau-levenshtein': [ '1.0.8' ],
+749 silly audit   'data-uri-to-buffer': [ '4.0.1' ],
+749 silly audit   'data-view-buffer': [ '1.0.2' ],
+749 silly audit   'data-view-byte-length': [ '1.0.2' ],
+749 silly audit   'data-view-byte-offset': [ '1.0.1' ],
+749 silly audit   debug: [ '4.4.3', '3.2.7' ],
+749 silly audit   'deep-is': [ '0.1.4' ],
+749 silly audit   'define-data-property': [ '1.1.4' ],
+749 silly audit   'define-properties': [ '1.2.1' ],
+749 silly audit   doctrine: [ '2.1.0', '3.0.0' ],
+749 silly audit   'dunder-proto': [ '1.0.1' ],
+749 silly audit   'ecdsa-sig-formatter': [ '1.0.11' ],
+749 silly audit   'electron-to-chromium': [ '1.5.364' ],
+749 silly audit   'emoji-regex': [ '9.2.2' ],
+749 silly audit   'es-abstract': [ '1.24.2' ],
+749 silly audit   'es-define-property': [ '1.0.1' ],
+749 silly audit   'es-errors': [ '1.3.0' ],
+749 silly audit   'es-iterator-helpers': [ '1.3.2' ],
+749 silly audit   'es-object-atoms': [ '1.1.2' ],
+749 silly audit   'es-set-tostringtag': [ '2.1.0' ],
+749 silly audit   'es-shim-unscopables': [ '1.1.0' ],
+749 silly audit   'es-to-primitive': [ '1.3.0' ],
+749 silly audit   escalade: [ '3.2.0' ],
+749 silly audit   'escape-string-regexp': [ '4.0.0' ],
+749 silly audit   'eslint-import-resolver-node': [ '0.3.10' ],
+749 silly audit   'eslint-import-resolver-typescript': [ '3.10.1' ],
+749 silly audit   'eslint-module-utils': [ '2.13.0' ],
+749 silly audit   'eslint-plugin-import': [ '2.32.0' ],
+749 silly audit   'eslint-plugin-jsx-a11y': [ '6.10.2' ],
+749 silly audit   'eslint-plugin-react': [ '7.37.5' ],
+749 silly audit   esquery: [ '1.7.0' ],
+749 silly audit   estraverse: [ '5.3.0' ],
+749 silly audit   esutils: [ '2.0.3' ],
+749 silly audit   extend: [ '3.0.2' ],
+749 silly audit   'glob-parent': [ '6.0.2', '5.1.2' ],
+749 silly audit   'fast-levenshtein': [ '2.0.6' ],
+749 silly audit   fastq: [ '1.20.1' ],
+749 silly audit   'fetch-blob': [ '3.2.0' ],
+749 silly audit   'find-up': [ '5.0.0' ],
+749 silly audit   'for-each': [ '0.3.5' ],
+749 silly audit   'formdata-polyfill': [ '4.0.10' ],
+749 silly audit   'function-bind': [ '1.1.2' ],
+749 silly audit   'function.prototype.name': [ '1.1.8' ],
+749 silly audit   'functions-have-names': [ '1.2.3' ],
+749 silly audit   gaxios: [ '7.1.4' ],
+749 silly audit   'gcp-metadata': [ '8.1.2' ],
+749 silly audit   'generator-function': [ '2.0.1' ],
+749 silly audit   'get-intrinsic': [ '1.3.0' ],
+749 silly audit   'get-proto': [ '1.0.1' ],
+749 silly audit   'get-symbol-description': [ '1.1.0' ],
+749 silly audit   'get-tsconfig': [ '4.14.0' ],
+749 silly audit   globalthis: [ '1.0.4' ],
+749 silly audit   'google-auth-library': [ '10.6.2' ],
+749 silly audit   'google-logging-utils': [ '1.1.3' ],
+749 silly audit   gopd: [ '1.2.0' ],
+749 silly audit   'graceful-fs': [ '4.2.11' ],
+749 silly audit   'has-bigints': [ '1.1.0' ],
+749 silly audit   'has-flag': [ '4.0.0' ],
+749 silly audit   'has-property-descriptors': [ '1.0.2' ],
+749 silly audit   'has-proto': [ '1.2.0' ],
+749 silly audit   'has-symbols': [ '1.1.0' ],
+749 silly audit   'has-tostringtag': [ '1.0.2' ],
+749 silly audit   hasown: [ '2.0.4' ],
+749 silly audit   'https-proxy-agent': [ '7.0.6' ],
+749 silly audit   imurmurhash: [ '0.1.4' ],
+749 silly audit   'internal-slot': [ '1.1.0' ],
+749 silly audit   'is-array-buffer': [ '3.0.5' ],
+749 silly audit   'is-async-function': [ '2.1.1' ],
+749 silly audit   'is-bigint': [ '1.1.0' ],
+749 silly audit   'is-boolean-object': [ '1.2.2' ],
+749 silly audit   'is-bun-module': [ '2.0.0' ],
+749 silly audit   'is-callable': [ '1.2.7' ],
+749 silly audit   'is-core-module': [ '2.16.2' ],
+749 silly audit   'is-data-view': [ '1.0.2' ],
+749 silly audit   'is-date-object': [ '1.1.0' ],
+749 silly audit   'is-extglob': [ '2.1.1' ],
+749 silly audit   'is-finalizationregistry': [ '1.1.1' ],
+749 silly audit   'is-generator-function': [ '1.1.2' ],
+749 silly audit   'is-glob': [ '4.0.3' ],
+749 silly audit   'is-map': [ '2.0.3' ],
+749 silly audit   'is-negative-zero': [ '2.0.3' ],
+749 silly audit   'is-number-object': [ '1.1.1' ],
+749 silly audit   'is-regex': [ '1.2.1' ],
+749 silly audit   'is-set': [ '2.0.3' ],
+749 silly audit   'is-shared-array-buffer': [ '1.0.4' ],
+749 silly audit   'is-string': [ '1.1.1' ],
+749 silly audit   'is-symbol': [ '1.1.1' ],
+749 silly audit   'is-typed-array': [ '1.1.15' ],
+749 silly audit   'is-weakmap': [ '2.0.2' ],
+749 silly audit   'is-weakref': [ '1.1.1' ],
+749 silly audit   'is-weakset': [ '2.0.4' ],
+749 silly audit   isarray: [ '2.0.5' ],
+749 silly audit   isexe: [ '2.0.0' ],
+749 silly audit   'iterator.prototype': [ '1.1.5' ],
+749 silly audit   jiti: [ '1.21.7' ],
+749 silly audit   'js-tokens': [ '4.0.0' ],
+749 silly audit   'json-bigint': [ '1.0.0' ],
+749 silly audit   'json-stable-stringify-without-jsonify': [ '1.0.1' ],
+749 silly audit   json5: [ '1.0.2' ],
+749 silly audit   'jsx-ast-utils': [ '3.3.5' ],
+749 silly audit   jwa: [ '2.0.1' ],
+749 silly audit   jws: [ '4.0.1' ],
+749 silly audit   'language-subtag-registry': [ '0.3.23' ],
+749 silly audit   'language-tags': [ '1.0.9' ],
+749 silly audit   levn: [ '0.4.1' ],
+749 silly audit   'locate-path': [ '6.0.0' ],
+749 silly audit   'lodash.merge': [ '4.6.2' ],
+749 silly audit   long: [ '5.3.2' ],
+749 silly audit   'loose-envify': [ '1.4.0' ],
+749 silly audit   'math-intrinsics': [ '1.1.0' ],
+749 silly audit   minimist: [ '1.2.8' ],
+749 silly audit   ms: [ '2.1.3' ],
+749 silly audit   nanoid: [ '3.3.12' ],
+749 silly audit   'napi-postinstall': [ '0.3.4' ],
+749 silly audit   'natural-compare': [ '1.4.0' ],
+749 silly audit   postcss: [ '8.4.31', '8.4.35' ],
+749 silly audit   'node-domexception': [ '1.0.0' ],
+749 silly audit   'node-exports-info': [ '1.6.0' ],
+749 silly audit   'node-fetch': [ '3.3.2' ],
+749 silly audit   'node-releases': [ '2.0.46' ],
+749 silly audit   'object-assign': [ '4.1.1' ],
+749 silly audit   'object-inspect': [ '1.13.4' ],
+749 silly audit   'object-keys': [ '1.1.1' ],
+749 silly audit   'object.assign': [ '4.1.7' ],
+749 silly audit   'object.entries': [ '1.1.9' ],
+749 silly audit   'object.fromentries': [ '2.0.8' ],
+749 silly audit   'object.groupby': [ '1.0.3' ],
+749 silly audit   'object.values': [ '1.2.1' ],
+749 silly audit   optionator: [ '0.9.4' ],
+749 silly audit   'own-keys': [ '1.0.1' ],
+749 silly audit   'p-limit': [ '3.1.0' ],
+749 silly audit   'p-locate': [ '5.0.0' ],
+749 silly audit   'p-retry': [ '4.6.2' ],
+749 silly audit   'path-exists': [ '4.0.0' ],
+749 silly audit   'path-key': [ '3.1.1' ],
+749 silly audit   'path-parse': [ '1.0.7' ],
+749 silly audit   picocolors: [ '1.1.1' ],
+749 silly audit   picomatch: [ '4.0.4', '2.3.2' ],
+749 silly audit   'possible-typed-array-names': [ '1.1.0' ],
+749 silly audit   'prelude-ls': [ '1.2.1' ],
+749 silly audit   'prop-types': [ '15.8.1' ],
+749 silly audit   protobufjs: [ '7.6.1' ],
+749 silly audit   'queue-microtask': [ '1.2.3' ],
+749 silly audit   'react-is': [ '16.13.1' ],
+749 silly audit   'reflect.getprototypeof': [ '1.0.10' ],
+749 silly audit   'regexp.prototype.flags': [ '1.5.4' ],
+749 silly audit   resolve: [ '2.0.0-next.7', '1.22.12' ],
+749 silly audit   'resolve-pkg-maps': [ '1.0.0' ],
+749 silly audit   retry: [ '0.13.1' ],
+749 silly audit   reusify: [ '1.1.0' ],
+749 silly audit   'run-parallel': [ '1.2.0' ],
+749 silly audit   'safe-array-concat': [ '1.1.4' ],
+749 silly audit   'safe-buffer': [ '5.2.1' ],
+749 silly audit   'safe-push-apply': [ '1.0.0' ],
+749 silly audit   'safe-regex-test': [ '1.1.0' ],
+749 silly audit   'set-function-length': [ '1.2.2' ],
+749 silly audit   'set-function-name': [ '2.0.2' ],
+749 silly audit   'set-proto': [ '1.0.0' ],
+749 silly audit   'shebang-command': [ '2.0.0' ],
+749 silly audit   'shebang-regex': [ '3.0.0' ],
+749 silly audit   'side-channel': [ '1.1.0' ],
+749 silly audit   'side-channel-list': [ '1.0.1' ],
+749 silly audit   'side-channel-map': [ '1.0.1' ],
+749 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+749 silly audit   'source-map-js': [ '1.2.1' ],
+749 silly audit   'stable-hash': [ '0.0.5' ],
+749 silly audit   'stop-iteration-iterator': [ '1.1.0' ],
+749 silly audit   'string.prototype.includes': [ '2.0.1' ],
+749 silly audit   'string.prototype.matchall': [ '4.0.12' ],
+749 silly audit   'string.prototype.repeat': [ '1.0.0' ],
+749 silly audit   'string.prototype.trim': [ '1.2.10' ],
+749 silly audit   'string.prototype.trimend': [ '1.0.9' ],
+749 silly audit   'string.prototype.trimstart': [ '1.0.8' ],
+749 silly audit   'strip-bom': [ '3.0.0' ],
+749 silly audit   'supports-color': [ '7.2.0' ],
+749 silly audit   'supports-preserve-symlinks-flag': [ '1.0.0' ],
+749 silly audit   tinyglobby: [ '0.2.16' ],
+749 silly audit   fdir: [ '6.5.0' ],
+749 silly audit   'tsconfig-paths': [ '3.15.0' ],
+749 silly audit   tslib: [ '2.8.1' ],
+749 silly audit   'type-check': [ '0.4.0' ],
+749 silly audit   'typed-array-buffer': [ '1.0.3' ],
+749 silly audit   'typed-array-byte-length': [ '1.0.3' ],
+749 silly audit   'typed-array-byte-offset': [ '1.0.4' ],
+749 silly audit   'typed-array-length': [ '1.0.8' ],
+749 silly audit   'unbox-primitive': [ '1.1.0' ],
+749 silly audit   'unrs-resolver': [ '1.12.2' ],
+749 silly audit   'update-browserslist-db': [ '1.2.3' ],
+749 silly audit   'web-streams-polyfill': [ '3.3.3' ],
+749 silly audit   which: [ '2.0.2' ],
+749 silly audit   'which-boxed-primitive': [ '1.1.1' ],
+749 silly audit   'which-builtin-type': [ '1.2.1' ],
+749 silly audit   'which-collection': [ '1.0.2' ],
+749 silly audit   'which-typed-array': [ '1.1.21' ],
+749 silly audit   'word-wrap': [ '1.2.5' ],
+749 silly audit   ws: [ '8.21.0' ],
+749 silly audit   'yocto-queue': [ '0.1.0' ],
+749 silly audit   '@types/node': [ '20.11.20' ],
+749 silly audit   '@types/react': [ '18.2.58' ],
+749 silly audit   '@types/react-dom': [ '18.2.19' ],
+749 silly audit   autoprefixer: [ '10.4.18' ],
+749 silly audit   eslint: [ '8.56.0' ],
+749 silly audit   'eslint-config-next': [ '13.5.6' ],
+749 silly audit   next: [ '13.5.6' ],
+749 silly audit   react: [ '18.2.0' ],
+749 silly audit   'react-dom': [ '18.2.0' ],
+749 silly audit   tailwindcss: [ '3.4.1' ],
+749 silly audit   typescript: [ '5.3.3' ],
+749 silly audit   'undici-types': [ '5.26.5' ],
+749 silly audit   '@types/prop-types': [ '15.7.15' ],
+749 silly audit   '@types/scheduler': [ '0.26.0' ],
+749 silly audit   'fraction.js': [ '4.3.7' ],
+749 silly audit   'normalize-range': [ '0.1.2' ],
+749 silly audit   'postcss-value-parser': [ '4.2.0' ],
+749 silly audit   '@eslint/eslintrc': [ '2.1.4' ],
+749 silly audit   '@eslint/js': [ '8.56.0' ],
+749 silly audit   '@humanwhocodes/config-array': [ '0.11.14' ],
+749 silly audit   '@ungap/structured-clone': [ '1.3.1' ],
+749 silly audit   ajv: [ '6.15.0' ],
+749 silly audit   'eslint-scope': [ '7.2.2' ],
+749 silly audit   espree: [ '9.6.1' ],
+749 silly audit   'fast-deep-equal': [ '3.1.3' ],
+749 silly audit   'file-entry-cache': [ '6.0.1' ],
+749 silly audit   globals: [ '13.24.0' ],
+749 silly audit   graphemer: [ '1.4.0' ],
+749 silly audit   ignore: [ '5.3.2' ],
+749 silly audit   'is-path-inside': [ '3.0.3' ],
+749 silly audit   'js-yaml': [ '4.1.1' ],
+749 silly audit   'strip-ansi': [ '6.0.1' ],
+749 silly audit   'text-table': [ '0.2.0' ],
+749 silly audit   'import-fresh': [ '3.3.1' ],
+749 silly audit   'strip-json-comments': [ '3.1.1' ],
+749 silly audit   '@humanwhocodes/object-schema': [ '2.0.3' ],
+749 silly audit   'fast-json-stable-stringify': [ '2.1.0' ],
+749 silly audit   'json-schema-traverse': [ '0.4.1' ],
+749 silly audit   'uri-js': [ '4.4.1' ],
+749 silly audit   '@next/eslint-plugin-next': [ '13.5.6' ],
+749 silly audit   '@rushstack/eslint-patch': [ '1.16.1' ],
+749 silly audit   '@typescript-eslint/parser': [ '6.21.0' ],
+749 silly audit   'eslint-plugin-react-hooks': [ '5.0.0-canary-7118f5dd7-20230705' ],
+749 silly audit   glob: [ '7.1.7' ],
+749 silly audit   '@typescript-eslint/scope-manager': [ '6.21.0' ],
+749 silly audit   '@typescript-eslint/types': [ '6.21.0' ],
+749 silly audit   '@typescript-eslint/typescript-estree': [ '6.21.0' ],
+749 silly audit   '@typescript-eslint/visitor-keys': [ '6.21.0' ],
+749 silly audit   globby: [ '11.1.0' ],
+749 silly audit   'ts-api-utils': [ '1.4.3' ],
+749 silly audit   esrecurse: [ '4.3.0' ],
+749 silly audit   acorn: [ '8.16.0' ],
+749 silly audit   'acorn-jsx': [ '5.3.2' ],
+749 silly audit   'flat-cache': [ '3.2.0' ],
+749 silly audit   flatted: [ '3.4.2' ],
+749 silly audit   keyv: [ '4.5.4' ],
+749 silly audit   rimraf: [ '3.0.2' ],
+749 silly audit   'fs.realpath': [ '1.0.0' ],
+749 silly audit   inflight: [ '1.0.6' ],
+749 silly audit   inherits: [ '2.0.4' ],
+749 silly audit   once: [ '1.4.0' ],
+749 silly audit   'path-is-absolute': [ '1.0.1' ],
+749 silly audit   'type-fest': [ '0.20.2' ],
+749 silly audit   'array-union': [ '2.1.0' ],
+749 silly audit   'dir-glob': [ '3.0.1' ],
+749 silly audit   'fast-glob': [ '3.3.3' ],
+749 silly audit   merge2: [ '1.4.1' ],
+749 silly audit   slash: [ '3.0.0' ],
+749 silly audit   'path-type': [ '4.0.0' ],
+749 silly audit   micromatch: [ '4.0.8' ],
+749 silly audit   'parent-module': [ '1.0.1' ],
+749 silly audit   'resolve-from': [ '4.0.0' ],
+749 silly audit   wrappy: [ '1.0.2' ],
+749 silly audit   argparse: [ '2.0.1' ],
+749 silly audit   'json-buffer': [ '3.0.1' ],
+749 silly audit   braces: [ '3.0.3' ],
+749 silly audit   'fill-range': [ '7.1.1' ],
+749 silly audit   'to-regex-range': [ '5.0.1' ],
+749 silly audit   '@next/env': [ '13.5.6' ],
+749 silly audit   '@next/swc-darwin-arm64': [ '13.5.6' ],
+749 silly audit   '@next/swc-darwin-x64': [ '13.5.6' ],
+749 silly audit   '@next/swc-linux-arm64-gnu': [ '13.5.6' ],
+749 silly audit   '@next/swc-linux-arm64-musl': [ '13.5.6' ],
+749 silly audit   '@next/swc-linux-x64-gnu': [ '13.5.6' ],
+749 silly audit   '@next/swc-linux-x64-musl': [ '13.5.6' ],
+749 silly audit   '@next/swc-win32-arm64-msvc': [ '13.5.6' ],
+749 silly audit   '@next/swc-win32-ia32-msvc': [ '13.5.6' ],
+749 silly audit   '@next/swc-win32-x64-msvc': [ '13.5.6' ],
+749 silly audit   '@swc/helpers': [ '0.5.2' ],
+749 silly audit   busboy: [ '1.6.0' ],
+749 silly audit   'styled-jsx': [ '5.1.1' ],
+749 silly audit   watchpack: [ '2.4.0' ],
+749 silly audit   streamsearch: [ '1.1.0' ],
+749 silly audit   callsites: [ '3.1.0' ],
+749 silly audit   scheduler: [ '0.23.2' ],
+749 silly audit   'ansi-regex': [ '5.0.1' ],
+749 silly audit   'client-only': [ '0.0.1' ],
+749 silly audit   arg: [ '5.0.2' ],
+749 silly audit   chokidar: [ '3.6.0' ],
+749 silly audit   didyoumean: [ '1.2.2' ],
+749 silly audit   dlv: [ '1.1.3' ],
+749 silly audit   lilconfig: [ '2.1.0', '3.1.3' ],
+749 silly audit   'normalize-path': [ '3.0.0' ],
+749 silly audit   'object-hash': [ '3.0.0' ],
+749 silly audit   'postcss-import': [ '15.1.0' ],
+749 silly audit   'postcss-js': [ '4.1.0' ],
+749 silly audit   'postcss-load-config': [ '4.0.2' ],
+749 silly audit   'postcss-nested': [ '6.2.0' ],
+749 silly audit   'postcss-selector-parser': [ '6.1.2' ],
+749 silly audit   sucrase: [ '3.35.1' ],
+749 silly audit   anymatch: [ '3.1.3' ],
+749 silly audit   fsevents: [ '2.3.3' ],
+749 silly audit   'is-binary-path': [ '2.1.0' ],
+749 silly audit   readdirp: [ '3.6.0' ],
+749 silly audit   'binary-extensions': [ '2.3.0' ],
+749 silly audit   'read-cache': [ '1.0.0' ],
+749 silly audit   'camelcase-css': [ '2.0.1' ],
+749 silly audit   cssesc: [ '3.0.0' ],
+749 silly audit   'util-deprecate': [ '1.0.2' ],
+749 silly audit   pify: [ '2.3.0' ],
+749 silly audit   commander: [ '4.1.1' ],
+749 silly audit   'lines-and-columns': [ '1.2.4' ],
+749 silly audit   mz: [ '2.7.0' ],
+749 silly audit   pirates: [ '4.0.7' ],
+749 silly audit   'ts-interface-checker': [ '0.1.13' ],
+749 silly audit   'any-promise': [ '1.3.0' ],
+749 silly audit   'thenify-all': [ '1.6.0' ],
+749 silly audit   thenify: [ '3.3.1' ],
+749 silly audit   'is-number': [ '7.0.0' ],
+749 silly audit   punycode: [ '2.3.1' ],
+749 silly audit   'glob-to-regexp': [ '0.4.1' ],
+749 silly audit   yaml: [ '2.9.0' ]
+749 silly audit }
+750 verbose reify failed optional dependency /Users/LP1433/Work/External/app-code-review/node_modules/@next/swc-win32-x64-msvc
+751 silly reify mark deleted [
+751 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@next/swc-win32-x64-msvc'
+751 silly reify ]
+752 verbose reify failed optional dependency /Users/LP1433/Work/External/app-code-review/node_modules/@next/swc-win32-ia32-msvc
+753 silly reify mark deleted [
+753 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@next/swc-win32-ia32-msvc'
+753 silly reify ]
+754 verbose reify failed optional dependency /Users/LP1433/Work/External/app-code-review/node_modules/@next/swc-win32-arm64-msvc
+755 silly reify mark deleted [
+755 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@next/swc-win32-arm64-msvc'
+755 silly reify ]
+756 verbose reify failed optional dependency /Users/LP1433/Work/External/app-code-review/node_modules/@next/swc-linux-x64-musl
+757 silly reify mark deleted [
+757 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@next/swc-linux-x64-musl'
+757 silly reify ]
+758 verbose reify failed optional dependency /Users/LP1433/Work/External/app-code-review/node_modules/@next/swc-linux-x64-gnu
+759 silly reify mark deleted [
+759 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@next/swc-linux-x64-gnu'
+759 silly reify ]
+760 verbose reify failed optional dependency /Users/LP1433/Work/External/app-code-review/node_modules/@next/swc-linux-arm64-musl
+761 silly reify mark deleted [
+761 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@next/swc-linux-arm64-musl'
+761 silly reify ]
+762 verbose reify failed optional dependency /Users/LP1433/Work/External/app-code-review/node_modules/@next/swc-linux-arm64-gnu
+763 silly reify mark deleted [
+763 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@next/swc-linux-arm64-gnu'
+763 silly reify ]
+764 verbose reify failed optional dependency /Users/LP1433/Work/External/app-code-review/node_modules/@next/swc-darwin-x64
+765 silly reify mark deleted [
+765 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@next/swc-darwin-x64'
+765 silly reify ]
+766 verbose reify failed optional dependency /Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-win32-x64-msvc
+767 silly reify mark deleted [
+767 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-win32-x64-msvc'
+767 silly reify ]
+768 verbose reify failed optional dependency /Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-win32-ia32-msvc
+769 silly reify mark deleted [
+769 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-win32-ia32-msvc'
+769 silly reify ]
+770 verbose reify failed optional dependency /Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-win32-arm64-msvc
+771 silly reify mark deleted [
+771 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-win32-arm64-msvc'
+771 silly reify ]
+772 verbose reify failed optional dependency /Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-wasm32-wasi
+773 silly reify mark deleted [
+773 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-wasm32-wasi'
+773 silly reify ]
+774 verbose reify failed optional dependency /Users/LP1433/Work/External/app-code-review/node_modules/@emnapi/core
+775 silly reify mark deleted [
+775 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@emnapi/core'
+775 silly reify ]
+776 verbose reify failed optional dependency /Users/LP1433/Work/External/app-code-review/node_modules/@emnapi/runtime
+777 silly reify mark deleted [
+777 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@emnapi/runtime'
+777 silly reify ]
+778 verbose reify failed optional dependency /Users/LP1433/Work/External/app-code-review/node_modules/@napi-rs/wasm-runtime
+779 silly reify mark deleted [
+779 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@napi-rs/wasm-runtime'
+779 silly reify ]
+780 verbose reify failed optional dependency /Users/LP1433/Work/External/app-code-review/node_modules/@emnapi/wasi-threads
+781 silly reify mark deleted [
+781 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@emnapi/wasi-threads'
+781 silly reify ]
+782 verbose reify failed optional dependency /Users/LP1433/Work/External/app-code-review/node_modules/@tybys/wasm-util
+783 silly reify mark deleted [
+783 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@tybys/wasm-util'
+783 silly reify ]
+784 verbose reify failed optional dependency /Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-openharmony-arm64
+785 silly reify mark deleted [
+785 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-openharmony-arm64'
+785 silly reify ]
+786 verbose reify failed optional dependency /Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-linux-x64-musl
+787 silly reify mark deleted [
+787 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-linux-x64-musl'
+787 silly reify ]
+788 verbose reify failed optional dependency /Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-linux-x64-gnu
+789 silly reify mark deleted [
+789 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-linux-x64-gnu'
+789 silly reify ]
+790 verbose reify failed optional dependency /Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-linux-s390x-gnu
+791 silly reify mark deleted [
+791 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-linux-s390x-gnu'
+791 silly reify ]
+792 verbose reify failed optional dependency /Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-linux-riscv64-musl
+793 silly reify mark deleted [
+793 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-linux-riscv64-musl'
+793 silly reify ]
+794 verbose reify failed optional dependency /Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-linux-riscv64-gnu
+795 silly reify mark deleted [
+795 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-linux-riscv64-gnu'
+795 silly reify ]
+796 verbose reify failed optional dependency /Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-linux-ppc64-gnu
+797 silly reify mark deleted [
+797 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-linux-ppc64-gnu'
+797 silly reify ]
+798 verbose reify failed optional dependency /Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-linux-loong64-musl
+799 silly reify mark deleted [
+799 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-linux-loong64-musl'
+799 silly reify ]
+800 verbose reify failed optional dependency /Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-linux-loong64-gnu
+801 silly reify mark deleted [
+801 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-linux-loong64-gnu'
+801 silly reify ]
+802 verbose reify failed optional dependency /Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-linux-arm64-musl
+803 silly reify mark deleted [
+803 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-linux-arm64-musl'
+803 silly reify ]
+804 verbose reify failed optional dependency /Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-linux-arm64-gnu
+805 silly reify mark deleted [
+805 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-linux-arm64-gnu'
+805 silly reify ]
+806 verbose reify failed optional dependency /Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-linux-arm-musleabihf
+807 silly reify mark deleted [
+807 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-linux-arm-musleabihf'
+807 silly reify ]
+808 verbose reify failed optional dependency /Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-linux-arm-gnueabihf
+809 silly reify mark deleted [
+809 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-linux-arm-gnueabihf'
+809 silly reify ]
+810 verbose reify failed optional dependency /Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-freebsd-x64
+811 silly reify mark deleted [
+811 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-freebsd-x64'
+811 silly reify ]
+812 verbose reify failed optional dependency /Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-darwin-x64
+813 silly reify mark deleted [
+813 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-darwin-x64'
+813 silly reify ]
+814 verbose reify failed optional dependency /Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-android-arm64
+815 silly reify mark deleted [
+815 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-android-arm64'
+815 silly reify ]
+816 verbose reify failed optional dependency /Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-android-arm-eabi
+817 silly reify mark deleted [
+817 silly reify   '/Users/LP1433/Work/External/app-code-review/node_modules/@unrs/resolver-binding-android-arm-eabi'
+817 silly reify ]
+818 timing reifyNode:node_modules/@next/swc-win32-x64-msvc Completed in 9ms
+819 timing reifyNode:node_modules/@next/swc-win32-ia32-msvc Completed in 9ms
+820 timing reifyNode:node_modules/@next/swc-win32-arm64-msvc Completed in 10ms
+821 timing reifyNode:node_modules/@next/swc-linux-x64-musl Completed in 10ms
+822 timing reifyNode:node_modules/@next/swc-linux-x64-gnu Completed in 10ms
+823 timing reifyNode:node_modules/@next/swc-linux-arm64-musl Completed in 10ms
+824 timing reifyNode:node_modules/@next/swc-linux-arm64-gnu Completed in 10ms
+825 timing reifyNode:node_modules/@next/swc-darwin-x64 Completed in 10ms
+826 timing reifyNode:node_modules/@unrs/resolver-binding-win32-x64-msvc Completed in 10ms
+827 timing reifyNode:node_modules/@unrs/resolver-binding-win32-ia32-msvc Completed in 10ms
+828 timing reifyNode:node_modules/@unrs/resolver-binding-win32-arm64-msvc Completed in 10ms
+829 timing reifyNode:node_modules/@unrs/resolver-binding-wasm32-wasi Completed in 10ms
+830 timing reifyNode:node_modules/@unrs/resolver-binding-openharmony-arm64 Completed in 10ms
+831 timing reifyNode:node_modules/@unrs/resolver-binding-linux-x64-musl Completed in 10ms
+832 timing reifyNode:node_modules/@unrs/resolver-binding-linux-x64-gnu Completed in 10ms
+833 timing reifyNode:node_modules/@unrs/resolver-binding-linux-s390x-gnu Completed in 10ms
+834 timing reifyNode:node_modules/@unrs/resolver-binding-linux-riscv64-musl Completed in 10ms
+835 timing reifyNode:node_modules/@unrs/resolver-binding-linux-riscv64-gnu Completed in 10ms
+836 timing reifyNode:node_modules/@unrs/resolver-binding-linux-ppc64-gnu Completed in 10ms
+837 timing reifyNode:node_modules/@unrs/resolver-binding-linux-loong64-musl Completed in 10ms
+838 timing reifyNode:node_modules/@unrs/resolver-binding-linux-loong64-gnu Completed in 10ms
+839 timing reifyNode:node_modules/@unrs/resolver-binding-linux-arm64-musl Completed in 10ms
+840 timing reifyNode:node_modules/@unrs/resolver-binding-linux-arm64-gnu Completed in 10ms
+841 timing reifyNode:node_modules/@unrs/resolver-binding-linux-arm-musleabihf Completed in 10ms
+842 timing reifyNode:node_modules/@unrs/resolver-binding-linux-arm-gnueabihf Completed in 10ms
+843 timing reifyNode:node_modules/@unrs/resolver-binding-freebsd-x64 Completed in 10ms
+844 timing reifyNode:node_modules/@unrs/resolver-binding-darwin-x64 Completed in 10ms
+845 timing reifyNode:node_modules/@unrs/resolver-binding-android-arm64 Completed in 10ms
+846 timing reifyNode:node_modules/@unrs/resolver-binding-android-arm-eabi Completed in 10ms
+847 silly tarball no local data for yaml@https://registry.npmjs.org/yaml/-/yaml-2.9.0.tgz. Extracting by manifest.
+848 silly tarball no local data for glob-to-regexp@https://registry.npmjs.org/glob-to-regexp/-/glob-to-regexp-0.4.1.tgz. Extracting by manifest.
+849 silly tarball no local data for any-promise@https://registry.npmjs.org/any-promise/-/any-promise-1.3.0.tgz. Extracting by manifest.
+850 silly tarball no local data for thenify-all@https://registry.npmjs.org/thenify-all/-/thenify-all-1.6.0.tgz. Extracting by manifest.
+851 silly tarball no local data for pirates@https://registry.npmjs.org/pirates/-/pirates-4.0.7.tgz. Extracting by manifest.
+852 silly tarball no local data for thenify@https://registry.npmjs.org/thenify/-/thenify-3.3.1.tgz. Extracting by manifest.
+853 silly tarball no local data for ts-interface-checker@https://registry.npmjs.org/ts-interface-checker/-/ts-interface-checker-0.1.13.tgz. Extracting by manifest.
+854 silly tarball no local data for mz@https://registry.npmjs.org/mz/-/mz-2.7.0.tgz. Extracting by manifest.
+855 silly tarball no local data for lines-and-columns@https://registry.npmjs.org/lines-and-columns/-/lines-and-columns-1.2.4.tgz. Extracting by manifest.
+856 silly tarball no local data for pify@https://registry.npmjs.org/pify/-/pify-2.3.0.tgz. Extracting by manifest.
+857 silly tarball no local data for commander@https://registry.npmjs.org/commander/-/commander-4.1.1.tgz. Extracting by manifest.
+858 silly tarball no local data for cssesc@https://registry.npmjs.org/cssesc/-/cssesc-3.0.0.tgz. Extracting by manifest.
+859 silly tarball no local data for util-deprecate@https://registry.npmjs.org/util-deprecate/-/util-deprecate-1.0.2.tgz. Extracting by manifest.
+860 silly tarball no local data for camelcase-css@https://registry.npmjs.org/camelcase-css/-/camelcase-css-2.0.1.tgz. Extracting by manifest.
+861 silly tarball no local data for read-cache@https://registry.npmjs.org/read-cache/-/read-cache-1.0.0.tgz. Extracting by manifest.
+862 silly tarball no local data for binary-extensions@https://registry.npmjs.org/binary-extensions/-/binary-extensions-2.3.0.tgz. Extracting by manifest.
+863 silly tarball no local data for is-binary-path@https://registry.npmjs.org/is-binary-path/-/is-binary-path-2.1.0.tgz. Extracting by manifest.
+864 silly tarball no local data for postcss-selector-parser@https://registry.npmjs.org/postcss-selector-parser/-/postcss-selector-parser-6.1.2.tgz. Extracting by manifest.
+865 silly tarball no local data for anymatch@https://registry.npmjs.org/anymatch/-/anymatch-3.1.3.tgz. Extracting by manifest.
+866 silly tarball no local data for readdirp@https://registry.npmjs.org/readdirp/-/readdirp-3.6.0.tgz. Extracting by manifest.
+867 silly tarball no local data for sucrase@https://registry.npmjs.org/sucrase/-/sucrase-3.35.1.tgz. Extracting by manifest.
+868 silly tarball no local data for postcss-js@https://registry.npmjs.org/postcss-js/-/postcss-js-4.1.0.tgz. Extracting by manifest.
+869 silly tarball no local data for postcss-nested@https://registry.npmjs.org/postcss-nested/-/postcss-nested-6.2.0.tgz. Extracting by manifest.
+870 silly tarball no local data for fsevents@https://registry.npmjs.org/fsevents/-/fsevents-2.3.3.tgz. Extracting by manifest.
+871 silly tarball no local data for postcss-import@https://registry.npmjs.org/postcss-import/-/postcss-import-15.1.0.tgz. Extracting by manifest.
+872 silly tarball no local data for object-hash@https://registry.npmjs.org/object-hash/-/object-hash-3.0.0.tgz. Extracting by manifest.
+873 silly tarball no local data for didyoumean@https://registry.npmjs.org/didyoumean/-/didyoumean-1.2.2.tgz. Extracting by manifest.
+874 silly tarball no local data for normalize-path@https://registry.npmjs.org/normalize-path/-/normalize-path-3.0.0.tgz. Extracting by manifest.
+875 silly tarball no local data for chokidar@https://registry.npmjs.org/chokidar/-/chokidar-3.6.0.tgz. Extracting by manifest.
+876 silly tarball no local data for ansi-regex@https://registry.npmjs.org/ansi-regex/-/ansi-regex-5.0.1.tgz. Extracting by manifest.
+877 silly tarball no local data for lilconfig@https://registry.npmjs.org/lilconfig/-/lilconfig-2.1.0.tgz. Extracting by manifest.
+878 silly tarball no local data for arg@https://registry.npmjs.org/arg/-/arg-5.0.2.tgz. Extracting by manifest.
+879 silly tarball no local data for watchpack@https://registry.npmjs.org/watchpack/-/watchpack-2.4.0.tgz. Extracting by manifest.
+880 silly tarball no local data for streamsearch@https://registry.npmjs.org/streamsearch/-/streamsearch-1.1.0.tgz. Extracting by manifest.
+881 silly tarball no local data for wrappy@https://registry.npmjs.org/wrappy/-/wrappy-1.0.2.tgz. Extracting by manifest.
+882 silly tarball no local data for busboy@https://registry.npmjs.org/busboy/-/busboy-1.6.0.tgz. Extracting by manifest.
+883 silly tarball no local data for path-type@https://registry.npmjs.org/path-type/-/path-type-4.0.0.tgz. Extracting by manifest.
+884 silly tarball no local data for slash@https://registry.npmjs.org/slash/-/slash-3.0.0.tgz. Extracting by manifest.
+885 silly tarball no local data for dlv@https://registry.npmjs.org/dlv/-/dlv-1.1.3.tgz. Extracting by manifest.
+886 silly tarball no local data for once@https://registry.npmjs.org/once/-/once-1.4.0.tgz. Extracting by manifest.
+887 silly tarball no local data for path-is-absolute@https://registry.npmjs.org/path-is-absolute/-/path-is-absolute-1.0.1.tgz. Extracting by manifest.
+888 silly tarball no local data for dir-glob@https://registry.npmjs.org/dir-glob/-/dir-glob-3.0.1.tgz. Extracting by manifest.
+889 silly tarball no local data for type-fest@https://registry.npmjs.org/type-fest/-/type-fest-0.20.2.tgz. Extracting by manifest.
+890 silly tarball no local data for array-union@https://registry.npmjs.org/array-union/-/array-union-2.1.0.tgz. Extracting by manifest.
+891 silly tarball no local data for fs.realpath@https://registry.npmjs.org/fs.realpath/-/fs.realpath-1.0.0.tgz. Extracting by manifest.
+892 silly tarball no local data for inherits@https://registry.npmjs.org/inherits/-/inherits-2.0.4.tgz. Extracting by manifest.
+893 silly tarball no local data for inflight@https://registry.npmjs.org/inflight/-/inflight-1.0.6.tgz. Extracting by manifest.
+894 silly tarball no local data for rimraf@https://registry.npmjs.org/rimraf/-/rimraf-3.0.2.tgz. Extracting by manifest.
+895 silly tarball no local data for @humanwhocodes/object-schema@https://registry.npmjs.org/@humanwhocodes/object-schema/-/object-schema-2.0.3.tgz. Extracting by manifest.
+896 silly tarball no local data for @rushstack/eslint-patch@https://registry.npmjs.org/@rushstack/eslint-patch/-/eslint-patch-1.16.1.tgz. Extracting by manifest.
+897 silly tarball no local data for globby@https://registry.npmjs.org/globby/-/globby-11.1.0.tgz. Extracting by manifest.
+898 silly tarball no local data for text-table@https://registry.npmjs.org/text-table/-/text-table-0.2.0.tgz. Extracting by manifest.
+899 silly tarball no local data for glob@https://registry.npmjs.org/glob/-/glob-7.1.7.tgz. Extracting by manifest.
+900 silly tarball no local data for @ungap/structured-clone@https://registry.npmjs.org/@ungap/structured-clone/-/structured-clone-1.3.1.tgz. Extracting by manifest.
+901 silly tarball no local data for is-path-inside@https://registry.npmjs.org/is-path-inside/-/is-path-inside-3.0.3.tgz. Extracting by manifest.
+902 silly tarball no local data for strip-ansi@https://registry.npmjs.org/strip-ansi/-/strip-ansi-6.0.1.tgz. Extracting by manifest.
+903 silly tarball no local data for @humanwhocodes/config-array@https://registry.npmjs.org/@humanwhocodes/config-array/-/config-array-0.11.14.tgz. Extracting by manifest.
+904 silly tarball no local data for postcss-value-parser@https://registry.npmjs.org/postcss-value-parser/-/postcss-value-parser-4.2.0.tgz. Extracting by manifest.
+905 silly tarball no local data for normalize-range@https://registry.npmjs.org/normalize-range/-/normalize-range-0.1.2.tgz. Extracting by manifest.
+906 silly tarball no local data for @types/scheduler@https://registry.npmjs.org/@types/scheduler/-/scheduler-0.26.0.tgz. Extracting by manifest.
+907 silly tarball no local data for typescript@https://registry.npmjs.org/typescript/-/typescript-5.3.3.tgz. Extracting by manifest.
+908 silly tarball no local data for graphemer@https://registry.npmjs.org/graphemer/-/graphemer-1.4.0.tgz. Extracting by manifest.
+909 silly tarball no local data for tailwindcss@https://registry.npmjs.org/tailwindcss/-/tailwindcss-3.4.1.tgz. Extracting by manifest.
+910 silly tarball no local data for ts-api-utils@https://registry.npmjs.org/ts-api-utils/-/ts-api-utils-1.4.3.tgz. Extracting by manifest.
+911 silly tarball no local data for fraction.js@https://registry.npmjs.org/fraction.js/-/fraction.js-4.3.7.tgz. Extracting by manifest.
+912 silly tarball no local data for undici-types@https://registry.npmjs.org/undici-types/-/undici-types-5.26.5.tgz. Extracting by manifest.
+913 silly tarball no local data for scheduler@https://registry.npmjs.org/scheduler/-/scheduler-0.23.2.tgz. Extracting by manifest.
+914 silly tarball no local data for react-dom@https://registry.npmjs.org/react-dom/-/react-dom-18.2.0.tgz. Extracting by manifest.
+915 silly tarball no local data for @types/prop-types@https://registry.npmjs.org/@types/prop-types/-/prop-types-15.7.15.tgz. Extracting by manifest.
+916 silly tarball no local data for autoprefixer@https://registry.npmjs.org/autoprefixer/-/autoprefixer-10.4.18.tgz. Extracting by manifest.
+917 silly tarball no local data for react@https://registry.npmjs.org/react/-/react-18.2.0.tgz. Extracting by manifest.
+918 silly tarball no local data for next@https://registry.npmjs.org/next/-/next-13.5.6.tgz. Extracting by manifest.
+919 silly tarball no local data for styled-jsx@https://registry.npmjs.org/styled-jsx/-/styled-jsx-5.1.1.tgz. Extracting by manifest.
+920 silly tarball no local data for globals@https://registry.npmjs.org/globals/-/globals-13.24.0.tgz. Extracting by manifest.
+921 silly tarball no local data for fast-glob@https://registry.npmjs.org/fast-glob/-/fast-glob-3.3.3.tgz. Extracting by manifest.
+922 silly tarball no local data for flat-cache@https://registry.npmjs.org/flat-cache/-/flat-cache-3.2.0.tgz. Extracting by manifest.
+923 silly tarball no local data for file-entry-cache@https://registry.npmjs.org/file-entry-cache/-/file-entry-cache-6.0.1.tgz. Extracting by manifest.
+924 silly tarball no local data for postcss@https://registry.npmjs.org/postcss/-/postcss-8.4.35.tgz. Extracting by manifest.
+925 silly tarball no local data for eslint-scope@https://registry.npmjs.org/eslint-scope/-/eslint-scope-7.2.2.tgz. Extracting by manifest.
+926 silly tarball no local data for eslint-plugin-react-hooks@https://registry.npmjs.org/eslint-plugin-react-hooks/-/eslint-plugin-react-hooks-5.0.0-canary-7118f5dd7-20230705.tgz. Extracting by manifest.
+927 silly tarball no local data for eslint@https://registry.npmjs.org/eslint/-/eslint-8.56.0.tgz. Extracting by manifest.
+928 silly tarball no local data for @typescript-eslint/typescript-estree@https://registry.npmjs.org/@typescript-eslint/typescript-estree/-/typescript-estree-6.21.0.tgz. Extracting by manifest.
+929 silly tarball no local data for @typescript-eslint/types@https://registry.npmjs.org/@typescript-eslint/types/-/types-6.21.0.tgz. Extracting by manifest.
+930 silly tarball no local data for @typescript-eslint/parser@https://registry.npmjs.org/@typescript-eslint/parser/-/parser-6.21.0.tgz. Extracting by manifest.
+931 silly tarball no local data for @typescript-eslint/scope-manager@https://registry.npmjs.org/@typescript-eslint/scope-manager/-/scope-manager-6.21.0.tgz. Extracting by manifest.
+932 silly tarball no local data for @types/node@https://registry.npmjs.org/@types/node/-/node-20.11.20.tgz. Extracting by manifest.
+933 silly tarball no local data for @types/react@https://registry.npmjs.org/@types/react/-/react-18.2.58.tgz. Extracting by manifest.
+934 silly tarball no local data for @next/swc-darwin-arm64@https://registry.npmjs.org/@next/swc-darwin-arm64/-/swc-darwin-arm64-13.5.6.tgz. Extracting by manifest.
+935 silly tarball no local data for espree@https://registry.npmjs.org/espree/-/espree-9.6.1.tgz. Extracting by manifest.
+936 silly tarball no local data for @next/env@https://registry.npmjs.org/@next/env/-/env-13.5.6.tgz. Extracting by manifest.
+937 silly tarball no local data for @eslint/js@https://registry.npmjs.org/@eslint/js/-/js-8.56.0.tgz. Extracting by manifest.
+938 silly tarball no local data for @eslint/eslintrc@https://registry.npmjs.org/@eslint/eslintrc/-/eslintrc-2.1.4.tgz. Extracting by manifest.
+939 silly tarball no local data for @swc/helpers@https://registry.npmjs.org/@swc/helpers/-/helpers-0.5.2.tgz. Extracting by manifest.
+940 silly tarball no local data for resolve@https://registry.npmjs.org/resolve/-/resolve-1.22.12.tgz. Extracting by manifest.
+941 silly tarball no local data for @types/react-dom@https://registry.npmjs.org/@types/react-dom/-/react-dom-18.2.19.tgz. Extracting by manifest.
+942 silly tarball no local data for @next/eslint-plugin-next@https://registry.npmjs.org/@next/eslint-plugin-next/-/eslint-plugin-next-13.5.6.tgz. Extracting by manifest.
+943 silly tarball no local data for eslint-config-next@https://registry.npmjs.org/eslint-config-next/-/eslint-config-next-13.5.6.tgz. Extracting by manifest.
+944 silly tarball no local data for postcss-load-config@https://registry.npmjs.org/postcss-load-config/-/postcss-load-config-4.0.2.tgz. Extracting by manifest.
+945 silly tarball no local data for lilconfig@https://registry.npmjs.org/lilconfig/-/lilconfig-3.1.3.tgz. Extracting by manifest.
+946 silly tarball no local data for @typescript-eslint/visitor-keys@https://registry.npmjs.org/@typescript-eslint/visitor-keys/-/visitor-keys-6.21.0.tgz. Extracting by manifest.
+947 silly tarball no local data for doctrine@https://registry.npmjs.org/doctrine/-/doctrine-3.0.0.tgz. Extracting by manifest.
+948 silly tarball no local data for jiti@https://registry.npmjs.org/jiti/-/jiti-1.21.7.tgz. Extracting by manifest.
+949 silly tarball no local data for minimatch@https://registry.npmjs.org/minimatch/-/minimatch-9.0.3.tgz. Extracting by manifest.
+950 silly tarball no local data for brace-expansion@https://registry.npmjs.org/brace-expansion/-/brace-expansion-2.1.1.tgz. Extracting by manifest.
+951 silly tarball no local data for resolve@https://registry.npmjs.org/resolve/-/resolve-1.22.12.tgz. Extracting by manifest.
+952 timing reifyNode:node_modules/chokidar/node_modules/glob-parent Completed in 75ms
+953 timing reifyNode:node_modules/eslint-visitor-keys Completed in 76ms
+954 http fetch GET 200 https://registry.npmjs.org/util-deprecate/-/util-deprecate-1.0.2.tgz 90ms (cache miss)
+955 timing reifyNode:node_modules/util-deprecate Completed in 113ms
+956 http fetch GET 200 https://registry.npmjs.org/glob-to-regexp/-/glob-to-regexp-0.4.1.tgz 93ms (cache miss)
+957 timing reifyNode:node_modules/glob-to-regexp Completed in 113ms
+958 http fetch GET 200 https://registry.npmjs.org/cssesc/-/cssesc-3.0.0.tgz 92ms (cache miss)
+959 timing reifyNode:node_modules/cssesc Completed in 115ms
+960 http fetch GET 200 https://registry.npmjs.org/lines-and-columns/-/lines-and-columns-1.2.4.tgz 93ms (cache miss)
+961 timing reifyNode:node_modules/lines-and-columns Completed in 115ms
+962 http fetch GET 200 https://registry.npmjs.org/pify/-/pify-2.3.0.tgz 95ms (cache miss)
+963 timing reifyNode:node_modules/pify Completed in 119ms
+964 http fetch GET 200 https://registry.npmjs.org/pirates/-/pirates-4.0.7.tgz 101ms (cache miss)
+965 timing reifyNode:node_modules/pirates Completed in 122ms
+966 http fetch GET 200 https://registry.npmjs.org/camelcase-css/-/camelcase-css-2.0.1.tgz 99ms (cache miss)
+967 timing reifyNode:node_modules/camelcase-css Completed in 123ms
+968 http fetch GET 200 https://registry.npmjs.org/thenify-all/-/thenify-all-1.6.0.tgz 108ms (cache miss)
+969 timing reifyNode:node_modules/thenify-all Completed in 129ms
+970 http fetch GET 200 https://registry.npmjs.org/thenify/-/thenify-3.3.1.tgz 108ms (cache miss)
+971 timing reifyNode:node_modules/thenify Completed in 130ms
+972 http fetch GET 200 https://registry.npmjs.org/mz/-/mz-2.7.0.tgz 108ms (cache miss)
+973 timing reifyNode:node_modules/mz Completed in 130ms
+974 http fetch GET 200 https://registry.npmjs.org/commander/-/commander-4.1.1.tgz 108ms (cache miss)
+975 timing reifyNode:node_modules/commander Completed in 131ms
+976 http fetch GET 200 https://registry.npmjs.org/ts-interface-checker/-/ts-interface-checker-0.1.13.tgz 111ms (cache miss)
+977 timing reifyNode:node_modules/ts-interface-checker Completed in 133ms
+978 http fetch GET 200 https://registry.npmjs.org/any-promise/-/any-promise-1.3.0.tgz 114ms (cache miss)
+979 timing reifyNode:node_modules/any-promise Completed in 135ms
+980 http fetch GET 200 https://registry.npmjs.org/read-cache/-/read-cache-1.0.0.tgz 126ms (cache miss)
+981 timing reifyNode:node_modules/read-cache Completed in 150ms
+982 http fetch GET 200 https://registry.npmjs.org/anymatch/-/anymatch-3.1.3.tgz 170ms (cache miss)
+983 timing reifyNode:node_modules/anymatch Completed in 195ms
+984 http fetch GET 200 https://registry.npmjs.org/is-binary-path/-/is-binary-path-2.1.0.tgz 173ms (cache miss)
+985 timing reifyNode:node_modules/is-binary-path Completed in 197ms
+986 http fetch GET 200 https://registry.npmjs.org/readdirp/-/readdirp-3.6.0.tgz 172ms (cache miss)
+987 timing reifyNode:node_modules/readdirp Completed in 198ms
+988 http fetch GET 200 https://registry.npmjs.org/postcss-js/-/postcss-js-4.1.0.tgz 174ms (cache miss)
+989 timing reifyNode:node_modules/postcss-js Completed in 199ms
+990 http fetch GET 200 https://registry.npmjs.org/binary-extensions/-/binary-extensions-2.3.0.tgz 177ms (cache miss)
+991 timing reifyNode:node_modules/binary-extensions Completed in 201ms
+992 http fetch GET 200 https://registry.npmjs.org/postcss-nested/-/postcss-nested-6.2.0.tgz 175ms (cache miss)
+993 timing reifyNode:node_modules/postcss-nested Completed in 201ms
+994 http fetch GET 200 https://registry.npmjs.org/postcss-import/-/postcss-import-15.1.0.tgz 176ms (cache miss)
+995 http fetch GET 200 https://registry.npmjs.org/didyoumean/-/didyoumean-1.2.2.tgz 177ms (cache miss)
+996 timing reifyNode:node_modules/didyoumean Completed in 204ms
+997 timing reifyNode:node_modules/postcss-import Completed in 205ms
+998 http fetch GET 200 https://registry.npmjs.org/normalize-path/-/normalize-path-3.0.0.tgz 179ms (cache miss)
+999 timing reifyNode:node_modules/normalize-path Completed in 207ms
+1000 http fetch GET 200 https://registry.npmjs.org/object-hash/-/object-hash-3.0.0.tgz 181ms (cache miss)
+1001 timing reifyNode:node_modules/object-hash Completed in 208ms
+1002 http fetch GET 200 https://registry.npmjs.org/fsevents/-/fsevents-2.3.3.tgz 183ms (cache miss)
+1003 timing reifyNode:node_modules/fsevents Completed in 209ms
+1004 http fetch GET 200 https://registry.npmjs.org/chokidar/-/chokidar-3.6.0.tgz 187ms (cache miss)
+1005 timing reifyNode:node_modules/chokidar Completed in 213ms
+1006 http fetch GET 200 https://registry.npmjs.org/postcss-selector-parser/-/postcss-selector-parser-6.1.2.tgz 214ms (cache miss)
+1007 timing reifyNode:node_modules/postcss-selector-parser Completed in 239ms
+1008 http fetch GET 200 https://registry.npmjs.org/ansi-regex/-/ansi-regex-5.0.1.tgz 221ms (cache miss)
+1009 timing reifyNode:node_modules/ansi-regex Completed in 248ms
+1010 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 252ms
+1011 timing auditReport:getReport Completed in 256ms
+1012 silly audit report {
+1012 silly audit report   minimatch: [
+1012 silly audit report     {
+1012 silly audit report       id: 1113465,
+1012 silly audit report       url: 'https://github.com/advisories/GHSA-3ppc-4f35-3m26',
+1012 silly audit report       title: 'minimatch has a ReDoS via repeated wildcards with non-matching literal in pattern',
+1012 silly audit report       severity: 'high',
+1012 silly audit report       vulnerable_versions: '>=9.0.0 <9.0.6',
+1012 silly audit report       cwe: [Array],
+1012 silly audit report       cvss: [Object]
+1012 silly audit report     },
+1012 silly audit report     {
+1012 silly audit report       id: 1113544,
+1012 silly audit report       url: 'https://github.com/advisories/GHSA-7r86-cg39-jmmj',
+1012 silly audit report       title: 'minimatch has ReDoS: matchOne() combinatorial backtracking via multiple non-adjacent GLOBSTAR segments',
+1012 silly audit report       severity: 'high',
+1012 silly audit report       vulnerable_versions: '>=9.0.0 <9.0.7',
+1012 silly audit report       cwe: [Array],
+1012 silly audit report       cvss: [Object]
+1012 silly audit report     },
+1012 silly audit report     {
+1012 silly audit report       id: 1113552,
+1012 silly audit report       url: 'https://github.com/advisories/GHSA-23c5-xmqv-rm74',
+1012 silly audit report       title: 'minimatch ReDoS: nested *() extglobs generate catastrophically backtracking regular expressions',
+1012 silly audit report       severity: 'high',
+1012 silly audit report       vulnerable_versions: '>=9.0.0 <9.0.7',
+1012 silly audit report       cwe: [Array],
+1012 silly audit report       cvss: [Object]
+1012 silly audit report     }
+1012 silly audit report   ],
+1012 silly audit report   postcss: [
+1012 silly audit report     {
+1012 silly audit report       id: 1117015,
+1012 silly audit report       url: 'https://github.com/advisories/GHSA-qx2v-qp2m-jg93',
+1012 silly audit report       title: 'PostCSS has XSS via Unescaped </style> in its CSS Stringify Output',
+1012 silly audit report       severity: 'moderate',
+1012 silly audit report       vulnerable_versions: '<8.5.10',
+1012 silly audit report       cwe: [Array],
+1012 silly audit report       cvss: [Object]
+1012 silly audit report     }
+1012 silly audit report   ],
+1012 silly audit report   next: [
+1012 silly audit report     {
+1012 silly audit report       id: 1099639,
+1012 silly audit report       url: 'https://github.com/advisories/GHSA-gp8f-8m3g-qvj9',
+1012 silly audit report       title: 'Next.js Cache Poisoning',
+1012 silly audit report       severity: 'high',
+1012 silly audit report       vulnerable_versions: '>=13.5.1 <13.5.7',
+1012 silly audit report       cwe: [Array],
+1012 silly audit report       cvss: [Object]
+1012 silly audit report     },
+1012 silly audit report     {
+1012 silly audit report       id: 1100421,
+1012 silly audit report       url: 'https://github.com/advisories/GHSA-g77x-44xx-532m',
+1012 silly audit report       title: 'Denial of Service condition in Next.js image optimization',
+1012 silly audit report       severity: 'moderate',
+1012 silly audit report       vulnerable_versions: '>=10.0.0 <14.2.7',
+1012 silly audit report       cwe: [Array],
+1012 silly audit report       cvss: [Object]
+1012 silly audit report     },
+1012 silly audit report     {
+1012 silly audit report       id: 1117931,
+1012 silly audit report       url: 'https://github.com/advisories/GHSA-8h8q-6873-q5fj',
+1012 silly audit report       title: 'Next.js Vulnerable to Denial of Service with Server Components',
+1012 silly audit report       severity: 'high',
+1012 silly audit report       vulnerable_versions: '>=13.0.0 <15.5.16',
+1012 silly audit report       cwe: [Array],
+1012 silly audit report       cvss: [Object]
+1012 silly audit report     },
+1012 silly audit report     {
+1012 silly audit report       id: 1101439,
+1012 silly audit report       url: 'https://github.com/advisories/GHSA-7m27-7ghc-44w9',
+1012 silly audit report       title: 'Next.js Allows a Denial of Service (DoS) with Server Actions',
+1012 silly audit report       severity: 'moderate',
+1012 silly audit report       vulnerable_versions: '>=13.0.0 <13.5.8',
+1012 silly audit report       cwe: [Array],
+1012 silly audit report       cvss: [Object]
+1012 silly audit report     },
+1012 silly audit report     {
+1012 silly audit report       id: 1105461,
+1012 silly audit report       url: 'https://github.com/advisories/GHSA-3h52-269p-cp9r',
+1012 silly audit report       title: 'Information exposure in Next.js dev server due to lack of origin verification',
+1012 silly audit report       severity: 'low',
+1012 silly audit report       vulnerable_versions: '>=13.0 <14.2.30',
+1012 silly audit report       cwe: [Array],
+1012 silly audit report       cvss: [Object]
+1012 silly audit report     },
+1012 silly audit report     {
+1012 silly audit report       id: 1111391,
+1012 silly audit report       url: 'https://github.com/advisories/GHSA-mwv6-3258-q52c',
+1012 silly audit report       title: 'Next Vulnerable to Denial of Service with Server Components',
+1012 silly audit report       severity: 'high',
+1012 silly audit report       vulnerable_versions: '>=13.3.0 <14.2.34',
+1012 silly audit report       cwe: [Array],
+1012 silly audit report       cvss: [Object]
+1012 silly audit report     },
+1012 silly audit report     {
+1012 silly audit report       id: 1107226,
+1012 silly audit report       url: 'https://github.com/advisories/GHSA-g5qg-72qw-gw5v',
+1012 silly audit report       title: 'Next.js Affected by Cache Key Confusion for Image Optimization API Routes',
+1012 silly audit report       severity: 'moderate',
+1012 silly audit report       vulnerable_versions: '>=0.9.9 <14.2.31',
+1012 silly audit report       cwe: [Array],
+1012 silly audit report       cvss: [Object]
+1012 silly audit report     },
+1012 silly audit report     {
+1012 silly audit report       id: 1107420,
+1012 silly audit report       url: 'https://github.com/advisories/GHSA-7gfc-8cq8-jh5f',
+1012 silly audit report       title: 'Next.js authorization bypass vulnerability',
+1012 silly audit report       severity: 'high',
+1012 silly audit report       vulnerable_versions: '>=9.5.5 <14.2.15',
+1012 silly audit report       cwe: [Array],
+1012 silly audit report       cvss: [Object]
+1012 silly audit report     },
+1012 silly audit report     {
+1012 silly audit report       id: 1107512,
+1012 silly audit report       url: 'https://github.com/advisories/GHSA-4342-x723-ch2f',
+1012 silly audit report       title: 'Next.js Improper Middleware Redirect Handling Leads to SSRF',
+1012 silly audit report       severity: 'moderate',
+1012 silly audit report       vulnerable_versions: '>=0.9.9 <14.2.32',
+1012 silly audit report       cwe: [Array],
+1012 silly audit report       cvss: [Object]
+1012 silly audit report     },
+1012 silly audit report     {
+1012 silly audit report       id: 1107513,
+1012 silly audit report       url: 'https://github.com/advisories/GHSA-xv57-4mr9-wg8v',
+1012 silly audit report       title: 'Next.js Content Injection Vulnerability for Image Optimization',
+1012 silly audit report       severity: 'moderate',
+1012 silly audit report       vulnerable_versions: '>=0.9.9 <14.2.31',
+1012 silly audit report       cwe: [Array],
+1012 silly audit report       cvss: [Object]
+1012 silly audit report     },
+1012 silly audit report     {
+1012 silly audit report       id: 1112182,
+1012 silly audit report       url: 'https://github.com/advisories/GHSA-5j59-xgg2-r9c4',
+1012 silly audit report       title: 'Next has a Denial of Service with Server Components - Incomplete Fix Follow-Up',
+1012 silly audit report       severity: 'high',
+1012 silly audit report       vulnerable_versions: '>=13.3.1-canary.0 <14.2.35',
+1012 silly audit report       cwe: [Array],
+1012 silly audit report       cvss: [Object]
+1012 silly audit report     },
+1012 silly audit report     {
+1012 silly audit report       id: 1108291,
+1012 silly audit report       url: 'https://github.com/advisories/GHSA-qpjv-v59x-3qc4',
+1012 silly audit report       title: 'Next.js Race Condition to Cache Poisoning',
+1012 silly audit report       severity: 'low',
+1012 silly audit report       vulnerable_versions: '>=0.9.9 <14.2.24',
+1012 silly audit report       cwe: [Array],
+1012 silly audit report       cvss: [Object]
+1012 silly audit report     },
+1012 silly audit report     {
+1012 silly audit report       id: 1118942,
+1012 silly audit report       url: 'https://github.com/advisories/GHSA-3g8h-86w9-wvmq',
+1012 silly audit report       title: "Next.js's Middleware / Proxy redirects can be cache-poisoned",
+1012 silly audit report       severity: 'low',
+1012 silly audit report       vulnerable_versions: '>=12.2.0 <15.5.16',
+1012 silly audit report       cwe: [Array],
+1012 silly audit report       cvss: [Object]
+1012 silly audit report     },
+1012 silly audit report     {
+1012 silly audit report       id: 1118944,
+1012 silly audit report       url: 'https://github.com/advisories/GHSA-ffhc-5mcf-pf4q',
+1012 silly audit report       title: 'Next.js vulnerable to cross-site scripting in App Router applications using CSP nonces',
+1012 silly audit report       severity: 'moderate',
+1012 silly audit report       vulnerable_versions: '>=13.4.0 <15.5.16',
+1012 silly audit report       cwe: [Array],
+1012 silly audit report       cvss: [Object]
+1012 silly audit report     },
+1012 silly audit report     {
+1012 silly audit report       id: 1118946,
+1012 silly audit report       url: 'https://github.com/advisories/GHSA-vfv6-92ff-j949',
+1012 silly audit report       title: 'Next.js vulnerable to cache poisoning via collisions in React Server Component cache-busting',
+1012 silly audit report       severity: 'low',
+1012 silly audit report       vulnerable_versions: '>=13.4.6 <15.5.16',
+1012 silly audit report       cwe: [Array],
+1012 silly audit report       cvss: [Object]
+1012 silly audit report     },
+1012 silly audit report     {
+1012 silly audit report       id: 1118948,
+1012 silly audit report       url: 'https://github.com/advisories/GHSA-gx5p-jg67-6x7h',
+1012 silly audit report       title: 'Next.js has cross-site scripting in beforeInteractive scripts with untrusted input',
+1012 silly audit report       severity: 'moderate',
+1012 silly audit report       vulnerable_versions: '>=13.0.0 <15.5.16',
+1012 silly audit report       cwe: [Array],
+1012 silly audit report       cvss: [Object]
+1012 silly audit report     },
+1012 silly audit report     {
+1012 silly audit report       id: 1118952,
+1012 silly audit report       url: 'https://github.com/advisories/GHSA-h64f-5h5j-jqjh',
+1012 silly audit report       title: 'Next.js has a Denial of Service in the Image Optimization API',
+1012 silly audit report       severity: 'moderate',
+1012 silly audit report       vulnerable_versions: '>=10.0.0 <15.5.16',
+1012 silly audit report       cwe: [Array],
+1012 silly audit report       cvss: [Object]
+1012 silly audit report     },
+1012 silly audit report     {
+1012 silly audit report       id: 1118954,
+1012 silly audit report       url: 'https://github.com/advisories/GHSA-c4j6-fc7j-m34r',
+1012 silly audit report       title: 'Next.js vulnerable to server-side request forgery in applications using WebSocket upgrades',
+1012 silly audit report       severity: 'high',
+1012 silly audit report       vulnerable_versions: '>=13.4.13 <15.5.16',
+1012 silly audit report       cwe: [Array],
+1012 silly audit report       cvss: [Object]
+1012 silly audit report     },
+1012 silly audit report     {
+1012 silly audit report       id: 1118962,
+1012 silly audit report       url: 'https://github.com/advisories/GHSA-36qx-fr4f-26g5',
+1012 silly audit report       title: 'Next.js has a Middleware / Proxy bypass in Pages Router applications using i18n',
+1012 silly audit report       severity: 'high',
+1012 silly audit report       vulnerable_versions: '>=12.2.0 <15.5.16',
+1012 silly audit report       cwe: [Array],
+1012 silly audit report       cvss: [Object]
+1012 silly audit report     },
+1012 silly audit report     {
+1012 silly audit report       id: 1112593,
+1012 silly audit report       url: 'https://github.com/advisories/GHSA-9g9p-9gw9-jx7f',
+1012 silly audit report       title: 'Next.js self-hosted applications vulnerable to DoS via Image Optimizer remotePatterns configuration',
+1012 silly audit report       severity: 'moderate',
+1012 silly audit report       vulnerable_versions: '>=10.0.0 <15.5.10',
+1012 silly audit report       cwe: [Array],
+1012 silly audit report       cvss: [Object]
+1012 silly audit report     },
+1012 silly audit report     {
+1012 silly audit report       id: 1112653,
+1012 silly audit report       url: 'https://github.com/advisories/GHSA-h25m-26qc-wcjf',
+1012 silly audit report       title: 'Next.js HTTP request deserialization can lead to DoS when using insecure React Server Components',
+1012 silly audit report       severity: 'high',
+1012 silly audit report       vulnerable_versions: '>=13.0.0 <15.0.8',
+1012 silly audit report       cwe: [Array],
+1012 silly audit report       cvss: [Object]
+1012 silly audit report     },
+1012 silly audit report     {
+1012 silly audit report       id: 1113690,
+1012 silly audit report       url: 'https://github.com/advisories/GHSA-f82v-jwr5-mffw',
+1012 silly audit report       title: 'Authorization Bypass in Next.js Middleware',
+1012 silly audit report       severity: 'critical',
+1012 silly audit report       vulnerable_versions: '>=13.0.0 <13.5.9',
+1012 silly audit report       cwe: [Array],
+1012 silly audit report       cvss: [Object]
+1012 silly audit report     },
+1012 silly audit report     {
+1012 silly audit report       id: 1114897,
+1012 silly audit report       url: 'https://github.com/advisories/GHSA-ggv3-7p47-pfv8',
+1012 silly audit report       title: 'Next.js: HTTP request smuggling in rewrites',
+1012 silly audit report       severity: 'moderate',
+1012 silly audit report       vulnerable_versions: '>=9.5.0 <15.5.13',
+1012 silly audit report       cwe: [Array],
+1012 silly audit report       cvss: [Object]
+1012 silly audit report     },
+1012 silly audit report     {
+1012 silly audit report       id: 1114940,
+1012 silly audit report       url: 'https://github.com/advisories/GHSA-3x4c-7xq6-9pq8',
+1012 silly audit report       title: 'Next.js: Unbounded next/image disk cache growth can exhaust storage',
+1012 silly audit report       severity: 'moderate',
+1012 silly audit report       vulnerable_versions: '>=10.0.0 <15.5.14',
+1012 silly audit report       cwe: [Array],
+1012 silly audit report       cvss: [Object]
+1012 silly audit report     },
+1012 silly audit report     {
+1012 silly audit report       id: 1116376,
+1012 silly audit report       url: 'https://github.com/advisories/GHSA-q4gf-8mx6-v5v3',
+1012 silly audit report       title: 'Next.js has a Denial of Service with Server Components',
+1012 silly audit report       severity: 'high',
+1012 silly audit report       vulnerable_versions: '>=13.0.0 <15.5.15',
+1012 silly audit report       cwe: [Array],
+1012 silly audit report       cvss: [Object]
+1012 silly audit report     },
+1012 silly audit report     {
+1012 silly audit report       id: 1097295,
+1012 silly audit report       url: 'https://github.com/advisories/GHSA-fr5h-rqp8-mj6g',
+1012 silly audit report       title: 'Next.js Server-Side Request Forgery in Server Actions',
+1012 silly audit report       severity: 'high',
+1012 silly audit report       vulnerable_versions: '>=13.4.0 <14.1.1',
+1012 silly audit report       cwe: [Array],
+1012 silly audit report       cvss: [Object]
+1012 silly audit report     }
+1012 silly audit report   ]
+1012 silly audit report }
+1013 timing metavuln:packument:minimatch Completed in 1ms
+1014 timing metavuln:packument:postcss Completed in 1ms
+1015 timing metavuln:packument:next Completed in 1ms
+1016 timing metavuln:cache:get:security-advisory:minimatch:B00WbbnnDNaFGA7l9BgrTioYpRMzU4+U8SUF8cn65LwArJAK0O380QwyP/UyxPr7i9XUjX9/AADC41/edu9OrA== Completed in 3ms
+1017 timing metavuln:load:security-advisory:minimatch:1113465 Completed in 2ms
+1018 timing metavuln:cache:get:security-advisory:minimatch:tJ9Z2VGWqiQfLaVKxc9K/6Rz1g70Mpl3An4UK+K1lyHdz27vYPzhMIkC4jRGAN2wpssY+8l13Ql259B6zkaX/Q== Completed in 5ms
+1019 timing metavuln:load:security-advisory:minimatch:1113544 Completed in 1ms
+1020 timing metavuln:cache:get:security-advisory:minimatch:IBqefxF0lKwSFXzwGHp5L8khqSaPYY99x0GHtXNH4YxtdIexeL4FFPzrnnBvkhgmGDEWHo3XAgpPYGyM1jidQQ== Completed in 7ms
+1021 timing metavuln:load:security-advisory:minimatch:1113552 Completed in 1ms
+1022 timing metavuln:cache:get:security-advisory:next:5dWUAHROCW1+oljWS0+4O0fOaMyn5DZmIaRQuGVwJPiIhFol7JaIrxdwpMBvCvplj8POW9uKv6n/AcwQZvGcIA== Completed in 8ms
+1023 timing metavuln:load:security-advisory:next:1099639 Completed in 42ms
+1024 timing metavuln:cache:get:security-advisory:next:d2hMvT1neRk1OILN6KsQ2L4sjWpIe19WxzSQJivjdzJVb/hhXgpN5SXMC++Yae4yKIQkpUsP465F2rfLyKo4PA== Completed in 51ms
+1025 timing metavuln:load:security-advisory:next:1100421 Completed in 58ms
+1026 timing metavuln:cache:get:security-advisory:next:vuHRAt/BWP+uFUF464Kr/XSRYkeSqfN5BDmhcIb/NC1N1+svfuQ2l2f3I8OAbkQ/mG7ykLMzXkmvGEUPm2u2Qw== Completed in 109ms
+1027 timing metavuln:load:security-advisory:next:1117931 Completed in 67ms
+1028 timing metavuln:cache:get:security-advisory:next:rUoEDSg/6fqvHIblT80xJ+roCif9t0ybcULOGiks3wsf1vBPKa25pikYCvHw1wm9ihcJa75oIm5m+bjA0fYMqQ== Completed in 177ms
+1029 timing metavuln:load:security-advisory:next:1101439 Completed in 47ms
+1030 timing metavuln:cache:get:security-advisory:next:WrVaG6WkSvpCYPPQKNUv2SLuXz5XL9xKn9KHPtqw/Y+V4JFUbfvGu7iPZR/4d1/dHzlII2csAkP3UXbKSPpZTA== Completed in 225ms
+1031 timing metavuln:load:security-advisory:next:1105461 Completed in 41ms
+1032 timing metavuln:cache:get:security-advisory:next:kXDE+ksbJYUI4TFImWPb/49o4hwXXT1nqPUeSTV/SE/IB3qFFazOXmXgn5PPbKkz9ewVGi6qMNNgGfrNX4hqIg== Completed in 266ms
+1033 timing metavuln:load:security-advisory:next:1111391 Completed in 46ms
+1034 timing metavuln:cache:get:security-advisory:next:WQCkHVGQkg6zsfYbmLOI+zBNEYhu4v1g6kXs5vVSFeehybhiXOKxuSPsV71Q4mBoY+gct03Ww794KjXwXHvGWA== Completed in 313ms
+1035 timing metavuln:load:security-advisory:next:1107226 Completed in 77ms
+1036 timing metavuln:cache:get:security-advisory:next:VmINk4sjQ5jqxRvJ2axYcaD3FqreNBMC4jAobfjDjUAn5dOOUzgsn/LLTyEYZvi7HDGR/ppGR9Jxp8UWVvHDIw== Completed in 391ms
+1037 timing metavuln:load:security-advisory:next:1107513 Completed in 47ms
+1038 timing metavuln:cache:get:security-advisory:next:m1juSglhJQv6nr2Qd3fhaBRO3xSWDkIwePr5Y8MKgwiMDtGjVAtSoOHMXp3f9z6nPLepu8CsJK3YosBO7hEskA== Completed in 439ms
+1039 timing metavuln:load:security-advisory:next:1112182 Completed in 47ms
+1040 timing metavuln:cache:get:security-advisory:next:3YEnowU0F/efIZFkDoFxQZjNq2qcmakBCRjEbrgPcrnqNOUxoJgvhg+PrXGQZbW/4yvsmMJX4gbpxuAhPD8bvg== Completed in 486ms
+1041 timing metavuln:load:security-advisory:next:1108291 Completed in 79ms
+1042 timing metavuln:cache:get:security-advisory:next:VRq8TIz+ZjPW6hQ8T0wOUvYSO+eDdwertI1rhHbEx2+MnlsYlHSTbstvXQA6lxcqK9z1/S2wl1LkMaE/zyyBqQ== Completed in 566ms
+1043 timing metavuln:load:security-advisory:next:1118944 Completed in 59ms
+1044 timing metavuln:cache:get:security-advisory:next:DZYkKghCBsNDjTsBZNBEXyRREeg7p+okX/wID7N5vkHCP0YEApmDVowtEZM/R2oPjVif2+FMpky58BcndZaeVw== Completed in 625ms
+1045 timing metavuln:load:security-advisory:next:1118942 Completed in 67ms
+1046 timing metavuln:cache:get:security-advisory:next:yUMYj8Dn5FtiQukesvIM6nN+0pF7xT4MTvfwNyG8V2sLOtPxPIrVStVUT2pdeSKG5qq/RTa9T+LiB9o7WZhZKA== Completed in 694ms
+1047 timing metavuln:load:security-advisory:next:1118946 Completed in 54ms
+1048 timing metavuln:cache:get:security-advisory:next:1RRZLAEdZ/XleXHoq279ILkZMiKyW77ZwtE5QzPtyre4x1QWgVmP0i9dSfz4gJebeiXjCYB49g8nOIfNiSjcYQ== Completed in 749ms
+1049 timing metavuln:load:security-advisory:next:1107420 Completed in 43ms
+1050 timing metavuln:cache:get:security-advisory:next:xzdJmsYdvRh0EQkDGL0AyVFiSXnitWj2NAhYTh3IKGb+bmS+UTMQEFlAApq2S61UaSRojDWI97pB3MQWhXaqtQ== Completed in 793ms
+1051 timing metavuln:load:security-advisory:next:1118948 Completed in 65ms
+1052 timing metavuln:cache:get:security-advisory:next:+SMXIcdP7mb700j3lAUXRoUbwPUmDwsGMfkqi8EBxAInsFmBr7fDz7ceH3WCcBFoF44s9qJcAZp3YRfZSyk8qw== Completed in 859ms
+1053 timing metavuln:load:security-advisory:next:1107512 Completed in 80ms
+1054 timing metavuln:cache:get:security-advisory:next:DjRros6yRdbdMY1erdbppMnNz8Rmm2kj4blzhPIWdXeKoCHONkBZ5vVD4sP1pYEEvfI65YV96+RIqLpMSsquWw== Completed in 940ms
+1055 timing metavuln:load:security-advisory:next:1118952 Completed in 75ms
+1056 timing metavuln:cache:get:security-advisory:next:QS567o8JKcXXuwY6XgUM7iN0h1udbMICZ90PR0BPbALyE4LpXJa2pMgZmzYK7JIgCPBOcRocAGRvrI0FNRN1mw== Completed in 1016ms
+1057 timing metavuln:load:security-advisory:next:1118954 Completed in 60ms
+1058 timing metavuln:cache:get:security-advisory:next:BPqX8jSKEW35PnDy8r1SGTHQhLIic/IfjienlQq8LFwmauE7Ce5RjzIw5W/PPwSATJecla0O4h/l+qNjjzPUcQ== Completed in 1077ms
+1059 timing metavuln:load:security-advisory:next:1118962 Completed in 68ms
+1060 timing metavuln:cache:get:security-advisory:next:owasql2RGfaRn6gCrEIYc1sLXkl1GuxqJbyX4pwqCr7f/tVRvnWuaIoanwkbKZ9RBWsvTnyiF9QrYyjzAdBqCg== Completed in 1146ms
+1061 timing metavuln:load:security-advisory:next:1112653 Completed in 40ms
+1062 timing metavuln:cache:get:security-advisory:next:+mc/bzhdTQcw3uyj+rsxEKCtdlcB/8MR5PV7idgD8oQySf6ub3xNdBTVDMNyUNw//l8GH0T17BCtTxa1ILguQg== Completed in 1187ms
+1063 timing metavuln:load:security-advisory:next:1113690 Completed in 43ms
+1064 timing metavuln:cache:get:security-advisory:next:ItJZ7qy1iUzxbodxayiejQRfV5cCQvX0fnpMwXLDBxbVruEW2O3qtQbmcGQKdCKBR49CjNmJDt46lWVTov1sQA== Completed in 1231ms
+1065 timing metavuln:load:security-advisory:next:1112593 Completed in 85ms
+1066 timing metavuln:cache:get:security-advisory:next:GCi2VjQ+xIankByzHe4ZXO0Uwx2FJAEb3wwNZc/B4wp4HXVgOhv8Jd02gDZ/z3OGbsWKVMoiRfJ+NReCbZIsqA== Completed in 1317ms
+1067 timing metavuln:load:security-advisory:next:1114940 Completed in 73ms
+1068 timing metavuln:cache:get:security-advisory:next:usPEHPdWuyjsh+HI2+rwEPUzXWKe09mdbdIIFpG2O1Zd2medsdvkN5wwKHxOzkpfm2FC7E54Nx/sY33UEU3C1Q== Completed in 1391ms
+1069 timing metavuln:load:security-advisory:next:1116376 Completed in 85ms
+1070 timing metavuln:cache:get:security-advisory:next:KuoIS+OJYYdcOMvBUpM2m/4qAW2cZRXPz4dIg3E9TqUkPK1mM5snZkK64pq9phR6fTlXb04DR04ka7VXaspoFg== Completed in 1477ms
+1071 timing metavuln:load:security-advisory:next:1097295 Completed in 46ms
+1072 timing metavuln:cache:get:security-advisory:next:3TA4O3EmeHOziCX4u9l4IBFBAPxWeQGxoijidoX+ldET6YKxjUcLFRhQVFM5X6vREfhCEhSA9T7d5fKHVz2CcA== Completed in 1524ms
+1073 timing metavuln:load:security-advisory:next:1114897 Completed in 85ms
+1074 http fetch GET 200 https://registry.npmjs.org/streamsearch/-/streamsearch-1.1.0.tgz 1859ms (cache miss)
+1075 http fetch GET 200 https://registry.npmjs.org/lilconfig/-/lilconfig-2.1.0.tgz 1861ms (cache miss)
+1076 timing reifyNode:node_modules/lilconfig Completed in 1890ms
+1077 http fetch GET 200 https://registry.npmjs.org/slash/-/slash-3.0.0.tgz 1861ms (cache miss)
+1078 timing reifyNode:node_modules/slash Completed in 1889ms
+1079 http fetch GET 200 https://registry.npmjs.org/wrappy/-/wrappy-1.0.2.tgz 1861ms (cache miss)
+1080 timing reifyNode:node_modules/wrappy Completed in 1889ms
+1081 http fetch GET 200 https://registry.npmjs.org/dlv/-/dlv-1.1.3.tgz 1860ms (cache miss)
+1082 timing reifyNode:node_modules/dlv Completed in 1890ms
+1083 timing reifyNode:node_modules/streamsearch Completed in 1891ms
+1084 http fetch GET 200 https://registry.npmjs.org/watchpack/-/watchpack-2.4.0.tgz 1865ms (cache miss)
+1085 http fetch GET 200 https://registry.npmjs.org/path-type/-/path-type-4.0.0.tgz 1865ms (cache miss)
+1086 timing reifyNode:node_modules/path-type Completed in 1893ms
+1087 timing reifyNode:node_modules/watchpack Completed in 1893ms
+1088 http fetch GET 200 https://registry.npmjs.org/arg/-/arg-5.0.2.tgz 1866ms (cache miss)
+1089 timing reifyNode:node_modules/arg Completed in 1893ms
+1090 http fetch GET 200 https://registry.npmjs.org/once/-/once-1.4.0.tgz 1863ms (cache miss)
+1091 timing reifyNode:node_modules/once Completed in 1895ms
+1092 timing metavuln:cache:get:security-advisory:postcss:685RVq5xScaqegAXk2BRJrsMaZmsz1d/volUoA67iVw3AvHhUlX03u+VPRrmo8iuObcSDvuZF+fuiOnLC9L1uA== Completed in 1642ms
+1093 timing metavuln:load:security-advisory:postcss:1117015 Completed in 1ms
+1094 timing metavuln:calculate:security-advisory:postcss:1117015 Completed in 1643ms
+1095 http fetch GET 200 https://registry.npmjs.org/path-is-absolute/-/path-is-absolute-1.0.1.tgz 1873ms (cache miss)
+1096 timing reifyNode:node_modules/path-is-absolute Completed in 1904ms
+1097 http fetch GET 200 https://registry.npmjs.org/dir-glob/-/dir-glob-3.0.1.tgz 1872ms (cache miss)
+1098 timing reifyNode:node_modules/dir-glob Completed in 1904ms
+1099 timing metavuln:cache:put:security-advisory:minimatch:B00WbbnnDNaFGA7l9BgrTioYpRMzU4+U8SUF8cn65LwArJAK0O380QwyP/UyxPr7i9XUjX9/AADC41/edu9OrA== Completed in 1661ms
+1100 timing metavuln:calculate:security-advisory:minimatch:1113465 Completed in 1666ms
+1101 timing metavuln:cache:put:security-advisory:next:5dWUAHROCW1+oljWS0+4O0fOaMyn5DZmIaRQuGVwJPiIhFol7JaIrxdwpMBvCvplj8POW9uKv6n/AcwQZvGcIA== Completed in 1617ms
+1102 timing metavuln:calculate:security-advisory:next:1099639 Completed in 1667ms
+1103 timing metavuln:cache:put:security-advisory:minimatch:tJ9Z2VGWqiQfLaVKxc9K/6Rz1g70Mpl3An4UK+K1lyHdz27vYPzhMIkC4jRGAN2wpssY+8l13Ql259B6zkaX/Q== Completed in 1660ms
+1104 timing metavuln:calculate:security-advisory:minimatch:1113544 Completed in 1667ms
+1105 timing metavuln:cache:put:security-advisory:next:rUoEDSg/6fqvHIblT80xJ+roCif9t0ybcULOGiks3wsf1vBPKa25pikYCvHw1wm9ihcJa75oIm5m+bjA0fYMqQ== Completed in 1443ms
+1106 timing metavuln:calculate:security-advisory:next:1101439 Completed in 1667ms
+1107 timing metavuln:cache:put:security-advisory:next:WQCkHVGQkg6zsfYbmLOI+zBNEYhu4v1g6kXs5vVSFeehybhiXOKxuSPsV71Q4mBoY+gct03Ww794KjXwXHvGWA== Completed in 1276ms
+1108 timing metavuln:calculate:security-advisory:next:1107226 Completed in 1666ms
+1109 timing metavuln:cache:put:security-advisory:next:VmINk4sjQ5jqxRvJ2axYcaD3FqreNBMC4jAobfjDjUAn5dOOUzgsn/LLTyEYZvi7HDGR/ppGR9Jxp8UWVvHDIw== Completed in 1228ms
+1110 timing metavuln:calculate:security-advisory:next:1107513 Completed in 1666ms
+1111 timing metavuln:cache:put:security-advisory:next:vuHRAt/BWP+uFUF464Kr/XSRYkeSqfN5BDmhcIb/NC1N1+svfuQ2l2f3I8OAbkQ/mG7ykLMzXkmvGEUPm2u2Qw== Completed in 1491ms
+1112 timing metavuln:calculate:security-advisory:next:1117931 Completed in 1667ms
+1113 timing metavuln:cache:put:security-advisory:next:m1juSglhJQv6nr2Qd3fhaBRO3xSWDkIwePr5Y8MKgwiMDtGjVAtSoOHMXp3f9z6nPLepu8CsJK3YosBO7hEskA== Completed in 1180ms
+1114 timing metavuln:calculate:security-advisory:next:1112182 Completed in 1666ms
+1115 timing metavuln:cache:put:security-advisory:next:DZYkKghCBsNDjTsBZNBEXyRREeg7p+okX/wID7N5vkHCP0YEApmDVowtEZM/R2oPjVif2+FMpky58BcndZaeVw== Completed in 972ms
+1116 timing metavuln:calculate:security-advisory:next:1118942 Completed in 1666ms
+1117 timing metavuln:cache:put:security-advisory:next:DjRros6yRdbdMY1erdbppMnNz8Rmm2kj4blzhPIWdXeKoCHONkBZ5vVD4sP1pYEEvfI65YV96+RIqLpMSsquWw== Completed in 651ms
+1118 timing metavuln:calculate:security-advisory:next:1118952 Completed in 1666ms
+1119 timing metavuln:cache:put:security-advisory:next:VRq8TIz+ZjPW6hQ8T0wOUvYSO+eDdwertI1rhHbEx2+MnlsYlHSTbstvXQA6lxcqK9z1/S2wl1LkMaE/zyyBqQ== Completed in 1041ms
+1120 timing metavuln:calculate:security-advisory:next:1118944 Completed in 1667ms
+1121 timing metavuln:cache:put:security-advisory:next:ItJZ7qy1iUzxbodxayiejQRfV5cCQvX0fnpMwXLDBxbVruEW2O3qtQbmcGQKdCKBR49CjNmJDt46lWVTov1sQA== Completed in 351ms
+1122 timing metavuln:calculate:security-advisory:next:1112593 Completed in 1667ms
+1123 timing metavuln:cache:put:security-advisory:next:yUMYj8Dn5FtiQukesvIM6nN+0pF7xT4MTvfwNyG8V2sLOtPxPIrVStVUT2pdeSKG5qq/RTa9T+LiB9o7WZhZKA== Completed in 919ms
+1124 timing metavuln:calculate:security-advisory:next:1118946 Completed in 1667ms
+1125 timing metavuln:cache:put:security-advisory:next:+mc/bzhdTQcw3uyj+rsxEKCtdlcB/8MR5PV7idgD8oQySf6ub3xNdBTVDMNyUNw//l8GH0T17BCtTxa1ILguQg== Completed in 437ms
+1126 timing metavuln:calculate:security-advisory:next:1113690 Completed in 1667ms
+1127 timing metavuln:cache:put:security-advisory:next:KuoIS+OJYYdcOMvBUpM2m/4qAW2cZRXPz4dIg3E9TqUkPK1mM5snZkK64pq9phR6fTlXb04DR04ka7VXaspoFg== Completed in 144ms
+1128 timing metavuln:calculate:security-advisory:next:1097295 Completed in 1667ms
+1129 timing metavuln:cache:put:security-advisory:next:GCi2VjQ+xIankByzHe4ZXO0Uwx2FJAEb3wwNZc/B4wp4HXVgOhv8Jd02gDZ/z3OGbsWKVMoiRfJ+NReCbZIsqA== Completed in 277ms
+1130 timing metavuln:calculate:security-advisory:next:1114940 Completed in 1667ms
+1131 timing metavuln:cache:put:security-advisory:next:d2hMvT1neRk1OILN6KsQ2L4sjWpIe19WxzSQJivjdzJVb/hhXgpN5SXMC++Yae4yKIQkpUsP465F2rfLyKo4PA== Completed in 1559ms
+1132 timing metavuln:calculate:security-advisory:next:1100421 Completed in 1668ms
+1133 timing metavuln:cache:put:security-advisory:next:QS567o8JKcXXuwY6XgUM7iN0h1udbMICZ90PR0BPbALyE4LpXJa2pMgZmzYK7JIgCPBOcRocAGRvrI0FNRN1mw== Completed in 591ms
+1134 timing metavuln:calculate:security-advisory:next:1118954 Completed in 1667ms
+1135 timing metavuln:cache:put:security-advisory:next:3YEnowU0F/efIZFkDoFxQZjNq2qcmakBCRjEbrgPcrnqNOUxoJgvhg+PrXGQZbW/4yvsmMJX4gbpxuAhPD8bvg== Completed in 1102ms
+1136 timing metavuln:calculate:security-advisory:next:1108291 Completed in 1667ms
+1137 timing metavuln:cache:put:security-advisory:next:usPEHPdWuyjsh+HI2+rwEPUzXWKe09mdbdIIFpG2O1Zd2medsdvkN5wwKHxOzkpfm2FC7E54Nx/sY33UEU3C1Q== Completed in 191ms
+1138 timing metavuln:calculate:security-advisory:next:1116376 Completed in 1667ms
+1139 timing metavuln:cache:put:security-advisory:next:owasql2RGfaRn6gCrEIYc1sLXkl1GuxqJbyX4pwqCr7f/tVRvnWuaIoanwkbKZ9RBWsvTnyiF9QrYyjzAdBqCg== Completed in 481ms
+1140 timing metavuln:calculate:security-advisory:next:1112653 Completed in 1667ms
+1141 timing metavuln:cache:put:security-advisory:next:kXDE+ksbJYUI4TFImWPb/49o4hwXXT1nqPUeSTV/SE/IB3qFFazOXmXgn5PPbKkz9ewVGi6qMNNgGfrNX4hqIg== Completed in 1355ms
+1142 timing metavuln:calculate:security-advisory:next:1111391 Completed in 1668ms
+1143 timing metavuln:cache:put:security-advisory:next:xzdJmsYdvRh0EQkDGL0AyVFiSXnitWj2NAhYTh3IKGb+bmS+UTMQEFlAApq2S61UaSRojDWI97pB3MQWhXaqtQ== Completed in 809ms
+1144 timing metavuln:calculate:security-advisory:next:1118948 Completed in 1667ms
+1145 timing metavuln:cache:put:security-advisory:next:3TA4O3EmeHOziCX4u9l4IBFBAPxWeQGxoijidoX+ldET6YKxjUcLFRhQVFM5X6vREfhCEhSA9T7d5fKHVz2CcA== Completed in 58ms
+1146 timing metavuln:calculate:security-advisory:next:1114897 Completed in 1667ms
+1147 timing metavuln:cache:put:security-advisory:next:BPqX8jSKEW35PnDy8r1SGTHQhLIic/IfjienlQq8LFwmauE7Ce5RjzIw5W/PPwSATJecla0O4h/l+qNjjzPUcQ== Completed in 522ms
+1148 timing metavuln:calculate:security-advisory:next:1118962 Completed in 1667ms
+1149 timing metavuln:cache:put:security-advisory:minimatch:IBqefxF0lKwSFXzwGHp5L8khqSaPYY99x0GHtXNH4YxtdIexeL4FFPzrnnBvkhgmGDEWHo3XAgpPYGyM1jidQQ== Completed in 1660ms
+1150 timing metavuln:calculate:security-advisory:minimatch:1113552 Completed in 1668ms
+1151 timing metavuln:cache:put:security-advisory:next:WrVaG6WkSvpCYPPQKNUv2SLuXz5XL9xKn9KHPtqw/Y+V4JFUbfvGu7iPZR/4d1/dHzlII2csAkP3UXbKSPpZTA== Completed in 1402ms
+1152 timing metavuln:calculate:security-advisory:next:1105461 Completed in 1668ms
+1153 timing metavuln:cache:put:security-advisory:next:1RRZLAEdZ/XleXHoq279ILkZMiKyW77ZwtE5QzPtyre4x1QWgVmP0i9dSfz4gJebeiXjCYB49g8nOIfNiSjcYQ== Completed in 874ms
+1154 timing metavuln:calculate:security-advisory:next:1107420 Completed in 1667ms
+1155 http fetch GET 200 https://registry.npmjs.org/inherits/-/inherits-2.0.4.tgz 1890ms (cache miss)
+1156 timing reifyNode:node_modules/inherits Completed in 1922ms
+1157 http fetch GET 200 https://registry.npmjs.org/inflight/-/inflight-1.0.6.tgz 1890ms (cache miss)
+1158 warn deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.
+1159 timing reifyNode:node_modules/inflight Completed in 1923ms
+1160 http fetch GET 200 https://registry.npmjs.org/array-union/-/array-union-2.1.0.tgz 1891ms (cache miss)
+1161 timing reifyNode:node_modules/array-union Completed in 1923ms
+1162 http fetch GET 200 https://registry.npmjs.org/strip-ansi/-/strip-ansi-6.0.1.tgz 1888ms (cache miss)
+1163 timing reifyNode:node_modules/strip-ansi Completed in 1923ms
+1164 http fetch GET 200 https://registry.npmjs.org/globby/-/globby-11.1.0.tgz 1890ms (cache miss)
+1165 timing reifyNode:node_modules/globby Completed in 1924ms
+1166 http fetch GET 200 https://registry.npmjs.org/is-path-inside/-/is-path-inside-3.0.3.tgz 1890ms (cache miss)
+1167 timing reifyNode:node_modules/is-path-inside Completed in 1924ms
+1168 http fetch GET 200 https://registry.npmjs.org/fs.realpath/-/fs.realpath-1.0.0.tgz 1894ms (cache miss)
+1169 timing reifyNode:node_modules/fs.realpath Completed in 1926ms
+1170 http fetch GET 200 https://registry.npmjs.org/rimraf/-/rimraf-3.0.2.tgz 1893ms (cache miss)
+1171 warn deprecated rimraf@3.0.2: Rimraf versions prior to v4 are no longer supported
+1172 timing reifyNode:node_modules/rimraf Completed in 1926ms
+1173 http fetch GET 200 https://registry.npmjs.org/glob/-/glob-7.1.7.tgz 1895ms (cache miss)
+1174 warn deprecated glob@7.1.7: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+1175 timing reifyNode:node_modules/glob Completed in 1929ms
+1176 timing metavuln:cache:put:security-advisory:next:+SMXIcdP7mb700j3lAUXRoUbwPUmDwsGMfkqi8EBxAInsFmBr7fDz7ceH3WCcBFoF44s9qJcAZp3YRfZSyk8qw== Completed in 735ms
+1177 timing metavuln:calculate:security-advisory:next:1107512 Completed in 1674ms
+1178 timing metavuln:packument:@typescript-eslint/typescript-estree Completed in 1ms
+1179 timing metavuln:cache:get:security-advisory:@typescript-eslint/typescript-estree:Nhz0xCqWvb+VTRICJQC30ctuIxO4zAgpLCHbzLpRCtzo4N+xQCBfztfMr8ZGv8tb05mMcK6mvwg0cRuca1jQ8Q== Completed in 3ms
+1180 timing metavuln:load:security-advisory:@typescript-eslint/typescript-estree:B00WbbnnDNaFGA7l9BgrTioYpRMzU4+U8SUF8cn65LwArJAK0O380QwyP/UyxPr7i9XUjX9/AADC41/edu9OrA== Completed in 68ms
+1181 http fetch GET 200 https://registry.npmjs.org/text-table/-/text-table-0.2.0.tgz 1968ms (cache miss)
+1182 timing reifyNode:node_modules/text-table Completed in 2015ms
+1183 http fetch GET 200 https://registry.npmjs.org/@humanwhocodes/object-schema/-/object-schema-2.0.3.tgz 1982ms (cache miss)
+1184 warn deprecated @humanwhocodes/object-schema@2.0.3: Use @eslint/object-schema instead
+1185 timing reifyNode:node_modules/@humanwhocodes/object-schema Completed in 2015ms
+1186 http fetch GET 200 https://registry.npmjs.org/postcss-value-parser/-/postcss-value-parser-4.2.0.tgz 1986ms (cache miss)
+1187 http fetch GET 200 https://registry.npmjs.org/@humanwhocodes/config-array/-/config-array-0.11.14.tgz 1986ms (cache miss)
+1188 warn deprecated @humanwhocodes/config-array@0.11.14: Use @eslint/config-array instead
+1189 timing reifyNode:node_modules/@humanwhocodes/config-array Completed in 2021ms
+1190 timing reifyNode:node_modules/postcss-value-parser Completed in 2022ms
+1191 http fetch GET 200 https://registry.npmjs.org/@ungap/structured-clone/-/structured-clone-1.3.1.tgz 1988ms (cache miss)
+1192 timing reifyNode:node_modules/@ungap/structured-clone Completed in 2022ms
+1193 http fetch GET 200 https://registry.npmjs.org/normalize-range/-/normalize-range-0.1.2.tgz 1989ms (cache miss)
+1194 timing reifyNode:node_modules/normalize-range Completed in 2024ms
+1195 http fetch GET 200 https://registry.npmjs.org/busboy/-/busboy-1.6.0.tgz 2004ms (cache miss)
+1196 timing metavuln:cache:put:security-advisory:@typescript-eslint/typescript-estree:Nhz0xCqWvb+VTRICJQC30ctuIxO4zAgpLCHbzLpRCtzo4N+xQCBfztfMr8ZGv8tb05mMcK6mvwg0cRuca1jQ8Q== Completed in 39ms
+1197 timing metavuln:calculate:security-advisory:@typescript-eslint/typescript-estree:B00WbbnnDNaFGA7l9BgrTioYpRMzU4+U8SUF8cn65LwArJAK0O380QwyP/UyxPr7i9XUjX9/AADC41/edu9OrA== Completed in 110ms
+1198 timing metavuln:packument:autoprefixer Completed in 1ms
+1199 timing metavuln:packument:tailwindcss Completed in 1ms
+1200 timing metavuln:packument:postcss-import Completed in 1ms
+1201 timing metavuln:packument:postcss-js Completed in 1ms
+1202 timing metavuln:packument:postcss-load-config Completed in 0ms
+1203 timing metavuln:packument:postcss-nested Completed in 0ms
+1204 http fetch GET 200 https://registry.npmjs.org/@types/scheduler/-/scheduler-0.26.0.tgz 2007ms (cache miss)
+1205 timing reifyNode:node_modules/@types/scheduler Completed in 2042ms
+1206 timing reifyNode:node_modules/busboy Completed in 2043ms
+1207 timing metavuln:cache:get:security-advisory:autoprefixer:yT3RLRzpqVXHvXa6BkK43fAGS4IGkeecW1BJDZRyYWr3Wl0dDxpVreu5/UOQDMGuiJeMQHp2FkAc48F7ccX2OA== Completed in 3ms
+1208 timing metavuln:load:security-advisory:autoprefixer:685RVq5xScaqegAXk2BRJrsMaZmsz1d/volUoA67iVw3AvHhUlX03u+VPRrmo8iuObcSDvuZF+fuiOnLC9L1uA== Completed in 19ms
+1209 timing metavuln:cache:get:security-advisory:tailwindcss:Wm007sCVWjkA04OBm6ZCSCsJkdGQY5RAH4XpfgL2p7xK66fUCbotwkcxJYpDlyc4fFY46o8Kz8jfv4HeADWOJQ== Completed in 22ms
+1210 timing metavuln:load:security-advisory:tailwindcss:685RVq5xScaqegAXk2BRJrsMaZmsz1d/volUoA67iVw3AvHhUlX03u+VPRrmo8iuObcSDvuZF+fuiOnLC9L1uA== Completed in 84ms
+1211 timing metavuln:cache:get:security-advisory:postcss-import:VwOtlh0IEief3sJNT7YB6dWCFbrUSx8kyCkkQBGvgztZjufcSWUmNUdFxNrSSuBepUEeidxUn3nRzgJLMEjQGw== Completed in 106ms
+1212 timing metavuln:load:security-advisory:postcss-import:685RVq5xScaqegAXk2BRJrsMaZmsz1d/volUoA67iVw3AvHhUlX03u+VPRrmo8iuObcSDvuZF+fuiOnLC9L1uA== Completed in 2ms
+1213 timing metavuln:cache:get:security-advisory:postcss-js:7Dfa3WF0PqZkbUhxoAQjJlkgZdLuLp+fhJ3URm30MQcXmsnM0xU7R5N+3bgIodfXBSgD0HfwyzJ32xZgkHlaLw== Completed in 108ms
+1214 timing metavuln:load:security-advisory:postcss-js:685RVq5xScaqegAXk2BRJrsMaZmsz1d/volUoA67iVw3AvHhUlX03u+VPRrmo8iuObcSDvuZF+fuiOnLC9L1uA== Completed in 2ms
+1215 timing metavuln:cache:get:security-advisory:postcss-nested:mCcKA8XFfvT6w6bGl6a7/k6RImZZVDi8KAjU+A8cPCNXq2a3dx9LcOsomm9MDeI53yVFAiyp53jHXE2ps3qhVQ== Completed in 109ms
+1216 timing metavuln:load:security-advisory:postcss-nested:685RVq5xScaqegAXk2BRJrsMaZmsz1d/volUoA67iVw3AvHhUlX03u+VPRrmo8iuObcSDvuZF+fuiOnLC9L1uA== Completed in 3ms
+1217 http fetch GET 200 https://registry.npmjs.org/@types/prop-types/-/prop-types-15.7.15.tgz 2114ms (cache miss)
+1218 timing reifyNode:node_modules/@types/prop-types Completed in 2154ms
+1219 timing metavuln:cache:get:security-advisory:postcss-load-config:FhXdA0fR1IrxHaZK3QtL/wev11dqh32g/R01sTwLFp0C+REMgRE0t1cm510C+M6iUo9KWFktfyTpp4X4qqA4og== Completed in 113ms
+1220 timing metavuln:load:security-advisory:postcss-load-config:685RVq5xScaqegAXk2BRJrsMaZmsz1d/volUoA67iVw3AvHhUlX03u+VPRrmo8iuObcSDvuZF+fuiOnLC9L1uA== Completed in 0ms
+1221 http fetch GET 200 https://registry.npmjs.org/fraction.js/-/fraction.js-4.3.7.tgz 2129ms (cache miss)
+1222 timing reifyNode:node_modules/fraction.js Completed in 2171ms
+1223 timing metavuln:cache:get:security-advisory:next:++TMQRwRMuAg5JaA57A8kadT8SbeBIqrzl+otPGsE46Z5PGnGvwSbtrHMqHSzpH6UEwsYqk9mYjoPnnsNBcW7Q== Completed in 134ms
+1224 timing metavuln:load:security-advisory:next:685RVq5xScaqegAXk2BRJrsMaZmsz1d/volUoA67iVw3AvHhUlX03u+VPRrmo8iuObcSDvuZF+fuiOnLC9L1uA== Completed in 30ms
+1225 timing metavuln:calculate:security-advisory:next:685RVq5xScaqegAXk2BRJrsMaZmsz1d/volUoA67iVw3AvHhUlX03u+VPRrmo8iuObcSDvuZF+fuiOnLC9L1uA== Completed in 167ms
+1226 http fetch GET 200 https://registry.npmjs.org/scheduler/-/scheduler-0.23.2.tgz 2178ms (cache miss)
+1227 timing metavuln:cache:put:security-advisory:autoprefixer:yT3RLRzpqVXHvXa6BkK43fAGS4IGkeecW1BJDZRyYWr3Wl0dDxpVreu5/UOQDMGuiJeMQHp2FkAc48F7ccX2OA== Completed in 159ms
+1228 timing metavuln:calculate:security-advisory:autoprefixer:685RVq5xScaqegAXk2BRJrsMaZmsz1d/volUoA67iVw3AvHhUlX03u+VPRrmo8iuObcSDvuZF+fuiOnLC9L1uA== Completed in 181ms
+1229 timing metavuln:cache:put:security-advisory:postcss-nested:mCcKA8XFfvT6w6bGl6a7/k6RImZZVDi8KAjU+A8cPCNXq2a3dx9LcOsomm9MDeI53yVFAiyp53jHXE2ps3qhVQ== Completed in 68ms
+1230 timing metavuln:calculate:security-advisory:postcss-nested:685RVq5xScaqegAXk2BRJrsMaZmsz1d/volUoA67iVw3AvHhUlX03u+VPRrmo8iuObcSDvuZF+fuiOnLC9L1uA== Completed in 180ms
+1231 timing metavuln:cache:put:security-advisory:postcss-js:7Dfa3WF0PqZkbUhxoAQjJlkgZdLuLp+fhJ3URm30MQcXmsnM0xU7R5N+3bgIodfXBSgD0HfwyzJ32xZgkHlaLw== Completed in 71ms
+1232 timing metavuln:calculate:security-advisory:postcss-js:685RVq5xScaqegAXk2BRJrsMaZmsz1d/volUoA67iVw3AvHhUlX03u+VPRrmo8iuObcSDvuZF+fuiOnLC9L1uA== Completed in 181ms
+1233 timing metavuln:cache:put:security-advisory:postcss-import:VwOtlh0IEief3sJNT7YB6dWCFbrUSx8kyCkkQBGvgztZjufcSWUmNUdFxNrSSuBepUEeidxUn3nRzgJLMEjQGw== Completed in 73ms
+1234 timing metavuln:calculate:security-advisory:postcss-import:685RVq5xScaqegAXk2BRJrsMaZmsz1d/volUoA67iVw3AvHhUlX03u+VPRrmo8iuObcSDvuZF+fuiOnLC9L1uA== Completed in 181ms
+1235 http fetch GET 200 https://registry.npmjs.org/@typescript-eslint/parser/-/parser-6.21.0.tgz 2179ms (cache miss)
+1236 http fetch GET 200 https://registry.npmjs.org/file-entry-cache/-/file-entry-cache-6.0.1.tgz 2180ms (cache miss)
+1237 timing reifyNode:node_modules/file-entry-cache Completed in 2221ms
+1238 timing metavuln:cache:put:security-advisory:tailwindcss:Wm007sCVWjkA04OBm6ZCSCsJkdGQY5RAH4XpfgL2p7xK66fUCbotwkcxJYpDlyc4fFY46o8Kz8jfv4HeADWOJQ== Completed in 76ms
+1239 timing metavuln:calculate:security-advisory:tailwindcss:685RVq5xScaqegAXk2BRJrsMaZmsz1d/volUoA67iVw3AvHhUlX03u+VPRrmo8iuObcSDvuZF+fuiOnLC9L1uA== Completed in 182ms
+1240 timing metavuln:cache:put:security-advisory:postcss-load-config:FhXdA0fR1IrxHaZK3QtL/wev11dqh32g/R01sTwLFp0C+REMgRE0t1cm510C+M6iUo9KWFktfyTpp4X4qqA4og== Completed in 69ms
+1241 timing metavuln:calculate:security-advisory:postcss-load-config:685RVq5xScaqegAXk2BRJrsMaZmsz1d/volUoA67iVw3AvHhUlX03u+VPRrmo8iuObcSDvuZF+fuiOnLC9L1uA== Completed in 182ms
+1242 timing metavuln:packument:@typescript-eslint/parser Completed in 0ms
+1243 timing reifyNode:node_modules/scheduler Completed in 2235ms
+1244 timing metavuln:cache:get:security-advisory:@typescript-eslint/parser:l8FoURi1vPdjcWzIpL7CN/UvdeIYUSGuS8fsFkUqBAqKUTagbcgg6Xz8Rre3gn17pM8SPgOMx8cT+hS24/U4Lg== Completed in 1ms
+1245 timing metavuln:load:security-advisory:@typescript-eslint/parser:Nhz0xCqWvb+VTRICJQC30ctuIxO4zAgpLCHbzLpRCtzo4N+xQCBfztfMr8ZGv8tb05mMcK6mvwg0cRuca1jQ8Q== Completed in 7156ms
+1246 http fetch GET 200 https://registry.npmjs.org/globals/-/globals-13.24.0.tgz 9357ms (cache miss)
+1247 timing reifyNode:node_modules/globals Completed in 9398ms
+1248 http fetch GET 200 https://registry.npmjs.org/flat-cache/-/flat-cache-3.2.0.tgz 9358ms (cache miss)
+1249 timing reifyNode:node_modules/flat-cache Completed in 9398ms
+1250 timing reifyNode:node_modules/@typescript-eslint/parser Completed in 9426ms
+1251 http fetch GET 200 https://registry.npmjs.org/type-fest/-/type-fest-0.20.2.tgz 9395ms (cache miss)
+1252 http fetch GET 200 https://registry.npmjs.org/eslint-plugin-react-hooks/-/eslint-plugin-react-hooks-5.0.0-canary-7118f5dd7-20230705.tgz 9386ms (cache miss)
+1253 timing reifyNode:node_modules/type-fest Completed in 9443ms
+1254 timing reifyNode:node_modules/eslint-plugin-react-hooks Completed in 9443ms
+1255 http fetch GET 200 https://registry.npmjs.org/undici-types/-/undici-types-5.26.5.tgz 9409ms (cache miss)
+1256 timing reifyNode:node_modules/undici-types Completed in 9457ms
+1257 http fetch GET 200 https://registry.npmjs.org/ts-api-utils/-/ts-api-utils-1.4.3.tgz 9448ms (cache miss)
+1258 timing reifyNode:node_modules/ts-api-utils Completed in 9485ms
+1259 timing metavuln:cache:put:security-advisory:@typescript-eslint/parser:l8FoURi1vPdjcWzIpL7CN/UvdeIYUSGuS8fsFkUqBAqKUTagbcgg6Xz8Rre3gn17pM8SPgOMx8cT+hS24/U4Lg== Completed in 105ms
+1260 timing metavuln:calculate:security-advisory:@typescript-eslint/parser:Nhz0xCqWvb+VTRICJQC30ctuIxO4zAgpLCHbzLpRCtzo4N+xQCBfztfMr8ZGv8tb05mMcK6mvwg0cRuca1jQ8Q== Completed in 7264ms
+1261 timing metavuln:packument:eslint-config-next Completed in 0ms
+1262 timing metavuln:cache:get:security-advisory:eslint-config-next:9WmOIvxMSJamhcuzDdwuNGjqAh6iAfYgQLA962knzBQgL5BpJFw0E7LB3nMHBtEgFpMm3sj9h8iGcqFAZsEoGg== Completed in 3ms
+1263 timing metavuln:load:security-advisory:eslint-config-next:l8FoURi1vPdjcWzIpL7CN/UvdeIYUSGuS8fsFkUqBAqKUTagbcgg6Xz8Rre3gn17pM8SPgOMx8cT+hS24/U4Lg== Completed in 68ms
+1264 http fetch GET 200 https://registry.npmjs.org/@eslint/js/-/js-8.56.0.tgz 9526ms (cache miss)
+1265 timing reifyNode:node_modules/@eslint/js Completed in 9570ms
+1266 http fetch GET 200 https://registry.npmjs.org/@next/env/-/env-13.5.6.tgz 9528ms (cache miss)
+1267 timing reifyNode:node_modules/@next/env Completed in 9572ms
+1268 http fetch GET 200 https://registry.npmjs.org/eslint-scope/-/eslint-scope-7.2.2.tgz 9532ms (cache miss)
+1269 timing reifyNode:node_modules/eslint-scope Completed in 9573ms
+1270 http fetch GET 200 https://registry.npmjs.org/react/-/react-18.2.0.tgz 9547ms (cache miss)
+1271 timing reifyNode:node_modules/react Completed in 9587ms
+1272 http fetch GET 200 https://registry.npmjs.org/postcss-load-config/-/postcss-load-config-4.0.2.tgz 9550ms (cache miss)
+1273 timing reifyNode:node_modules/tailwindcss/node_modules/postcss-load-config Completed in 9598ms
+1274 http fetch GET 200 https://registry.npmjs.org/lilconfig/-/lilconfig-3.1.3.tgz 9552ms (cache miss)
+1275 timing reifyNode:node_modules/tailwindcss/node_modules/postcss-load-config/node_modules/lilconfig Completed in 9599ms
+1276 http fetch GET 200 https://registry.npmjs.org/eslint-config-next/-/eslint-config-next-13.5.6.tgz 9555ms (cache miss)
+1277 timing reifyNode:node_modules/eslint-config-next Completed in 9600ms
+1278 http fetch GET 200 https://registry.npmjs.org/@typescript-eslint/types/-/types-6.21.0.tgz 9560ms (cache miss)
+1279 timing reifyNode:node_modules/@typescript-eslint/types Completed in 9603ms
+1280 http fetch GET 200 https://registry.npmjs.org/espree/-/espree-9.6.1.tgz 9565ms (cache miss)
+1281 timing reifyNode:node_modules/espree Completed in 9609ms
+1282 timing metavuln:cache:put:security-advisory:eslint-config-next:9WmOIvxMSJamhcuzDdwuNGjqAh6iAfYgQLA962knzBQgL5BpJFw0E7LB3nMHBtEgFpMm3sj9h8iGcqFAZsEoGg== Completed in 43ms
+1283 timing metavuln:calculate:security-advisory:eslint-config-next:l8FoURi1vPdjcWzIpL7CN/UvdeIYUSGuS8fsFkUqBAqKUTagbcgg6Xz8Rre3gn17pM8SPgOMx8cT+hS24/U4Lg== Completed in 114ms
+1284 timing auditReport:init Completed in 9359ms
+1285 timing reify:audit Completed in 9618ms
+1286 http fetch GET 200 https://registry.npmjs.org/@typescript-eslint/visitor-keys/-/visitor-keys-6.21.0.tgz 9567ms (cache miss)
+1287 http fetch GET 200 https://registry.npmjs.org/doctrine/-/doctrine-3.0.0.tgz 9565ms (cache miss)
+1288 http fetch GET 200 https://registry.npmjs.org/brace-expansion/-/brace-expansion-2.1.1.tgz 9560ms (cache miss)
+1289 timing reifyNode:node_modules/@typescript-eslint/typescript-estree/node_modules/brace-expansion Completed in 9616ms
+1290 http fetch GET 200 https://registry.npmjs.org/yaml/-/yaml-2.9.0.tgz 9599ms (cache miss)
+1291 timing reifyNode:node_modules/eslint/node_modules/doctrine Completed in 9618ms
+1292 timing reifyNode:node_modules/@typescript-eslint/visitor-keys Completed in 9619ms
+1293 timing reifyNode:node_modules/yaml Completed in 9623ms
+1294 http fetch GET 200 https://registry.npmjs.org/graphemer/-/graphemer-1.4.0.tgz 9591ms (cache miss)
+1295 timing reifyNode:node_modules/graphemer Completed in 9633ms
+1296 http fetch GET 200 https://registry.npmjs.org/@types/react/-/react-18.2.58.tgz 9606ms (cache miss)
+1297 timing reifyNode:node_modules/@types/react Completed in 9653ms
+1298 http fetch GET 200 https://registry.npmjs.org/@next/eslint-plugin-next/-/eslint-plugin-next-13.5.6.tgz 9615ms (cache miss)
+1299 timing reifyNode:node_modules/@next/eslint-plugin-next Completed in 9666ms
+1300 http fetch GET 200 https://registry.npmjs.org/fast-glob/-/fast-glob-3.3.3.tgz 9629ms (cache miss)
+1301 http fetch GET 200 https://registry.npmjs.org/postcss/-/postcss-8.4.35.tgz 9632ms (cache miss)
+1302 http fetch GET 200 https://registry.npmjs.org/styled-jsx/-/styled-jsx-5.1.1.tgz 9633ms (cache miss)
+1303 timing reifyNode:node_modules/fast-glob Completed in 9675ms
+1304 http fetch GET 200 https://registry.npmjs.org/@types/react-dom/-/react-dom-18.2.19.tgz 9631ms (cache miss)
+1305 timing reifyNode:node_modules/postcss Completed in 9678ms
+1306 timing reifyNode:node_modules/styled-jsx Completed in 9679ms
+1307 timing reifyNode:node_modules/@types/react-dom Completed in 9678ms
+1308 http fetch GET 200 https://registry.npmjs.org/autoprefixer/-/autoprefixer-10.4.18.tgz 9645ms (cache miss)
+1309 timing reifyNode:node_modules/autoprefixer Completed in 9690ms
+1310 http fetch GET 200 https://registry.npmjs.org/@eslint/eslintrc/-/eslintrc-2.1.4.tgz 9678ms (cache miss)
+1311 timing reifyNode:node_modules/@eslint/eslintrc Completed in 9724ms
+1312 http fetch GET 200 https://registry.npmjs.org/minimatch/-/minimatch-9.0.3.tgz 9694ms (cache miss)
+1313 timing reifyNode:node_modules/@typescript-eslint/typescript-estree/node_modules/minimatch Completed in 9753ms
+1314 http fetch GET 200 https://registry.npmjs.org/@rushstack/eslint-patch/-/eslint-patch-1.16.1.tgz 9769ms (cache miss)
+1315 timing reifyNode:node_modules/@rushstack/eslint-patch Completed in 9805ms
+1316 http fetch GET 200 https://registry.npmjs.org/jiti/-/jiti-1.21.7.tgz 9774ms (cache miss)
+1317 timing reifyNode:node_modules/tailwindcss/node_modules/jiti Completed in 9829ms
+1318 http fetch GET 200 https://registry.npmjs.org/@typescript-eslint/typescript-estree/-/typescript-estree-6.21.0.tgz 9801ms (cache miss)
+1319 timing reifyNode:node_modules/@typescript-eslint/typescript-estree Completed in 9845ms
+1320 http fetch GET 200 https://registry.npmjs.org/resolve/-/resolve-1.22.12.tgz 9834ms (cache miss)
+1321 timing reifyNode:node_modules/postcss-import/node_modules/resolve Completed in 9884ms
+1322 http fetch GET 200 https://registry.npmjs.org/resolve/-/resolve-1.22.12.tgz 9834ms (cache miss)
+1323 timing reifyNode:node_modules/tailwindcss/node_modules/resolve Completed in 9894ms
+1324 http fetch GET 200 https://registry.npmjs.org/sucrase/-/sucrase-3.35.1.tgz 9877ms (cache miss)
+1325 timing reifyNode:node_modules/sucrase Completed in 9902ms
+1326 http fetch GET 200 https://registry.npmjs.org/@types/node/-/node-20.11.20.tgz 9958ms (cache miss)
+1327 timing reifyNode:node_modules/@types/node Completed in 10002ms
+1328 http fetch GET 200 https://registry.npmjs.org/@typescript-eslint/scope-manager/-/scope-manager-6.21.0.tgz 10028ms (cache miss)
+1329 timing reifyNode:node_modules/@typescript-eslint/scope-manager Completed in 10073ms
+1330 http fetch GET 200 https://registry.npmjs.org/@swc/helpers/-/helpers-0.5.2.tgz 10100ms (cache miss)
+1331 timing reifyNode:node_modules/@swc/helpers Completed in 10146ms
+1332 http fetch GET 200 https://registry.npmjs.org/tailwindcss/-/tailwindcss-3.4.1.tgz 10115ms (cache miss)
+1333 timing reifyNode:node_modules/tailwindcss Completed in 10152ms
+1334 http fetch GET 200 https://registry.npmjs.org/eslint/-/eslint-8.56.0.tgz 10116ms (cache miss)
+1335 warn deprecated eslint@8.56.0: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+1336 timing reifyNode:node_modules/eslint Completed in 10158ms
+1337 http fetch GET 200 https://registry.npmjs.org/react-dom/-/react-dom-18.2.0.tgz 10174ms (cache miss)
+1338 timing reifyNode:node_modules/react-dom Completed in 10214ms
+1339 http fetch GET 200 https://registry.npmjs.org/typescript/-/typescript-5.3.3.tgz 10337ms (cache miss)
+1340 timing reifyNode:node_modules/typescript Completed in 10373ms
+1341 http fetch GET 200 https://registry.npmjs.org/@next/swc-darwin-arm64/-/swc-darwin-arm64-13.5.6.tgz 14080ms (cache miss)
+1342 timing reifyNode:node_modules/@next/swc-darwin-arm64 Completed in 14129ms
+1343 http fetch GET 200 https://registry.npmjs.org/next/-/next-13.5.6.tgz 16817ms (cache miss)
+1344 warn deprecated next@13.5.6: This version has a security vulnerability. Please upgrade to a patched version. See https://nextjs.org/blog/security-update-2025-12-11 for more details.
+1345 timing reifyNode:node_modules/next Completed in 16857ms
+1346 timing reify:unpack Completed in 16858ms
+1347 timing reify:unretire Completed in 4ms
+1348 timing build:queue Completed in 2ms
+1349 timing build:link:node_modules/autoprefixer Completed in 3ms
+1350 timing build:link:node_modules/eslint Completed in 3ms
+1351 timing build:link:node_modules/next Completed in 3ms
+1352 timing build:link:node_modules/rimraf Completed in 3ms
+1353 timing build:link:node_modules/cssesc Completed in 3ms
+1354 timing build:link:node_modules/tailwindcss Completed in 3ms
+1355 timing build:link:node_modules/sucrase Completed in 3ms
+1356 timing build:link:node_modules/tailwindcss/node_modules/resolve Completed in 3ms
+1357 timing build:link:node_modules/postcss-import/node_modules/resolve Completed in 3ms
+1358 timing build:link:node_modules/yaml Completed in 3ms
+1359 timing build:link:node_modules/typescript Completed in 3ms
+1360 timing build:link:node_modules/tailwindcss/node_modules/jiti Completed in 3ms
+1361 timing build:link Completed in 4ms
+1362 timing build:deps Completed in 6ms
+1363 timing build Completed in 6ms
+1364 timing reify:build Completed in 7ms
+1365 timing reify:trash Completed in 1451ms
+1366 timing reify:save Completed in 59ms
+1367 timing reify Completed in 21391ms
+1368 silly ADD node_modules/yaml
+1369 silly ADD node_modules/glob-to-regexp
+1370 silly ADD node_modules/thenify
+1371 silly ADD node_modules/thenify-all
+1372 silly ADD node_modules/any-promise
+1373 silly ADD node_modules/ts-interface-checker
+1374 silly ADD node_modules/pirates
+1375 silly ADD node_modules/mz
+1376 silly ADD node_modules/lines-and-columns
+1377 silly ADD node_modules/commander
+1378 silly ADD node_modules/pify
+1379 silly ADD node_modules/util-deprecate
+1380 silly ADD node_modules/cssesc
+1381 silly ADD node_modules/camelcase-css
+1382 silly ADD node_modules/read-cache
+1383 silly ADD node_modules/binary-extensions
+1384 silly ADD node_modules/readdirp
+1385 silly ADD node_modules/is-binary-path
+1386 silly ADD node_modules/fsevents
+1387 silly ADD node_modules/anymatch
+1388 silly ADD node_modules/sucrase
+1389 silly ADD node_modules/postcss-selector-parser
+1390 silly ADD node_modules/postcss-nested
+1391 silly ADD node_modules/postcss-js
+1392 silly ADD node_modules/postcss-import
+1393 silly ADD node_modules/postcss-import/node_modules/resolve
+1394 silly ADD node_modules/object-hash
+1395 silly ADD node_modules/normalize-path
+1396 silly ADD node_modules/lilconfig
+1397 silly ADD node_modules/dlv
+1398 silly ADD node_modules/didyoumean
+1399 silly ADD node_modules/chokidar
+1400 silly ADD node_modules/chokidar/node_modules/glob-parent
+1401 silly ADD node_modules/arg
+1402 silly ADD node_modules/ansi-regex
+1403 silly ADD node_modules/streamsearch
+1404 silly ADD node_modules/watchpack
+1405 silly ADD node_modules/busboy
+1406 silly ADD
+1407 silly ADD
+1408 silly ADD
+1409 silly ADD
+1410 silly ADD
+1411 silly ADD
+1412 silly ADD
+1413 silly ADD
+1414 silly ADD node_modules/wrappy
+1415 silly ADD node_modules/path-type
+1416 silly ADD node_modules/slash
+1417 silly ADD node_modules/dir-glob
+1418 silly ADD node_modules/array-union
+1419 silly ADD node_modules/type-fest
+1420 silly ADD node_modules/path-is-absolute
+1421 silly ADD node_modules/once
+1422 silly ADD node_modules/inherits
+1423 silly ADD node_modules/inflight
+1424 silly ADD node_modules/fs.realpath
+1425 silly ADD node_modules/rimraf
+1426 silly ADD node_modules/globby
+1427 silly ADD node_modules/glob
+1428 silly ADD node_modules/@rushstack/eslint-patch
+1429 silly ADD node_modules/@humanwhocodes/object-schema
+1430 silly ADD node_modules/text-table
+1431 silly ADD node_modules/strip-ansi
+1432 silly ADD node_modules/is-path-inside
+1433 silly ADD node_modules/graphemer
+1434 silly ADD node_modules/@ungap/structured-clone
+1435 silly ADD node_modules/@humanwhocodes/config-array
+1436 silly ADD node_modules/postcss-value-parser
+1437 silly ADD node_modules/normalize-range
+1438 silly ADD node_modules/fraction.js
+1439 silly ADD node_modules/@types/scheduler
+1440 silly ADD node_modules/@types/prop-types
+1441 silly ADD node_modules/autoprefixer
+1442 silly ADD
+1443 silly ADD
+1444 silly ADD
+1445 silly ADD
+1446 silly ADD
+1447 silly ADD
+1448 silly ADD
+1449 silly ADD
+1450 silly ADD
+1451 silly ADD
+1452 silly ADD
+1453 silly ADD
+1454 silly ADD
+1455 silly ADD
+1456 silly ADD
+1457 silly ADD
+1458 silly ADD
+1459 silly ADD
+1460 silly ADD
+1461 silly ADD
+1462 silly ADD
+1463 silly REMOVE node_modules/zod-validation-error
+1464 silly REMOVE node_modules/zod
+1465 silly REMOVE node_modules/yallist
+1466 silly CHANGE node_modules/undici-types
+1467 silly REMOVE node_modules/typescript-eslint
+1468 silly CHANGE node_modules/typescript
+1469 silly CHANGE node_modules/ts-api-utils
+1470 silly REMOVE node_modules/tapable
+1471 silly CHANGE node_modules/tailwindcss
+1472 silly ADD node_modules/tailwindcss/node_modules/resolve
+1473 silly ADD node_modules/tailwindcss/node_modules/postcss-load-config
+1474 silly ADD node_modules/tailwindcss/node_modules/postcss-load-config/node_modules/lilconfig
+1475 silly ADD node_modules/tailwindcss/node_modules/jiti
+1476 silly CHANGE node_modules/styled-jsx
+1477 silly CHANGE node_modules/scheduler
+1478 silly CHANGE node_modules/react-dom
+1479 silly CHANGE node_modules/react
+1480 silly CHANGE node_modules/postcss
+1481 silly CHANGE node_modules/next
+1482 silly REMOVE node_modules/magic-string
+1483 silly REMOVE node_modules/lru-cache
+1484 silly REMOVE node_modules/lightningcss-darwin-arm64
+1485 silly REMOVE node_modules/lightningcss
+1486 silly REMOVE node_modules/json5
+1487 silly REMOVE node_modules/jsesc
+1488 silly REMOVE node_modules/jiti
+1489 silly REMOVE node_modules/hermes-parser
+1490 silly REMOVE node_modules/hermes-estree
+1491 silly CHANGE node_modules/globals
+1492 silly REMOVE node_modules/gensync
+1493 silly CHANGE node_modules/flat-cache
+1494 silly CHANGE node_modules/file-entry-cache
+1495 silly CHANGE node_modules/fast-glob
+1496 silly CHANGE node_modules/espree
+1497 silly CHANGE node_modules/eslint-visitor-keys
+1498 silly CHANGE node_modules/eslint-scope
+1499 silly CHANGE node_modules/eslint-plugin-react-hooks
+1500 silly CHANGE node_modules/eslint-config-next
+1501 silly REMOVE node_modules/eslint-config-next/node_modules/globals
+1502 silly CHANGE node_modules/eslint
+1503 silly ADD node_modules/eslint/node_modules/doctrine
+1504 silly REMOVE node_modules/enhanced-resolve
+1505 silly REMOVE node_modules/detect-libc
+1506 silly REMOVE node_modules/convert-source-map
+1507 silly CHANGE node_modules/@typescript-eslint/visitor-keys
+1508 silly REMOVE node_modules/@typescript-eslint/visitor-keys/node_modules/eslint-visitor-keys
+1509 silly REMOVE node_modules/@typescript-eslint/utils
+1510 silly CHANGE node_modules/@typescript-eslint/typescript-estree
+1511 silly CHANGE node_modules/@typescript-eslint/typescript-estree/node_modules/minimatch
+1512 silly CHANGE node_modules/@typescript-eslint/typescript-estree/node_modules/brace-expansion
+1513 silly REMOVE node_modules/@typescript-eslint/typescript-estree/node_modules/balanced-match
+1514 silly CHANGE node_modules/@typescript-eslint/types
+1515 silly REMOVE node_modules/@typescript-eslint/type-utils
+1516 silly REMOVE node_modules/@typescript-eslint/tsconfig-utils
+1517 silly CHANGE node_modules/@typescript-eslint/scope-manager
+1518 silly REMOVE node_modules/@typescript-eslint/project-service
+1519 silly CHANGE node_modules/@typescript-eslint/parser
+1520 silly REMOVE node_modules/@typescript-eslint/eslint-plugin
+1521 silly REMOVE node_modules/@typescript-eslint/eslint-plugin/node_modules/ignore
+1522 silly CHANGE node_modules/@types/react-dom
+1523 silly CHANGE node_modules/@types/react
+1524 silly CHANGE node_modules/@types/node
+1525 silly REMOVE node_modules/@types/json-schema
+1526 silly REMOVE node_modules/@types/estree
+1527 silly REMOVE node_modules/@tailwindcss/postcss
+1528 silly REMOVE node_modules/@tailwindcss/oxide
+1529 silly REMOVE node_modules/@tailwindcss/node
+1530 silly CHANGE node_modules/@swc/helpers
+1531 silly CHANGE node_modules/@next/swc-darwin-arm64
+1532 silly CHANGE node_modules/@next/eslint-plugin-next
+1533 silly CHANGE node_modules/@next/env
+1534 silly REMOVE node_modules/@jridgewell/remapping
+1535 silly REMOVE node_modules/@img/sharp-libvips-darwin-arm64
+1536 silly REMOVE node_modules/@humanwhocodes/retry
+1537 silly REMOVE node_modules/@humanfs/types
+1538 silly REMOVE node_modules/@humanfs/node
+1539 silly REMOVE node_modules/@humanfs/core
+1540 silly REMOVE node_modules/@eslint/plugin-kit
+1541 silly REMOVE node_modules/@eslint/object-schema
+1542 silly CHANGE node_modules/@eslint/js
+1543 silly CHANGE node_modules/@eslint/eslintrc
+1544 silly REMOVE node_modules/@eslint/core
+1545 silly REMOVE node_modules/@eslint/config-helpers
+1546 silly REMOVE node_modules/@eslint/config-array
+1547 silly REMOVE node_modules/@eslint-community/eslint-utils/node_modules/eslint-visitor-keys
+1548 silly REMOVE node_modules/@babel/types
+1549 silly REMOVE node_modules/@babel/traverse
+1550 silly REMOVE node_modules/@babel/template
+1551 silly REMOVE node_modules/@babel/parser
+1552 silly REMOVE node_modules/@babel/helpers
+1553 silly REMOVE node_modules/@babel/helper-validator-option
+1554 silly REMOVE node_modules/@babel/helper-validator-identifier
+1555 silly REMOVE node_modules/@babel/helper-string-parser
+1556 silly REMOVE node_modules/@babel/helper-module-transforms
+1557 silly REMOVE node_modules/@babel/helper-module-imports
+1558 silly REMOVE node_modules/@babel/helper-globals
+1559 silly REMOVE node_modules/@babel/helper-compilation-targets
+1560 silly REMOVE node_modules/@babel/generator
+1561 silly REMOVE node_modules/@babel/core
+1562 silly REMOVE node_modules/@babel/compat-data
+1563 silly REMOVE node_modules/@babel/code-frame
+1564 timing command:install Completed in 21491ms
+1565 verbose exit 0
+1566 timing npm Completed in 21693ms
+1567 info ok

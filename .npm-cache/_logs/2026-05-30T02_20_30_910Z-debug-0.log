@@ -1,0 +1,89 @@
+0 verbose cli /usr/local/bin/node /usr/local/lib/node_modules/npm/bin/npm-cli.js
+1 info using npm@9.6.7
+2 info using node@v18.16.0
+3 timing npm:load:whichnode Completed in 1ms
+4 timing config:load:defaults Completed in 0ms
+5 timing config:load:file:/usr/local/lib/node_modules/npm/npmrc Completed in 0ms
+6 timing config:load:builtin Completed in 0ms
+7 timing config:load:cli Completed in 1ms
+8 timing config:load:env Completed in 0ms
+9 timing config:load:file:/Users/LP1433/Work/External/app-code-review/.npmrc Completed in 0ms
+10 timing config:load:project Completed in 1ms
+11 timing config:load:file:/Users/LP1433/.npmrc Completed in 0ms
+12 timing config:load:user Completed in 0ms
+13 timing config:load:file:/usr/local/etc/npmrc Completed in 0ms
+14 timing config:load:global Completed in 0ms
+15 timing config:load:setEnvs Completed in 1ms
+16 timing config:load Completed in 4ms
+17 timing npm:load:configload Completed in 4ms
+18 timing npm:load:mkdirpcache Completed in 0ms
+19 timing npm:load:mkdirplogs Completed in 0ms
+20 verbose title npm exec create-next-app@latest ./ --typescript --tailwind --eslint --app --src-dir --import-alias @/* --use-npm --yes
+21 verbose argv "exec" "--yes" "--" "create-next-app@latest" "./" "--typescript" "--tailwind" "--eslint" "--app" "--src-dir" "--import-alias" "@/*" "--use-npm" "--yes"
+22 timing npm:load:setTitle Completed in 8ms
+23 timing config:load:flatten Completed in 1ms
+24 timing npm:load:display Completed in 1ms
+25 verbose logfile logs-max:10 dir:/Users/LP1433/Work/External/app-code-review/.npm-cache/_logs/2026-05-30T02_20_30_910Z-
+26 verbose logfile /Users/LP1433/Work/External/app-code-review/.npm-cache/_logs/2026-05-30T02_20_30_910Z-debug-0.log
+27 timing npm:load:logFile Completed in 5ms
+28 timing npm:load:timers Completed in 0ms
+29 timing npm:load:configScope Completed in 0ms
+30 timing npm:load Completed in 19ms
+31 timing arborist:ctor Completed in 0ms
+32 silly logfile done cleaning log files
+33 http fetch GET 200 https://registry.npmjs.org/npm 280ms (cache miss)
+34 http fetch GET 200 https://registry.npmjs.org/create-next-app 393ms (cache miss)
+35 timing arborist:ctor Completed in 0ms
+36 timing arborist:ctor Completed in 0ms
+37 timing arborist:ctor Completed in 0ms
+38 timing idealTree:init Completed in 1ms
+39 timing idealTree:userRequests Completed in 1ms
+40 silly idealTree buildDeps
+41 silly fetch manifest create-next-app@16.2.6
+42 http fetch GET 200 https://registry.npmjs.org/create-next-app 12ms (cache hit)
+43 silly placeDep ROOT create-next-app@16.2.6 OK for:  want: 16.2.6
+44 timing idealTree:#root Completed in 30ms
+45 timing idealTree:node_modules/create-next-app Completed in 0ms
+46 timing idealTree:buildDeps Completed in 31ms
+47 timing idealTree:fixDepFlags Completed in 0ms
+48 warn EBADENGINE Unsupported engine {
+48 warn EBADENGINE   package: 'create-next-app@16.2.6',
+48 warn EBADENGINE   required: { node: '>=20.9.0' },
+48 warn EBADENGINE   current: { node: 'v18.16.0', npm: '9.6.7' }
+48 warn EBADENGINE }
+49 timing idealTree Completed in 36ms
+50 timing reify:loadTrees Completed in 36ms
+51 timing reify:diffTrees Completed in 0ms
+52 silly reify moves {}
+53 timing reify:retireShallow Completed in 0ms
+54 timing reify:createSparse Completed in 5ms
+55 timing reify:loadBundles Completed in 0ms
+56 silly audit bulk request { 'create-next-app': [ '16.2.6' ] }
+57 silly tarball no local data for create-next-app@https://registry.npmjs.org/create-next-app/-/create-next-app-16.2.6.tgz. Extracting by manifest.
+58 http fetch GET 200 https://registry.npmjs.org/create-next-app/-/create-next-app-16.2.6.tgz 132ms (cache miss)
+59 timing reifyNode:node_modules/create-next-app Completed in 135ms
+60 timing reify:unpack Completed in 135ms
+61 timing reify:unretire Completed in 0ms
+62 timing build:queue Completed in 0ms
+63 timing build:link:node_modules/create-next-app Completed in 1ms
+64 timing build:link Completed in 1ms
+65 timing build:deps Completed in 1ms
+66 timing build Completed in 1ms
+67 timing reify:build Completed in 2ms
+68 timing reify:trash Completed in 0ms
+69 timing reify:save Completed in 3ms
+70 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 249ms
+71 timing auditReport:getReport Completed in 249ms
+72 silly audit report {}
+73 timing auditReport:init Completed in 1ms
+74 timing reify:audit Completed in 250ms
+75 timing reify Completed in 291ms
+76 timing command:exec Completed in 1842ms
+77 notice
+77 notice New major version of npm available! 9.6.7 -> 11.16.0
+77 notice Changelog: <https://github.com/npm/cli/releases/tag/v11.16.0>
+77 notice Run `npm install -g npm@11.16.0` to update!
+77 notice
+78 verbose exit 1
+79 timing npm Completed in 2073ms
+80 verbose code 1
