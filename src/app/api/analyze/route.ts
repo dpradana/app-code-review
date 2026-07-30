@@ -263,6 +263,10 @@ export async function POST(req: NextRequest) {
                 type: 'STRING',
                 description: 'A high-level markdown summary of the codebase quality changes, highlighted concerns, and strengths of this MR.'
               },
+              codeHealth: {
+                type: 'NUMBER',
+                description: 'A percentage score (0-100) representing the overall code health of the MR based on best practices, performance, and security.'
+              },
               improvements: {
                 type: 'ARRAY',
                 description: 'List of specific improvement points identified in the diff.',
@@ -291,7 +295,7 @@ export async function POST(req: NextRequest) {
                 }
               }
             },
-            required: ['summary', 'improvements']
+            required: ['summary', 'codeHealth', 'improvements']
           }
         }
       });
@@ -303,6 +307,8 @@ export async function POST(req: NextRequest) {
       
       const parsedReview = JSON.parse(responseText);
       
+      const usageMetadata = response.usageMetadata || {};
+
       return NextResponse.json({
         title: mrChanges.title,
         description: mrChanges.description,
@@ -311,7 +317,12 @@ export async function POST(req: NextRequest) {
         targetBranch: mrChanges.target_branch,
         filesAnalyzed,
         filesSkipped,
-        review: parsedReview
+        review: parsedReview,
+        usage: {
+          promptTokens: usageMetadata.promptTokenCount || 0,
+          candidateTokens: usageMetadata.candidatesTokenCount || 0,
+          totalTokens: usageMetadata.totalTokenCount || 0
+        }
       });
 
     } catch (err) {

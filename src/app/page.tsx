@@ -21,7 +21,13 @@ interface ReviewResponse {
   filesSkipped: number;
   review: {
     summary: string;
+    codeHealth?: number;
     improvements: Improvement[];
+  };
+  usage?: {
+    promptTokens: number;
+    candidateTokens: number;
+    totalTokens: number;
   };
 }
 
@@ -453,6 +459,17 @@ export default function CodeReviewerApp() {
                         <p className="text-lg font-black text-zinc-400">{reviewResult.filesSkipped}</p>
                         <p className="text-[9px] text-zinc-500 uppercase font-semibold">Skipped</p>
                       </div>
+                      {reviewResult.review.codeHealth !== undefined && (
+                        <div className="px-3 py-1.5 rounded-lg bg-zinc-950 border border-zinc-900 text-center">
+                          <p className={`text-lg font-black ${
+                            reviewResult.review.codeHealth >= 80 ? 'text-emerald-400' : 
+                            reviewResult.review.codeHealth >= 50 ? 'text-amber-400' : 'text-red-400'
+                          }`}>
+                            {reviewResult.review.codeHealth}%
+                          </p>
+                          <p className="text-[9px] text-zinc-500 uppercase font-semibold">Health</p>
+                        </div>
+                      )}
                     </div>
                   </div>
 
@@ -468,6 +485,39 @@ export default function CodeReviewerApp() {
                       {reviewResult.review.summary}
                     </div>
                   </div>
+
+                  {/* Quota & Token Usage Block */}
+                  {reviewResult.usage && (
+                    <div className="mt-5">
+                      <h3 className="text-xs uppercase tracking-wider font-bold text-zinc-400 mb-3 flex items-center gap-1.5">
+                        <svg className="w-3.5 h-3.5 text-purple-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                        Token Quota Usage
+                      </h3>
+                      <div className="flex flex-wrap gap-4 text-xs">
+                        <div className="px-3 py-2 rounded bg-zinc-900 border border-zinc-800 flex items-center gap-2">
+                          <span className="text-zinc-500 font-semibold">Prompt:</span>
+                          <span className="text-zinc-300 font-mono">{reviewResult.usage.promptTokens}</span>
+                        </div>
+                        <div className="px-3 py-2 rounded bg-zinc-900 border border-zinc-800 flex items-center gap-2">
+                          <span className="text-zinc-500 font-semibold">Response:</span>
+                          <span className="text-zinc-300 font-mono">{reviewResult.usage.candidateTokens}</span>
+                        </div>
+                        <div className="px-3 py-2 rounded bg-zinc-900 border border-zinc-800 flex items-center gap-2">
+                          <span className="text-zinc-500 font-semibold">Total:</span>
+                          <span className="text-indigo-400 font-mono font-bold">{reviewResult.usage.totalTokens}</span>
+                        </div>
+                        <div className="px-3 py-2 rounded bg-zinc-900 border border-zinc-800 flex items-center gap-2">
+                          <span className="text-zinc-500 font-semibold">Next Minute Reset:</span>
+                          <span className="text-emerald-400 font-mono font-bold">{60 - new Date().getSeconds()}s</span>
+                        </div>
+                      </div>
+                      <p className="text-[10px] text-zinc-500 mt-2 italic">
+                        * Free tier API keys have a quota limit of 1M Tokens Per Minute and 15 Requests Per Minute. Timers are estimated based on local minute boundary.
+                      </p>
+                    </div>
+                  )}
                 </div>
 
                 {/* Improvements Cards block */}
