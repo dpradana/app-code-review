@@ -13,8 +13,8 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'On-Demand GitLab Code Reviewer | Secure AI Analysis',
-  description: 'Identify logical flaws, complexity bottlenecks, security issues, and anti-patterns in GitLab Merge Requests using Google Gemini 2.5 Flash.',
+  title: 'On-Demand AI Code Reviewer | GitLab & Bitbucket PR Analysis',
+  description: 'Identify logical flaws, complexity bottlenecks, security issues, and anti-patterns in GitLab Merge Requests and Bitbucket Pull Requests (On-Premise & Cloud) using Google Gemini 2.5 Flash.',
   viewport: {
     width: 'device-width',
     initialScale: 1,

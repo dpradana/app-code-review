@@ -1,8 +1,10 @@
-'use strict';
-
 'use client';
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useMemo } from 'react';
+import type { GitProvider } from '@/lib/diffFormatter';
+import { detectProviderFromUrl } from '@/lib/urlDetector';
+
+type ProviderSelection = 'auto' | GitProvider;
 
 interface Improvement {
   file: string;
@@ -12,6 +14,7 @@ interface Improvement {
 }
 
 interface ReviewResponse {
+  provider?: GitProvider;
   title: string;
   description?: string;
   author: string;
@@ -36,14 +39,19 @@ export default function CodeReviewerApp() {
   const [geminiApiKey, setGeminiApiKey] = useState('');
   const [gitlabPrivateUrl, setGitlabPrivateUrl] = useState('https://gitlab.com');
   const [gitlabToken, setGitlabToken] = useState('');
+  const [bitbucketUrl, setBitbucketUrl] = useState('');
+  const [bitbucketUsername, setBitbucketUsername] = useState('');
+  const [bitbucketToken, setBitbucketToken] = useState('');
   const [bypassSsl, setBypassSsl] = useState(false);
+  const [selectedProvider, setSelectedProvider] = useState<ProviderSelection>('auto');
   const [isClient, setIsClient] = useState(false);
 
   // UI state for inputs
-  const [mrUrl, setMrUrl] = useState('');
+  const [prUrl, setPrUrl] = useState('');
   const [activeTab, setActiveTab] = useState<'workspace' | 'settings'>('workspace');
   const [showApiKey, setShowApiKey] = useState(false);
   const [showGitlabToken, setShowGitlabToken] = useState(false);
+  const [showBitbucketToken, setShowBitbucketToken] = useState(false);
 
   // Analysis state
   const [isAnalyzing, setIsAnalyzing] = useState(false);
@@ -61,17 +69,34 @@ export default function CodeReviewerApp() {
     const cachedGeminiKey = localStorage.getItem('reviewer_gemini_key') || '';
     const cachedGitlabUrl = localStorage.getItem('reviewer_gitlab_url') || 'https://gitlab.com';
     const cachedGitlabToken = localStorage.getItem('reviewer_gitlab_token') || '';
+    const cachedBitbucketUrl = localStorage.getItem('reviewer_bitbucket_url') || '';
+    const cachedBitbucketUsername = localStorage.getItem('reviewer_bitbucket_username') || '';
+    const cachedBitbucketToken = localStorage.getItem('reviewer_bitbucket_token') || '';
     const cachedBypassSsl = localStorage.getItem('reviewer_bypass_ssl') === 'true';
+    const cachedProvider = localStorage.getItem('reviewer_provider') as ProviderSelection | null;
 
     setGeminiApiKey(cachedGeminiKey);
     setGitlabPrivateUrl(cachedGitlabUrl);
     setGitlabToken(cachedGitlabToken);
+    setBitbucketUrl(cachedBitbucketUrl);
+    setBitbucketUsername(cachedBitbucketUsername);
+    setBitbucketToken(cachedBitbucketToken);
     setBypassSsl(cachedBypassSsl);
+    if (cachedProvider === 'auto' || cachedProvider === 'gitlab' || cachedProvider === 'bitbucket') {
+      setSelectedProvider(cachedProvider);
+    }
   }, []);
 
   // Auto-save changes to localStorage as the user types
   const handleCredentialChange = (
-    key: 'gemini' | 'gitlabUrl' | 'gitlabToken' | 'bypassSsl',
+    key:
+      | 'gemini'
+      | 'gitlabUrl'
+      | 'gitlabToken'
+      | 'bitbucketUrl'
+      | 'bitbucketUsername'
+      | 'bitbucketToken'
+      | 'bypassSsl',
     value: string | boolean
   ) => {
     if (key === 'gemini') {
@@ -83,6 +108,15 @@ export default function CodeReviewerApp() {
     } else if (key === 'gitlabToken') {
       setGitlabToken(value as string);
       localStorage.setItem('reviewer_gitlab_token', value as string);
+    } else if (key === 'bitbucketUrl') {
+      setBitbucketUrl(value as string);
+      localStorage.setItem('reviewer_bitbucket_url', value as string);
+    } else if (key === 'bitbucketUsername') {
+      setBitbucketUsername(value as string);
+      localStorage.setItem('reviewer_bitbucket_username', value as string);
+    } else if (key === 'bitbucketToken') {
+      setBitbucketToken(value as string);
+      localStorage.setItem('reviewer_bitbucket_token', value as string);
     } else if (key === 'bypassSsl') {
       setBypassSsl(value as boolean);
       localStorage.setItem('reviewer_bypass_ssl', value ? 'true' : 'false');
@@ -92,12 +126,21 @@ export default function CodeReviewerApp() {
     setTimeout(() => setSaveStatus(null), 1500);
   };
 
+  const handleProviderSelect = (provider: ProviderSelection) => {
+    setSelectedProvider(provider);
+    localStorage.setItem('reviewer_provider', provider);
+  };
+
   // Explicit Save & Cache button
   const triggerSaveAndCache = () => {
     localStorage.setItem('reviewer_gemini_key', geminiApiKey);
     localStorage.setItem('reviewer_gitlab_url', gitlabPrivateUrl);
     localStorage.setItem('reviewer_gitlab_token', gitlabToken);
+    localStorage.setItem('reviewer_bitbucket_url', bitbucketUrl);
+    localStorage.setItem('reviewer_bitbucket_username', bitbucketUsername);
+    localStorage.setItem('reviewer_bitbucket_token', bitbucketToken);
     localStorage.setItem('reviewer_bypass_ssl', bypassSsl ? 'true' : 'false');
+    localStorage.setItem('reviewer_provider', selectedProvider);
 
     setSaveStatus('Credentials securely cached!');
     setTimeout(() => setSaveStatus(null), 3000);
@@ -109,26 +152,68 @@ export default function CodeReviewerApp() {
       localStorage.removeItem('reviewer_gemini_key');
       localStorage.removeItem('reviewer_gitlab_url');
       localStorage.removeItem('reviewer_gitlab_token');
+      localStorage.removeItem('reviewer_bitbucket_url');
+      localStorage.removeItem('reviewer_bitbucket_username');
+      localStorage.removeItem('reviewer_bitbucket_token');
       localStorage.removeItem('reviewer_bypass_ssl');
+      localStorage.removeItem('reviewer_provider');
 
       setGeminiApiKey('');
       setGitlabPrivateUrl('https://gitlab.com');
       setGitlabToken('');
+      setBitbucketUrl('');
+      setBitbucketUsername('');
+      setBitbucketToken('');
       setBypassSsl(false);
+      setSelectedProvider('auto');
 
       setSaveStatus('Cache cleared successfully!');
       setTimeout(() => setSaveStatus(null), 3000);
     }
   };
 
-  // Trigger MR Analysis
+  const detectedProvider = useMemo(() => detectProviderFromUrl(prUrl), [prUrl]);
+
+  const isGitlabReady = Boolean(gitlabPrivateUrl.trim() && gitlabToken.trim());
+  const isBitbucketReady = Boolean(bitbucketToken.trim());
+  const isConfigured = Boolean(geminiApiKey.trim()) && (isGitlabReady || isBitbucketReady);
+
+  const effectiveProvider: GitProvider = useMemo(() => {
+    if (selectedProvider === 'gitlab' || selectedProvider === 'bitbucket') {
+      return selectedProvider;
+    }
+    if (detectedProvider) {
+      return detectedProvider;
+    }
+    if (isBitbucketReady && !isGitlabReady) {
+      return 'bitbucket';
+    }
+    return 'gitlab';
+  }, [selectedProvider, detectedProvider, isBitbucketReady, isGitlabReady]);
+
+  // Trigger PR/MR Analysis
   const handleAnalyze = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!mrUrl.trim()) return;
+    if (!prUrl.trim()) return;
 
-    // Check configuration
-    if (!geminiApiKey || !gitlabPrivateUrl || !gitlabToken) {
-      setAnalysisError('Credentials are incomplete. Please complete your settings under the "API Configuration" tab.');
+    if (!geminiApiKey.trim()) {
+      setAnalysisError('Gemini API Key is missing. Please configure it under the "API Configuration" tab.');
+      setActiveTab('settings');
+      return;
+    }
+
+    if (effectiveProvider === 'bitbucket' && !isBitbucketReady) {
+      setAnalysisError(
+        'Bitbucket credentials are incomplete. Please add your Bitbucket Access Token (and Server URL for on-premise instances) under the "API Configuration" tab.'
+      );
+      setActiveTab('settings');
+      return;
+    }
+
+    if (effectiveProvider === 'gitlab' && !isGitlabReady) {
+      setAnalysisError(
+        'GitLab credentials are incomplete. Please configure your GitLab Server URL and Personal Access Token under the "API Configuration" tab.'
+      );
       setActiveTab('settings');
       return;
     }
@@ -137,21 +222,24 @@ export default function CodeReviewerApp() {
     setAnalysisError(null);
     setReviewResult(null);
 
-    // Multi-step progress simulation
     try {
-      // Step 1: Parsing MR
+      // Step 1: Parsing PR/MR URL
       setAnalysisStep(1);
       await new Promise((r) => setTimeout(r, 800));
 
       // Step 2: Fetching Diffs
       setAnalysisStep(2);
-      
+
       const payload = {
-        mrUrl: mrUrl.trim(),
+        provider: selectedProvider,
+        prUrl: prUrl.trim(),
         geminiApiKey: geminiApiKey.trim(),
         gitlabPrivateUrl: gitlabPrivateUrl.trim(),
         gitlabToken: gitlabToken.trim(),
-        bypassSsl
+        bitbucketUrl: bitbucketUrl.trim(),
+        bitbucketUsername: bitbucketUsername.trim(),
+        bitbucketToken: bitbucketToken.trim(),
+        bypassSsl,
       };
 
       // Step 3: Performing AI Analysis
@@ -160,7 +248,7 @@ export default function CodeReviewerApp() {
       const response = await fetch('/api/analyze', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload)
+        body: JSON.stringify(payload),
       });
 
       const data = await response.json();
@@ -187,9 +275,6 @@ export default function CodeReviewerApp() {
     setTimeout(() => setCopiedIndex(null), 2000);
   };
 
-  // Check if credentials are fully configured
-  const isConfigured = geminiApiKey && gitlabPrivateUrl && gitlabToken;
-
   if (!isClient) {
     return (
       <div className="flex h-screen items-center justify-center bg-zinc-950 text-white">
@@ -200,6 +285,9 @@ export default function CodeReviewerApp() {
       </div>
     );
   }
+
+  const providerDisplayName = effectiveProvider === 'bitbucket' ? 'Bitbucket' : 'GitLab';
+  const requestLabel = effectiveProvider === 'bitbucket' ? 'Pull Request' : 'Merge Request';
 
   return (
     <div className="min-h-screen text-zinc-100 py-10 px-4 md:px-8 max-w-7xl mx-auto">
@@ -212,10 +300,13 @@ export default function CodeReviewerApp() {
           stateless & secure code reviewer
         </div>
         <h1 className="text-4xl md:text-5xl font-black tracking-tight bg-gradient-to-r from-white via-zinc-200 to-indigo-400 bg-clip-text text-transparent mb-3">
-          On-Demand GitLab Reviewer
+          On-Demand Code Reviewer
         </h1>
-        <p className="text-zinc-400 max-w-xl mx-auto text-sm md:text-base">
-          Analyze logical errors, complexity flaws, security leaks, and anti-patterns directly from your GitLab Merge Requests using <span className="text-indigo-400 font-semibold">Gemini 2.5 Flash</span>.
+        <p className="text-zinc-400 max-w-2xl mx-auto text-sm md:text-base">
+          Analyze logical errors, complexity flaws, security leaks, and anti-patterns from{' '}
+          <span className="text-zinc-200 font-medium">GitLab Merge Requests</span> and{' '}
+          <span className="text-zinc-200 font-medium">Bitbucket Pull Requests (On-Premise & Cloud)</span> using{' '}
+          <span className="text-indigo-400 font-semibold">Gemini 2.5 Flash</span>.
         </p>
       </header>
 
@@ -282,10 +373,11 @@ export default function CodeReviewerApp() {
                 <div className="text-sm">
                   <h3 className="font-bold text-amber-400 mb-0.5">Missing API Settings</h3>
                   <p className="text-zinc-400 leading-normal">
-                    You must input your Gemini API Key and GitLab Private Token to request reviews. Click the 
+                    You must input your Gemini API Key and at least one provider token (GitLab or Bitbucket) to request reviews. Click the
                     <button onClick={() => setActiveTab('settings')} className="text-indigo-400 font-semibold underline ml-1 hover:text-indigo-300">
                       API Configuration tab
-                    </button> to configure them now.
+                    </button>{' '}
+                    to configure them now.
                   </p>
                 </div>
               </div>
@@ -294,25 +386,58 @@ export default function CodeReviewerApp() {
             {/* URL Input card */}
             <div className="glass-panel p-6 md:p-8 rounded-2xl glow-indigo border-zinc-800/80">
               <form onSubmit={handleAnalyze} className="space-y-4">
-                <label htmlFor="mr-url" className="block text-xs uppercase tracking-wider font-bold text-zinc-400">
-                  GitLab Merge Request URL
-                </label>
+                <div className="flex flex-wrap items-center justify-between gap-3">
+                  <label htmlFor="pr-url" className="block text-xs uppercase tracking-wider font-bold text-zinc-400">
+                    Pull / Merge Request URL
+                  </label>
+
+                  {/* Provider Switcher */}
+                  <div className="flex items-center gap-2 flex-wrap">
+                    {selectedProvider === 'auto' && detectedProvider && (
+                      <span className="px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-emerald-500/10 border border-emerald-500/20 text-emerald-400">
+                        Detected: {detectedProvider === 'bitbucket' ? 'Bitbucket PR' : 'GitLab MR'}
+                      </span>
+                    )}
+                    <div className="inline-flex p-0.5 rounded-lg bg-zinc-950 border border-zinc-800">
+                      {(['auto', 'gitlab', 'bitbucket'] as const).map((prov) => (
+                        <button
+                          key={prov}
+                          type="button"
+                          onClick={() => handleProviderSelect(prov)}
+                          disabled={isAnalyzing}
+                          className={`px-3 py-1 rounded-md text-[11px] font-bold transition-all ${
+                            selectedProvider === prov
+                              ? 'bg-indigo-600 text-white shadow'
+                              : 'text-zinc-400 hover:text-zinc-200'
+                          }`}
+                        >
+                          {prov === 'auto' ? 'Auto' : prov === 'gitlab' ? 'GitLab' : 'Bitbucket'}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+
                 <div className="flex flex-col sm:flex-row gap-3">
                   <div className="relative flex-1">
                     <input
                       type="url"
-                      id="mr-url"
+                      id="pr-url"
                       required
-                      placeholder="e.g. https://gitlab.company.com/group/project/-/merge_requests/42"
-                      value={mrUrl}
-                      onChange={(e) => setMrUrl(e.target.value)}
+                      placeholder={
+                        effectiveProvider === 'bitbucket'
+                          ? 'e.g. https://bitbucket.company.com/projects/PROJ/repos/app/pull-requests/42'
+                          : 'e.g. https://gitlab.company.com/group/project/-/merge_requests/42'
+                      }
+                      value={prUrl}
+                      onChange={(e) => setPrUrl(e.target.value)}
                       disabled={isAnalyzing}
                       className="w-full pl-4 pr-10 py-3.5 rounded-xl bg-zinc-950/80 border border-zinc-800 text-sm placeholder-zinc-500 focus:outline-none focus:border-indigo-500/80 focus:ring-1 focus:ring-indigo-500/50 transition-all duration-300"
                     />
-                    {mrUrl && (
+                    {prUrl && (
                       <button
                         type="button"
-                        onClick={() => setMrUrl('')}
+                        onClick={() => setPrUrl('')}
                         className="absolute right-3 top-3.5 text-zinc-500 hover:text-zinc-300"
                       >
                         <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -323,7 +448,7 @@ export default function CodeReviewerApp() {
                   </div>
                   <button
                     type="submit"
-                    disabled={isAnalyzing || !mrUrl.trim()}
+                    disabled={isAnalyzing || !prUrl.trim()}
                     className="px-8 py-3.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-sm shadow-xl shadow-indigo-600/20 hover:shadow-indigo-600/35 transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2 min-w-[160px]"
                   >
                     {isAnalyzing ? (
@@ -336,11 +461,15 @@ export default function CodeReviewerApp() {
                         <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
                         </svg>
-                        Analyze MR
+                        Analyze {effectiveProvider === 'bitbucket' ? 'PR' : 'MR'}
                       </>
                     )}
                   </button>
                 </div>
+
+                <p className="text-[11px] text-zinc-500">
+                  Supports GitLab (<code className="text-zinc-400">/-/merge_requests/&lt;id&gt;</code>) and Bitbucket On-Premise / Cloud (<code className="text-zinc-400">/projects/&lt;key&gt;/repos/&lt;slug&gt;/pull-requests/&lt;id&gt;</code> or <code className="text-zinc-400">bitbucket.org/&lt;workspace&gt;/&lt;repo&gt;/pull-requests/&lt;id&gt;</code>).
+                </p>
               </form>
 
               {/* Progress pipeline overlay */}
@@ -355,17 +484,17 @@ export default function CodeReviewerApp() {
                       analysisStep >= 1 ? 'bg-indigo-500/5 border-indigo-500/30' : 'bg-zinc-950/20 border-zinc-900 text-zinc-500'
                     }`}>
                       <div className={`h-6 w-6 rounded-full flex items-center justify-center text-xs font-bold ${
-                        analysisStep > 1 
-                          ? 'bg-indigo-600 text-white' 
-                          : analysisStep === 1 
+                        analysisStep > 1
+                          ? 'bg-indigo-600 text-white'
+                          : analysisStep === 1
                             ? 'bg-indigo-500 animate-pulse text-white'
                             : 'bg-zinc-900 border border-zinc-800'
                       }`}>
                         {analysisStep > 1 ? '✓' : '1'}
                       </div>
                       <div>
-                        <p className="text-xs font-bold">1. Parsing MR URL</p>
-                        <p className="text-[10px] text-zinc-500">Extracting repository paths and IID</p>
+                        <p className="text-xs font-bold">1. Parsing {requestLabel} URL</p>
+                        <p className="text-[10px] text-zinc-500">Extracting repository paths and ID</p>
                       </div>
                     </div>
 
@@ -374,9 +503,9 @@ export default function CodeReviewerApp() {
                       analysisStep >= 2 ? 'bg-indigo-500/5 border-indigo-500/30' : 'bg-zinc-950/20 border-zinc-900 text-zinc-500'
                     }`}>
                       <div className={`h-6 w-6 rounded-full flex items-center justify-center text-xs font-bold ${
-                        analysisStep > 2 
-                          ? 'bg-indigo-600 text-white' 
-                          : analysisStep === 2 
+                        analysisStep > 2
+                          ? 'bg-indigo-600 text-white'
+                          : analysisStep === 2
                             ? 'bg-indigo-500 animate-pulse text-white'
                             : 'bg-zinc-900 border border-zinc-800'
                       }`}>
@@ -384,7 +513,7 @@ export default function CodeReviewerApp() {
                       </div>
                       <div>
                         <p className="text-xs font-bold">2. Fetching Diffs</p>
-                        <p className="text-[10px] text-zinc-500">Retrieving code diffs via GitLab REST API</p>
+                        <p className="text-[10px] text-zinc-500">Retrieving code diffs via {providerDisplayName} REST API</p>
                       </div>
                     </div>
 
@@ -393,9 +522,9 @@ export default function CodeReviewerApp() {
                       analysisStep >= 3 ? 'bg-indigo-500/5 border-indigo-500/30' : 'bg-zinc-950/20 border-zinc-900 text-zinc-500'
                     }`}>
                       <div className={`h-6 w-6 rounded-full flex items-center justify-center text-xs font-bold ${
-                        analysisStep > 3 
-                          ? 'bg-indigo-600 text-white' 
-                          : analysisStep === 3 
+                        analysisStep > 3
+                          ? 'bg-indigo-600 text-white'
+                          : analysisStep === 3
                             ? 'bg-indigo-500 animate-pulse text-white'
                             : 'bg-zinc-900 border border-zinc-800'
                       }`}>
@@ -410,7 +539,7 @@ export default function CodeReviewerApp() {
 
                   {/* Animated overall progress bar */}
                   <div className="mt-5 w-full h-1.5 bg-zinc-950 rounded-full overflow-hidden border border-zinc-900">
-                    <div 
+                    <div
                       className="h-full bg-gradient-to-r from-indigo-500 to-purple-600 transition-all duration-500 ease-out shimmer-bg"
                       style={{ width: `${(analysisStep / 4) * 100}%` }}
                     />
@@ -435,10 +564,17 @@ export default function CodeReviewerApp() {
             {/* Tab 1 Result display */}
             {reviewResult && (
               <div className="space-y-8 animate-slide-up">
-                {/* MR General Metadata card */}
+                {/* PR/MR General Metadata card */}
                 <div className="glass-panel p-6 rounded-2xl border-zinc-800/80">
                   <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 border-b border-zinc-800/60 pb-5 mb-5">
                     <div>
+                      <div className="flex items-center gap-2 mb-1.5">
+                        {reviewResult.provider && (
+                          <span className="px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-indigo-500/10 border border-indigo-500/20 text-indigo-300">
+                            {reviewResult.provider === 'bitbucket' ? 'Bitbucket PR' : 'GitLab MR'}
+                          </span>
+                        )}
+                      </div>
                       <h2 className="text-xl font-extrabold text-white mb-1">
                         {reviewResult.title}
                       </h2>
@@ -462,7 +598,7 @@ export default function CodeReviewerApp() {
                       {reviewResult.review.codeHealth !== undefined && (
                         <div className="px-3 py-1.5 rounded-lg bg-zinc-950 border border-zinc-900 text-center">
                           <p className={`text-lg font-black ${
-                            reviewResult.review.codeHealth >= 80 ? 'text-emerald-400' : 
+                            reviewResult.review.codeHealth >= 80 ? 'text-emerald-400' :
                             reviewResult.review.codeHealth >= 50 ? 'text-amber-400' : 'text-red-400'
                           }`}>
                             {reviewResult.review.codeHealth}%
@@ -537,10 +673,9 @@ export default function CodeReviewerApp() {
                   ) : (
                     <div className="space-y-6">
                       {reviewResult.review.improvements.map((imp, idx) => {
-                        // Custom styles based on severity levels
                         const isCritical = imp.severity === 'critical';
                         const isWarning = imp.severity === 'warning';
-                        
+
                         const severityBadgeColor = isCritical
                           ? 'bg-red-500/10 border-red-500/20 text-red-400'
                           : isWarning
@@ -568,8 +703,8 @@ export default function CodeReviewerApp() {
                         );
 
                         return (
-                          <div 
-                            key={idx} 
+                          <div
+                            key={idx}
                             className={`glass-panel p-6 rounded-2xl border transition-all duration-300 shadow-xl ${cardBorderColor}`}
                           >
                             <div className="flex flex-wrap justify-between items-center gap-3 mb-4 pb-3 border-b border-zinc-800/40">
@@ -647,11 +782,11 @@ export default function CodeReviewerApp() {
                 </p>
               </div>
               <span className={`inline-flex items-center gap-1 text-[10px] uppercase font-black px-2.5 py-1 rounded-full border ${
-                isConfigured 
+                isConfigured
                   ? 'bg-emerald-500/10 border-emerald-500/20 text-emerald-400'
                   : 'bg-amber-500/10 border-amber-500/20 text-amber-400'
               }`}>
-                {isConfigured ? 'Fully Configured' : 'Unconfigured'}
+                {isConfigured ? 'Ready' : 'Unconfigured'}
               </span>
             </div>
 
@@ -692,58 +827,163 @@ export default function CodeReviewerApp() {
                 </p>
               </div>
 
-              {/* GitLab Private URL Input */}
-              <div className="space-y-2">
-                <label className="block text-xs uppercase tracking-wider font-bold text-zinc-400">
-                  GitLab Server URL
-                </label>
-                <input
-                  type="url"
-                  required
-                  placeholder="https://gitlab.company.com or https://gitlab.com"
-                  value={gitlabPrivateUrl}
-                  onChange={(e) => handleCredentialChange('gitlabUrl', e.target.value)}
-                  className="w-full px-4 py-3 rounded-xl bg-zinc-950/80 border border-zinc-800 text-sm focus:outline-none focus:border-indigo-500"
-                />
-                <p className="text-[10px] text-zinc-500">
-                  Set this to your custom enterprise GitLab instance host or leave it as <code className="font-bold">https://gitlab.com</code>.
-                </p>
+              {/* Bitbucket Configuration Section (On-Premise & Cloud) */}
+              <div className="p-5 rounded-xl bg-zinc-950/50 border border-zinc-800/80 space-y-4">
+                <div className="flex items-center justify-between border-b border-zinc-800/60 pb-3">
+                  <div>
+                    <h3 className="text-sm font-bold text-white">Bitbucket (On-Premise & Cloud)</h3>
+                    <p className="text-[10px] text-zinc-500 mt-0.5">
+                      Supports Bitbucket Server / Data Center (On-Premise) and Bitbucket Cloud.
+                    </p>
+                  </div>
+                  <span className={`px-2 py-0.5 rounded-full text-[10px] font-bold uppercase border ${
+                    isBitbucketReady
+                      ? 'bg-emerald-500/10 border-emerald-500/20 text-emerald-400'
+                      : 'bg-zinc-900 border-zinc-800 text-zinc-500'
+                  }`}>
+                    {isBitbucketReady ? 'Configured' : 'Not Set'}
+                  </span>
+                </div>
+
+                {/* Bitbucket Base URL */}
+                <div className="space-y-1.5">
+                  <label className="block text-xs uppercase tracking-wider font-bold text-zinc-400">
+                    Bitbucket Server / Cloud URL
+                  </label>
+                  <input
+                    type="url"
+                    placeholder="https://bitbucket.company.com or https://git.company.com/bitbucket"
+                    value={bitbucketUrl}
+                    onChange={(e) => handleCredentialChange('bitbucketUrl', e.target.value)}
+                    className="w-full px-4 py-3 rounded-xl bg-zinc-950/80 border border-zinc-800 text-sm focus:outline-none focus:border-indigo-500"
+                  />
+                  <p className="text-[10px] text-zinc-500">
+                    Enter your On-Premise Bitbucket Server / Data Center base URL (including any context path such as <code className="font-bold">/bitbucket</code>), or <code className="font-bold">https://bitbucket.org</code> for Cloud. If left blank, it will be inferred from the PR URL.
+                  </p>
+                </div>
+
+                {/* Bitbucket Username (Optional for Basic Auth) */}
+                <div className="space-y-1.5">
+                  <label className="block text-xs uppercase tracking-wider font-bold text-zinc-400">
+                    Bitbucket Username <span className="text-zinc-500 font-normal normal-case">(optional)</span>
+                  </label>
+                  <input
+                    type="text"
+                    placeholder="Leave blank for HTTP/Personal Access Token (Bearer auth)"
+                    value={bitbucketUsername}
+                    onChange={(e) => handleCredentialChange('bitbucketUsername', e.target.value)}
+                    className="w-full px-4 py-3 rounded-xl bg-zinc-950/80 border border-zinc-800 text-sm focus:outline-none focus:border-indigo-500"
+                  />
+                  <p className="text-[10px] text-zinc-500">
+                    Leave empty when using a Bitbucket Server HTTP Access Token (Bearer). Fill in your username only if authenticating via Basic Auth (Username + Password / App Password).
+                  </p>
+                </div>
+
+                {/* Bitbucket Token Input */}
+                <div className="space-y-1.5">
+                  <label className="block text-xs uppercase tracking-wider font-bold text-zinc-400">
+                    Bitbucket Access Token / App Password
+                  </label>
+                  <div className="relative">
+                    <input
+                      type={showBitbucketToken ? 'text' : 'password'}
+                      placeholder="BBDC-... or HTTP Access Token / App Password"
+                      value={bitbucketToken}
+                      onChange={(e) => handleCredentialChange('bitbucketToken', e.target.value)}
+                      className="w-full pl-4 pr-10 py-3 rounded-xl bg-zinc-950/80 border border-zinc-800 text-sm focus:outline-none focus:border-indigo-500"
+                    />
+                    <button
+                      type="button"
+                      onClick={() => setShowBitbucketToken(!showBitbucketToken)}
+                      className="absolute right-3 top-3 text-zinc-500 hover:text-zinc-300"
+                    >
+                      {showBitbucketToken ? (
+                        <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13.875 18.825A10.05 10.05 0 0112 19c-4.478 0-8.268-2.943-9.543-7a9.97 9.97 0 011.563-3.029m5.858.908a3 3 0 114.243 4.243M9.878 9.878l4.242 4.242M9.88 9.88l-3.29-3.29m7.532 7.532l3.29 3.29M3 3l3.59 3.59m0 0A9.953 9.953 0 0112 5c4.478 0 8.268 2.943 9.543 7a10.025 10.025 0 01-4.132 5.411m0 0L21 21" />
+                        </svg>
+                      ) : (
+                        <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                        </svg>
+                      )}
+                    </button>
+                  </div>
+                  <p className="text-[10px] text-zinc-500">
+                    Ensure the token has <code className="font-bold">Repository Read</code> permissions.
+                  </p>
+                </div>
               </div>
 
-              {/* GitLab Token Input */}
-              <div className="space-y-2">
-                <label className="block text-xs uppercase tracking-wider font-bold text-zinc-400">
-                  GitLab Personal Access Token
-                </label>
-                <div className="relative">
-                  <input
-                    type={showGitlabToken ? 'text' : 'password'}
-                    required
-                    placeholder="glpat-..."
-                    value={gitlabToken}
-                    onChange={(e) => handleCredentialChange('gitlabToken', e.target.value)}
-                    className="w-full pl-4 pr-10 py-3 rounded-xl bg-zinc-950/80 border border-zinc-800 text-sm focus:outline-none focus:border-indigo-500"
-                  />
-                  <button
-                    type="button"
-                    onClick={() => setShowGitlabToken(!showGitlabToken)}
-                    className="absolute right-3 top-3 text-zinc-500 hover:text-zinc-300"
-                  >
-                    {showGitlabToken ? (
-                      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13.875 18.825A10.05 10.05 0 0112 19c-4.478 0-8.268-2.943-9.543-7a9.97 9.97 0 011.563-3.029m5.858.908a3 3 0 114.243 4.243M9.878 9.878l4.242 4.242M9.88 9.88l-3.29-3.29m7.532 7.532l3.29 3.29M3 3l3.59 3.59m0 0A9.953 9.953 0 0112 5c4.478 0 8.268 2.943 9.543 7a10.025 10.025 0 01-4.132 5.411m0 0L21 21" />
-                      </svg>
-                    ) : (
-                      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542 7-4.477 0-8.268-2.943-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
-                      </svg>
-                    )}
-                  </button>
+              {/* GitLab Configuration Section */}
+              <div className="p-5 rounded-xl bg-zinc-950/50 border border-zinc-800/80 space-y-4">
+                <div className="flex items-center justify-between border-b border-zinc-800/60 pb-3">
+                  <div>
+                    <h3 className="text-sm font-bold text-white">GitLab (Cloud & On-Premise)</h3>
+                    <p className="text-[10px] text-zinc-500 mt-0.5">
+                      Supports GitLab.com and self-hosted GitLab Enterprise instances.
+                    </p>
+                  </div>
+                  <span className={`px-2 py-0.5 rounded-full text-[10px] font-bold uppercase border ${
+                    isGitlabReady
+                      ? 'bg-emerald-500/10 border-emerald-500/20 text-emerald-400'
+                      : 'bg-zinc-900 border-zinc-800 text-zinc-500'
+                  }`}>
+                    {isGitlabReady ? 'Configured' : 'Not Set'}
+                  </span>
                 </div>
-                <p className="text-[10px] text-zinc-500">
-                  Ensure token has scope <code className="font-bold">api</code> or <code className="font-bold">read_api</code> enabled.
-                </p>
+
+                {/* GitLab Private URL Input */}
+                <div className="space-y-1.5">
+                  <label className="block text-xs uppercase tracking-wider font-bold text-zinc-400">
+                    GitLab Server URL
+                  </label>
+                  <input
+                    type="url"
+                    placeholder="https://gitlab.company.com or https://gitlab.com"
+                    value={gitlabPrivateUrl}
+                    onChange={(e) => handleCredentialChange('gitlabUrl', e.target.value)}
+                    className="w-full px-4 py-3 rounded-xl bg-zinc-950/80 border border-zinc-800 text-sm focus:outline-none focus:border-indigo-500"
+                  />
+                  <p className="text-[10px] text-zinc-500">
+                    Set this to your custom enterprise GitLab instance host or leave it as <code className="font-bold">https://gitlab.com</code>.
+                  </p>
+                </div>
+
+                {/* GitLab Token Input */}
+                <div className="space-y-1.5">
+                  <label className="block text-xs uppercase tracking-wider font-bold text-zinc-400">
+                    GitLab Personal Access Token
+                  </label>
+                  <div className="relative">
+                    <input
+                      type={showGitlabToken ? 'text' : 'password'}
+                      placeholder="glpat-..."
+                      value={gitlabToken}
+                      onChange={(e) => handleCredentialChange('gitlabToken', e.target.value)}
+                      className="w-full pl-4 pr-10 py-3 rounded-xl bg-zinc-950/80 border border-zinc-800 text-sm focus:outline-none focus:border-indigo-500"
+                    />
+                    <button
+                      type="button"
+                      onClick={() => setShowGitlabToken(!showGitlabToken)}
+                      className="absolute right-3 top-3 text-zinc-500 hover:text-zinc-300"
+                    >
+                      {showGitlabToken ? (
+                        <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13.875 18.825A10.05 10.05 0 0112 19c-4.478 0-8.268-2.943-9.543-7a9.97 9.97 0 011.563-3.029m5.858.908a3 3 0 114.243 4.243M9.878 9.878l4.242 4.242M9.88 9.88l-3.29-3.29m7.532 7.532l3.29 3.29M3 3l3.59 3.59m0 0A9.953 9.953 0 0112 5c4.478 0 8.268 2.943 9.543 7a10.025 10.025 0 01-4.132 5.411m0 0L21 21" />
+                        </svg>
+                      ) : (
+                        <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                        </svg>
+                      )}
+                    </button>
+                  </div>
+                  <p className="text-[10px] text-zinc-500">
+                    Ensure token has scope <code className="font-bold">api</code> or <code className="font-bold">read_api</code> enabled.
+                  </p>
+                </div>
               </div>
 
               {/* SSL Bypass Toggle */}
@@ -758,7 +998,7 @@ export default function CodeReviewerApp() {
                 <label htmlFor="bypass-ssl" className="text-xs text-zinc-300 font-bold select-none cursor-pointer flex-1">
                   Disable SSL Certificate Verification (Self-Signed Certificates)
                   <span className="block font-medium text-zinc-500 text-[10px] mt-0.5">
-                    Enable this if your on-premise/private GitLab instance uses non-trusted or self-signed root certs.
+                    Enable this if your on-premise/private GitLab or Bitbucket Server instance uses non-trusted or self-signed root certs.
                   </span>
                 </label>
               </div>
